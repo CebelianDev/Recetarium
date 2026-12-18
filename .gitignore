@@ -1,0 +1,30 @@
+# Dependencias y builds web
+node_modules/
+dist/
+
+# Entorno / secretos
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+key.properties
+keystore.properties
+google-services.json
+
+# Capacitor / Android
+android/app/build/
+android/app/src/main/assets/public/
+android/.gradle/
+android/.idea/
+android/local.properties
+android/captures/
+*.apk
+*.aab
+*.iml
+
+# IDE / sistema
+.idea/
+.vscode/
+.DS_Store
+*.local
