@@ -1,23 +1,27 @@
 import { useState } from 'react';
 import type { Recipe } from '../../../shared/domain/types';
+import { scaleAmount, servingsFactor } from '../../../shared/domain/amounts';
 import { Icon } from '../../../shared/ui/Icon';
 import { EmptyState, RecipeImage } from '../../../shared/ui/RecipeCards';
 
 interface DetailPageProps {
   recipe: Recipe | undefined;
-  isFavorite: boolean;
+  servings: number;
   inShopping: boolean;
-  onToggleFavorite: () => void;
-  onToggleShopping: () => void;
+  onChangeServings: (servings: number) => void;
+  onSaveToShopping: () => void;
   onBack: () => void;
 }
 
+const MIN_SERVINGS = 1;
+const MAX_SERVINGS = 30;
+
 export function DetailPage({
   recipe,
-  isFavorite,
+  servings,
   inShopping,
-  onToggleFavorite,
-  onToggleShopping,
+  onChangeServings,
+  onSaveToShopping,
   onBack,
 }: DetailPageProps) {
   const [tab, setTab] = useState<'ingredientes' | 'pasos'>('ingredientes');
@@ -70,6 +74,8 @@ export function DetailPage({
   };
 
   const lastStep = cookStep >= recipe.steps.length - 1;
+  const factor = servingsFactor(servings, recipe.portions);
+  const adjusted = servings !== recipe.portions;
 
   return (
     <main className="page with-nav">
@@ -79,15 +85,6 @@ export function DetailPage({
         </button>
         <span className="t-label-lg c-ink2 grow text-center">{recipe.badge ?? recipe.category}</span>
         <div className="row-actions">
-          <button
-            type="button"
-            className="fav-toggle"
-            aria-pressed={isFavorite}
-            aria-label={isFavorite ? 'Quitar de favoritos' : 'Añadir a favoritos'}
-            onClick={onToggleFavorite}
-          >
-            <Icon name="favorite" size={22} filled={isFavorite} />
-          </button>
           <button
             type="button"
             className="icon-btn"
@@ -124,7 +121,27 @@ export function DetailPage({
             </div>
             <div className="meta-cell mid">
               <Icon name="restaurant" size={20} />
-              <span className="meta-value num">{recipe.portions} porc.</span>
+              <div className="meta-stepper">
+                <button
+                  type="button"
+                  className="meta-step"
+                  aria-label="Quitar una ración"
+                  disabled={servings <= MIN_SERVINGS}
+                  onClick={() => onChangeServings(Math.max(MIN_SERVINGS, servings - 1))}
+                >
+                  <Icon name="remove" size={16} />
+                </button>
+                <span className="meta-value num">{servings} porc.</span>
+                <button
+                  type="button"
+                  className="meta-step"
+                  aria-label="Añadir una ración"
+                  disabled={servings >= MAX_SERVINGS}
+                  onClick={() => onChangeServings(Math.min(MAX_SERVINGS, servings + 1))}
+                >
+                  <Icon name="add" size={16} />
+                </button>
+              </div>
               <span className="meta-label">Raciones</span>
             </div>
             <div className="meta-cell">
@@ -138,9 +155,11 @@ export function DetailPage({
             <Icon name="skillet" size={20} />
             Empezar modo cocina
           </button>
-          <button type="button" className="btn-secondary" onClick={onToggleShopping}>
+          <button type="button" className="btn-secondary" onClick={onSaveToShopping}>
             <Icon name={inShopping ? 'check_circle' : 'shopping_basket'} size={20} />
-            {inShopping ? 'En la lista de la compra' : 'Añadir a la compra'}
+            {inShopping
+              ? 'Guardada en la lista de la compra'
+              : 'Añadir a la lista de la compra'}
           </button>
         </section>
 
@@ -170,6 +189,21 @@ export function DetailPage({
 
           {tab === 'ingredientes' ? (
             <div role="tabpanel" style={{ marginTop: 16, display: 'flex', flexDirection: 'column', gap: 8 }}>
+              {adjusted && (
+                <div className="scaled-hint">
+                  <Icon name="tune" size={16} />
+                  <span>
+                    Cantidades para {servings} {servings === 1 ? 'ración' : 'raciones'}
+                  </span>
+                  <button
+                    type="button"
+                    className="link-btn"
+                    onClick={() => onChangeServings(recipe.portions)}
+                  >
+                    Restablecer
+                  </button>
+                </div>
+              )}
               {recipe.ingredients.map((ing, i) => (
                 <label key={`${ing.name}-${i}`} className="check-row">
                   <span className="check-left">
@@ -180,7 +214,7 @@ export function DetailPage({
                     />
                     <span className="check-name">{ing.name}</span>
                   </span>
-                  <span className="check-amount num">{ing.amount}</span>
+                  <span className="check-amount num">{scaleAmount(ing.amount, factor)}</span>
                 </label>
               ))}
             </div>

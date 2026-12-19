@@ -63,10 +63,13 @@ export interface ShoppingState {
   selectedRecipeIds: string[];
   checkedKeys: string[];
   extras: ShoppingExtra[];
+  /** Raciones elegidas por receta; si falta, se usan las de la receta. */
+  servingsByRecipe?: Record<string, number>;
+  /** Claves de ingredientes eliminados manualmente de la lista ("receta#índice"). */
+  removedKeys?: string[];
 }
 
 export interface AppState {
   recipes: Recipe[];
-  favorites: string[];
   shopping: ShoppingState;
 }

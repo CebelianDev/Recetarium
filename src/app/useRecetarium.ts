@@ -2,11 +2,10 @@ import { useCallback, useEffect, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import type { AppState, Recipe, ShoppingState } from '../shared/domain/types';
 import {
+  clearSeedShoppingPreset,
   db,
-  getFavorites,
   getShopping,
   migrateLegacyIfNeeded,
-  setFavorites,
   setShopping,
 } from '../shared/data/db';
 
@@ -21,10 +20,13 @@ function run(op: () => Promise<void>): void {
  */
 export function useRecetarium() {
   const [ready, setReady] = useState(false);
+  // Raciones del detalle: solo viven en memoria durante la sesión (no en Dexie).
+  const [sessionServings, setSessionServings] = useState<Record<string, number>>({});
 
   useEffect(() => {
     let alive = true;
     migrateLegacyIfNeeded()
+      .then(() => clearSeedShoppingPreset())
       .catch((err) => console.error('Recetarium DB: migración:', err))
       .finally(() => {
         if (alive) setReady(true);
@@ -35,31 +37,21 @@ export function useRecetarium() {
   }, []);
 
   const recipes = useLiveQuery(() => db.recipes.orderBy('createdAt').toArray(), [ready]);
-  const favoritesRow = useLiveQuery(() => db.settings.get('favorites'), [ready]);
   const shoppingRow = useLiveQuery(() => db.settings.get('shopping'), [ready]);
 
   const state: AppState | undefined =
-    ready && recipes && favoritesRow && shoppingRow
+    ready && recipes && shoppingRow
       ? {
           recipes,
-          favorites: (favoritesRow.value as string[] | undefined) ?? [],
           shopping:
             (shoppingRow.value as ShoppingState | undefined) ?? {
               selectedRecipeIds: [],
               checkedKeys: [],
               extras: [],
+              removedKeys: [],
             },
         }
       : undefined;
-
-  const toggleFavorite = useCallback((id: string) => {
-    run(async () => {
-      const favorites = await getFavorites();
-      await setFavorites(
-        favorites.includes(id) ? favorites.filter((f) => f !== id) : [id, ...favorites],
-      );
-    });
-  }, []);
 
   const addRecipe = useCallback((recipe: Recipe) => {
     run(async () => {
@@ -86,13 +78,33 @@ export function useRecetarium() {
     run(async () => {
       await db.transaction('rw', db.recipes, db.settings, async () => {
         await db.recipes.delete(id);
-        const favorites = await getFavorites();
-        await setFavorites(favorites.filter((f) => f !== id));
         const shopping = await getShopping();
+        const servingsByRecipe = { ...shopping.servingsByRecipe };
+        delete servingsByRecipe[id];
         await setShopping({
           ...shopping,
+          servingsByRecipe,
           selectedRecipeIds: shopping.selectedRecipeIds.filter((r) => r !== id),
+          removedKeys: (shopping.removedKeys ?? []).filter((k) => !k.startsWith(`${id}#`)),
         });
+      });
+    });
+  }, []);
+
+  const saveRecipeToShopping = useCallback((id: string, servings: number) => {
+    run(async () => {
+      const shopping = await getShopping();
+      const wasSelected = shopping.selectedRecipeIds.includes(id);
+      await setShopping({
+        ...shopping,
+        selectedRecipeIds: wasSelected
+          ? shopping.selectedRecipeIds
+          : [...shopping.selectedRecipeIds, id],
+        servingsByRecipe: { ...shopping.servingsByRecipe, [id]: servings },
+        // Al añadir de nuevo la receta se recuperan los ingredientes eliminados.
+        removedKeys: wasSelected
+          ? shopping.removedKeys
+          : (shopping.removedKeys ?? []).filter((k) => !k.startsWith(`${id}#`)),
       });
     });
   }, []);
@@ -105,8 +117,34 @@ export function useRecetarium() {
         selectedRecipeIds: shopping.selectedRecipeIds.includes(id)
           ? shopping.selectedRecipeIds.filter((r) => r !== id)
           : [...shopping.selectedRecipeIds, id],
+        removedKeys: (shopping.removedKeys ?? []).filter((k) => !k.startsWith(`${id}#`)),
       });
     });
+  }, []);
+
+  const removeShoppingItem = useCallback((key: string) => {
+    run(async () => {
+      const shopping = await getShopping();
+      if (key.startsWith('extra:')) {
+        const extraId = key.slice('extra:'.length);
+        await setShopping({
+          ...shopping,
+          extras: shopping.extras.filter((e) => e.id !== extraId),
+          checkedKeys: shopping.checkedKeys.filter((k) => k !== key),
+        });
+        return;
+      }
+      if ((shopping.removedKeys ?? []).includes(key)) return;
+      await setShopping({
+        ...shopping,
+        removedKeys: [...(shopping.removedKeys ?? []), key],
+        checkedKeys: shopping.checkedKeys.filter((k) => k !== key),
+      });
+    });
+  }, []);
+
+  const setRecipeServings = useCallback((id: string, servings: number) => {
+    setSessionServings((prev) => ({ ...prev, [id]: servings }));
   }, []);
 
   const toggleShoppingChecked = useCallback((key: string) => {
@@ -142,11 +180,14 @@ export function useRecetarium() {
 
   return {
     state,
-    toggleFavorite,
+    sessionServings,
     addRecipe,
     updateRecipe,
     deleteRecipe,
+    setRecipeServings,
+    saveRecipeToShopping,
     toggleShoppingRecipe,
+    removeShoppingItem,
     toggleShoppingChecked,
     addShoppingExtra,
     clearShoppingChecks,

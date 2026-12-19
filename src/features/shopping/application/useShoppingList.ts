@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import type { Aisle, Recipe, ShoppingState } from '../../../shared/domain/types';
 import { AISLE_ORDER } from '../../../shared/domain/types';
+import { scaleAmount, servingsFactor } from '../../../shared/domain/amounts';
 
 export interface ShoppingItem {
   key: string;
@@ -27,17 +28,22 @@ export function shortTitle(title: string): string {
 export function useShoppingList(recipes: Recipe[], shopping: ShoppingState) {
   return useMemo(() => {
     const byId = new Map(recipes.map((r) => [r.id, r]));
+    const servingsByRecipe = shopping.servingsByRecipe ?? {};
+    const removedKeys = shopping.removedKeys ?? [];
+    const servingsOf = (recipe: Recipe) => servingsByRecipe[recipe.id] ?? recipe.portions;
     const items: ShoppingItem[] = [];
 
     for (const recipeId of shopping.selectedRecipeIds) {
       const recipe = byId.get(recipeId);
       if (!recipe) continue;
+      const factor = servingsFactor(servingsOf(recipe), recipe.portions);
       recipe.ingredients.forEach((ing, index) => {
         const key = `${recipeId}#${index}`;
+        if (removedKeys.includes(key)) return;
         items.push({
           key,
           name: ing.name,
-          amount: ing.amount,
+          amount: scaleAmount(ing.amount, factor),
           sourceLabel: shortTitle(recipe.title),
           aisle: ing.aisle,
           checked: shopping.checkedKeys.includes(key),
@@ -69,6 +75,7 @@ export function useShoppingList(recipes: Recipe[], shopping: ShoppingState) {
     return {
       groups,
       selectedRecipes,
+      servingsOf,
       remaining: items.filter((i) => !i.checked).length,
       total: items.length,
     };

@@ -13,7 +13,6 @@ interface HomePageProps {
   recipes: Recipe[];
   onOpenRecipe: (id: string) => void;
   onOpenSearch: (query?: string) => void;
-  onOpenFavorites: () => void;
   onSeeAll: () => void;
 }
 
@@ -21,7 +20,6 @@ export function HomePage({
   recipes,
   onOpenRecipe,
   onOpenSearch,
-  onOpenFavorites,
   onSeeAll,
 }: HomePageProps) {
   const { featured, list, chip, setChip } = useHomeFeed(recipes);
@@ -42,14 +40,6 @@ export function HomePage({
             <span className="head-title">Recetarium</span>
           </div>
         </div>
-        <button
-          type="button"
-          className="icon-btn soft"
-          aria-label="Ver recetas favoritas"
-          onClick={onOpenFavorites}
-        >
-          <Icon name="favorite" size={22} filled />
-        </button>
       </header>
 
       <div className="stack">

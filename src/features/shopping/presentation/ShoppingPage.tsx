@@ -10,6 +10,8 @@ interface ShoppingPageProps {
   shopping: ShoppingState;
   onBack: () => void;
   onToggleRecipe: (id: string) => void;
+  onAddRecipe: (id: string, servings: number) => void;
+  onRemoveItem: (key: string) => void;
   onToggleChecked: (key: string) => void;
   onAddExtra: (text: string) => void;
   onClearChecks: () => void;
@@ -20,13 +22,16 @@ export function ShoppingPage({
   shopping,
   onBack,
   onToggleRecipe,
+  onAddRecipe,
+  onRemoveItem,
   onToggleChecked,
   onAddExtra,
   onClearChecks,
 }: ShoppingPageProps) {
   const [extraText, setExtraText] = useState('');
   const [pickerOpen, setPickerOpen] = useState(false);
-  const { groups, selectedRecipes, remaining } = useShoppingList(recipes, shopping);
+  const [pickerServings, setPickerServings] = useState<Record<string, number>>({});
+  const { groups, selectedRecipes, servingsOf, remaining } = useShoppingList(recipes, shopping);
 
   const notSelected = recipes.filter((r) => !shopping.selectedRecipeIds.includes(r.id));
 
@@ -89,17 +94,48 @@ export function ShoppingPage({
                   Ya están todas las recetas en la lista.
                 </p>
               ) : (
-                notSelected.map((r) => (
-                  <button
-                    key={r.id}
-                    type="button"
-                    className="picker-item"
-                    onClick={() => onToggleRecipe(r.id)}
-                  >
-                    <span>{r.title}</span>
-                    <Icon name="add" size={20} />
-                  </button>
-                ))
+                notSelected.map((r) => {
+                  const portions = pickerServings[r.id] ?? servingsOf(r);
+                  const changePortions = (next: number) =>
+                    setPickerServings((s) => ({ ...s, [r.id]: Math.min(30, Math.max(1, next)) }));
+                  return (
+                    <div key={r.id} className="picker-item picker-recipe">
+                      <span className="picker-name">{r.title}</span>
+                      <div className="picker-controls">
+                        <div className="picker-stepper">
+                          <button
+                            type="button"
+                            className="meta-step"
+                            aria-label={`Quitar una ración a ${r.title}`}
+                            disabled={portions <= 1}
+                            onClick={() => changePortions(portions - 1)}
+                          >
+                            <Icon name="remove" size={16} />
+                          </button>
+                          <span className="picker-servings num">{portions} porc.</span>
+                          <button
+                            type="button"
+                            className="meta-step"
+                            aria-label={`Añadir una ración a ${r.title}`}
+                            disabled={portions >= 30}
+                            onClick={() => changePortions(portions + 1)}
+                          >
+                            <Icon name="add" size={16} />
+                          </button>
+                        </div>
+                        <button
+                          type="button"
+                          className="picker-add"
+                          aria-label={`Añadir ${r.title} con ${portions} ${portions === 1 ? 'porción' : 'porciones'}`}
+                          onClick={() => onAddRecipe(r.id, portions)}
+                        >
+                          Añadir
+                          <Icon name="add" size={18} />
+                        </button>
+                      </div>
+                    </div>
+                  );
+                })
               )}
             </div>
           )}
@@ -116,7 +152,7 @@ export function ShoppingPage({
                   onClick={() => onToggleRecipe(r.id)}
                 >
                   <Icon name="check_circle" size={16} />
-                  {shortTitle(r.title)} · {r.portions} porc.
+                  {shortTitle(r.title)} · {servingsOf(r)} porc.
                 </button>
               ))}
             </div>
@@ -156,11 +192,11 @@ export function ShoppingPage({
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
                   {group.items.map((item) => (
-                    <label
+                    <div
                       key={item.key}
                       className={`check-row${item.checked ? ' is-checked' : ''}`}
                     >
-                      <span className="check-left">
+                      <label className="check-left">
                         <input
                           type="checkbox"
                           checked={item.checked}
@@ -172,9 +208,17 @@ export function ShoppingPage({
                             {item.checked ? 'En despensa' : item.sourceLabel}
                           </span>
                         </span>
-                      </span>
+                      </label>
                       {item.amount && <span className="check-amount num">{item.amount}</span>}
-                    </label>
+                      <button
+                        type="button"
+                        className="check-delete"
+                        aria-label={`Quitar ${item.name} de la lista`}
+                        onClick={() => onRemoveItem(item.key)}
+                      >
+                        <Icon name="delete" size={20} />
+                      </button>
+                    </div>
                   ))}
                 </div>
               </div>

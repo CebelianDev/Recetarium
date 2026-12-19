@@ -1,12 +1,10 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { Recipe } from '../shared/domain/types';
-import { WelcomePage } from '../features/welcome/presentation/WelcomePage';
 import { HomePage } from '../features/home/presentation/HomePage';
 import { CategoriesPage } from '../features/categories/presentation/CategoriesPage';
 import { SearchPage } from '../features/search/presentation/SearchPage';
 import type { SearchPrefill } from '../features/search/domain/searchTypes';
 import { DetailPage } from '../features/detail/presentation/DetailPage';
-import { FavoritesPage } from '../features/favorites/presentation/FavoritesPage';
 import { CreatePage } from '../features/create/presentation/CreatePage';
 import { MyRecipesPage } from '../features/myrecipes/presentation/MyRecipesPage';
 import { ShoppingPage } from '../features/shopping/presentation/ShoppingPage';
@@ -15,12 +13,10 @@ import { BottomNav, type TabId } from './Layout';
 import { useRecetarium } from './useRecetarium';
 
 type Route =
-  | { name: 'welcome' }
   | { name: 'home' }
   | { name: 'categories' }
   | { name: 'search' }
   | { name: 'detail'; id: string }
-  | { name: 'favorites' }
   | { name: 'create'; editId?: string }
   | { name: 'myrecipes' }
   | { name: 'shopping' };
@@ -29,7 +25,6 @@ const TAB_ROUTES: Record<TabId, Route> = {
   home: { name: 'home' },
   categories: { name: 'categories' },
   shopping: { name: 'shopping' },
-  favorites: { name: 'favorites' },
   myrecipes: { name: 'myrecipes' },
 };
 
@@ -37,7 +32,6 @@ const ROUTE_TABS: Partial<Record<Route['name'], TabId | null>> = {
   home: 'home',
   categories: 'categories',
   shopping: 'shopping',
-  favorites: 'favorites',
   myrecipes: 'myrecipes',
   detail: null,
 };
@@ -46,7 +40,7 @@ export default function App() {
   const store = useRecetarium();
   const { state } = store;
 
-  const [route, setRoute] = useState<Route>({ name: 'welcome' });
+  const [route, setRoute] = useState<Route>({ name: 'home' });
   const [, setHistory] = useState<Route[]>([]);
   const [searchPrefill, setSearchPrefill] = useState<{
     value: SearchPrefill | undefined;
@@ -113,11 +107,14 @@ export default function App() {
     [state, store],
   );
 
-  const showNav = route.name !== 'welcome' && route.name !== 'search' && route.name !== 'create';
+  const showNav = route.name !== 'search' && route.name !== 'create';
   const activeTab = ROUTE_TABS[route.name] ?? null;
 
   const detailRecipe =
     route.name === 'detail' ? state?.recipes.find((r) => r.id === route.id) : undefined;
+  const detailServings = detailRecipe
+    ? (store.sessionServings[detailRecipe.id] ?? detailRecipe.portions)
+    : 1;
   const editingRecipe =
     route.name === 'create' && route.editId
       ? state?.recipes.find((r) => r.id === route.editId)
@@ -141,16 +138,11 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      {route.name === 'welcome' && (
-        <WelcomePage onStart={() => goTab('home')} onExplore={() => goTab('categories')} />
-      )}
-
       {route.name === 'home' && (
         <HomePage
           recipes={state.recipes}
           onOpenRecipe={openRecipe}
           onOpenSearch={(q) => openSearch(q ? { query: q } : {})}
-          onOpenFavorites={() => goTab('favorites')}
           onSeeAll={() => goTab('categories')}
         />
       )}
@@ -159,7 +151,6 @@ export default function App() {
         <CategoriesPage
           recipes={state.recipes}
           onOpenSearch={(prefill) => openSearch(prefill ?? {})}
-          onOpenFavorites={() => goTab('favorites')}
         />
       )}
 
@@ -176,25 +167,17 @@ export default function App() {
       {route.name === 'detail' && (
         <DetailPage
           recipe={detailRecipe}
-          isFavorite={detailRecipe ? state.favorites.includes(detailRecipe.id) : false}
+          servings={detailServings}
           inShopping={
             detailRecipe ? state.shopping.selectedRecipeIds.includes(detailRecipe.id) : false
           }
-          onToggleFavorite={() => detailRecipe && store.toggleFavorite(detailRecipe.id)}
-          onToggleShopping={() =>
-            detailRecipe && store.toggleShoppingRecipe(detailRecipe.id)
+          onChangeServings={(servings) =>
+            detailRecipe && store.setRecipeServings(detailRecipe.id, servings)
+          }
+          onSaveToShopping={() =>
+            detailRecipe && store.saveRecipeToShopping(detailRecipe.id, detailServings)
           }
           onBack={back}
-        />
-      )}
-
-      {route.name === 'favorites' && (
-        <FavoritesPage
-          recipes={state.recipes}
-          favoriteIds={state.favorites}
-          onOpenRecipe={openRecipe}
-          onToggleFavorite={store.toggleFavorite}
-          onOpenSearch={() => openSearch()}
         />
       )}
 
@@ -209,12 +192,10 @@ export default function App() {
       {route.name === 'myrecipes' && (
         <MyRecipesPage
           recipes={state.recipes}
-          favoritesCount={state.favorites.length}
           onOpenRecipe={openRecipe}
           onCreate={() => push({ name: 'create' })}
           onEdit={(id) => push({ name: 'create', editId: id })}
           onDelete={handleDeleteRecipe}
-          onOpenFavorites={() => goTab('favorites')}
         />
       )}
 
@@ -224,13 +205,21 @@ export default function App() {
           shopping={state.shopping}
           onBack={back}
           onToggleRecipe={store.toggleShoppingRecipe}
+          onAddRecipe={store.saveRecipeToShopping}
+          onRemoveItem={store.removeShoppingItem}
           onToggleChecked={store.toggleShoppingChecked}
           onAddExtra={store.addShoppingExtra}
           onClearChecks={store.clearShoppingChecks}
         />
       )}
 
-      {showNav && <BottomNav active={activeTab} onTab={goTab} />}
+      {showNav && (
+        <BottomNav
+          active={activeTab}
+          shoppingCount={state.shopping.selectedRecipeIds.length}
+          onTab={goTab}
+        />
+      )}
     </div>
   );
 }

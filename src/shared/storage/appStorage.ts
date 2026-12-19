@@ -7,12 +7,11 @@ export function loadState(): AppState | null {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw) as AppState;
-    if (!parsed || !Array.isArray(parsed.recipes) || !Array.isArray(parsed.favorites)) {
+    if (!parsed || !Array.isArray(parsed.recipes)) {
       return null;
     }
     return {
       recipes: parsed.recipes,
-      favorites: parsed.favorites,
       shopping: {
         selectedRecipeIds: parsed.shopping?.selectedRecipeIds ?? [],
         checkedKeys: parsed.shopping?.checkedKeys ?? [],

@@ -6,7 +6,6 @@ import type { SearchPrefill } from '../../search/domain/searchTypes';
 interface CategoriesPageProps {
   recipes: Recipe[];
   onOpenSearch: (prefill?: SearchPrefill) => void;
-  onOpenFavorites: () => void;
 }
 
 interface CategoryDef {
@@ -75,7 +74,7 @@ const TIME_CHIPS: { label: string; icon: string; time: SearchPrefill['time'] }[]
   { label: 'Fuego lento', icon: 'oven_gen', time: 'gt45' },
 ];
 
-export function CategoriesPage({ recipes, onOpenSearch, onOpenFavorites }: CategoriesPageProps) {
+export function CategoriesPage({ recipes, onOpenSearch }: CategoriesPageProps) {
   const [query, setQuery] = useState('');
 
   return (
@@ -90,14 +89,6 @@ export function CategoriesPage({ recipes, onOpenSearch, onOpenFavorites }: Categ
             <span className="head-title">Categorías</span>
           </div>
         </div>
-        <button
-          type="button"
-          className="icon-btn"
-          aria-label="Ver recetas favoritas"
-          onClick={onOpenFavorites}
-        >
-          <Icon name="favorite" size={22} filled />
-        </button>
       </header>
 
       <div className="stack">

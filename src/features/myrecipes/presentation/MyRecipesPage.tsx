@@ -4,22 +4,18 @@ import { EmptyState, RecipeRowCard } from '../../../shared/ui/RecipeCards';
 
 interface MyRecipesPageProps {
   recipes: Recipe[];
-  favoritesCount: number;
   onOpenRecipe: (id: string) => void;
   onCreate: () => void;
   onEdit: (id: string) => void;
   onDelete: (id: string) => void;
-  onOpenFavorites: () => void;
 }
 
 export function MyRecipesPage({
   recipes,
-  favoritesCount,
   onOpenRecipe,
   onCreate,
   onEdit,
   onDelete,
-  onOpenFavorites,
 }: MyRecipesPageProps) {
   const mine = recipes.filter((r) => r.createdByUser);
 
@@ -35,14 +31,6 @@ export function MyRecipesPage({
             <span className="head-title">Mis recetas</span>
           </div>
         </div>
-        <button
-          type="button"
-          className="icon-btn"
-          aria-label="Ver recetas favoritas"
-          onClick={onOpenFavorites}
-        >
-          <Icon name="favorite" size={22} filled />
-        </button>
       </header>
 
       <div className="stack">
@@ -56,8 +44,7 @@ export function MyRecipesPage({
                 Cocina de Lucía
               </h2>
               <p className="t-body-md c-muted num" style={{ margin: 0 }}>
-                {mine.length} {mine.length === 1 ? 'receta creada' : 'recetas creadas'} ·{' '}
-                {favoritesCount} favoritas
+                {mine.length} {mine.length === 1 ? 'receta creada' : 'recetas creadas'}
               </p>
             </div>
           </div>

@@ -1,35 +1,49 @@
 import { Icon } from '../shared/ui/Icon';
 
-export type TabId = 'home' | 'categories' | 'shopping' | 'favorites' | 'myrecipes';
+export type TabId = 'home' | 'categories' | 'shopping' | 'myrecipes';
 
 const TABS: { id: TabId; label: string; icon: string }[] = [
   { id: 'home', label: 'Inicio', icon: 'home' },
-  { id: 'categories', label: 'Explorar', icon: 'category' },
-  { id: 'shopping', label: 'Compra', icon: 'shopping_basket' },
-  { id: 'favorites', label: 'Favoritos', icon: 'favorite' },
+  { id: 'categories', label: 'Explorar', icon: 'explore' },
   { id: 'myrecipes', label: 'Recetas', icon: 'menu_book' },
+  { id: 'shopping', label: 'Compra', icon: 'shopping_basket' },
 ];
 
 interface BottomNavProps {
   active: TabId | null;
+  /** Recetas guardadas en la lista de la compra (persistidas en la BD). */
+  shoppingCount: number;
   onTab: (tab: TabId) => void;
 }
 
-export function BottomNav({ active, onTab }: BottomNavProps) {
+export function BottomNav({ active, shoppingCount, onTab }: BottomNavProps) {
   return (
     <nav aria-label="Navegación principal" className="bottom-nav">
       <div className="bottom-nav-inner">
         {TABS.map((tab) => {
           const isActive = active === tab.id;
+          const badge = tab.id === 'shopping' && shoppingCount > 0 ? shoppingCount : null;
           return (
             <button
               key={tab.id}
               type="button"
               className={`nav-item${isActive ? ' active' : ''}`}
               aria-current={isActive ? 'page' : undefined}
+              aria-label={
+                badge !== null
+                  ? `${tab.label} (${badge} ${badge === 1 ? 'receta' : 'recetas'} en la lista)`
+                  : undefined
+              }
               onClick={() => onTab(tab.id)}
             >
-              <Icon name={tab.icon} size={22} filled={isActive} />
+              <span className="nav-icon">
+                <Icon name={tab.icon} size={22} filled={isActive || badge !== null} />
+                {badge !== null && (
+                  <span className="nav-badge num" aria-hidden="true">
+                    {badge > 9 ? '9+' : badge}
+                  </span>
+                )}
+              </span>
               {tab.label}
             </button>
           );

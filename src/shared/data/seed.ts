@@ -110,10 +110,9 @@ export const seedRecipes: Recipe[] = [
 
 export const seedState: AppState = {
   recipes: seedRecipes,
-  favorites: ['shakshuka', 'pasta-limon', 'bizcocho-naranja'],
   shopping: {
-    selectedRecipeIds: ['shakshuka', 'pasta-limon'],
-    checkedKeys: ['shakshuka#4'],
+    selectedRecipeIds: [],
+    checkedKeys: [],
     extras: [],
   },
 };

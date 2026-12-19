@@ -23,17 +23,7 @@ class RecetariumDatabase extends Dexie {
 
 export const db = new RecetariumDatabase();
 
-const FAVORITES_KEY = 'favorites';
 const SHOPPING_KEY = 'shopping';
-
-export async function getFavorites(): Promise<string[]> {
-  const row = await db.settings.get(FAVORITES_KEY);
-  return (row?.value as string[] | undefined) ?? [];
-}
-
-export async function setFavorites(favorites: string[]): Promise<void> {
-  await db.settings.put({ key: FAVORITES_KEY, value: favorites });
-}
 
 export async function getShopping(): Promise<ShoppingState> {
   const row = await db.settings.get(SHOPPING_KEY);
@@ -42,12 +32,41 @@ export async function getShopping(): Promise<ShoppingState> {
       selectedRecipeIds: [],
       checkedKeys: [],
       extras: [],
+      removedKeys: [],
     }
   );
 }
 
 export async function setShopping(shopping: ShoppingState): Promise<void> {
   await db.settings.put({ key: SHOPPING_KEY, value: shopping });
+}
+
+/**
+ * Quita la antigua preconfiguración de compra (recetas y "En despensa" de
+ * ejemplo) solo si la BD todavía la conserva intacta; no toca datos del usuario.
+ */
+export async function clearSeedShoppingPreset(): Promise<void> {
+  const row = await db.settings.get(SHOPPING_KEY);
+  const shopping = row?.value as ShoppingState | undefined;
+  if (!shopping) return;
+
+  const { selectedRecipeIds, checkedKeys, extras } = shopping;
+  const isSeedPreset =
+    selectedRecipeIds.length === 2 &&
+    selectedRecipeIds[0] === 'shakshuka' &&
+    selectedRecipeIds[1] === 'pasta-limon' &&
+    checkedKeys.length === 1 &&
+    checkedKeys[0] === 'shakshuka#4' &&
+    extras.length === 0 &&
+    Object.keys(shopping.servingsByRecipe ?? {}).length === 0;
+  if (!isSeedPreset) return;
+
+  await setShopping({
+    selectedRecipeIds: [],
+    checkedKeys: [],
+    extras: [],
+    removedKeys: [],
+  });
 }
 
 /**
@@ -66,10 +85,7 @@ export async function migrateLegacyIfNeeded(): Promise<void> {
 
   await db.transaction('rw', db.recipes, db.settings, async () => {
     await db.recipes.bulkPut(recipes);
-    await db.settings.bulkPut([
-      { key: FAVORITES_KEY, value: initial.favorites },
-      { key: SHOPPING_KEY, value: initial.shopping },
-    ]);
+    await db.settings.bulkPut([{ key: SHOPPING_KEY, value: initial.shopping }]);
   });
 
   clearLegacyState();

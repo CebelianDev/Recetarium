@@ -22,12 +22,10 @@ src/
 │   └── ui/                  # Icon (Material Symbols) y tarjetas de receta
 ├── assets/                  # imágenes de la app
 └── features/                # un slice por funcionalidad
-    ├── welcome/             # bienvenida / onboarding
     ├── home/                # inicio (destacada + rápidas)
     ├── categories/          # explorar categorías
     ├── search/              # búsqueda y filtros
     ├── detail/              # detalle de receta + modo cocina
-    ├── favorites/           # favoritos (buscar + ordenar)
     ├── create/              # crear / editar receta
     ├── myrecipes/           # mis recetas
     └── shopping/            # lista de la compra por pasillos
