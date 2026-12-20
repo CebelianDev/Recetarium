@@ -34,25 +34,10 @@ export function MyRecipesPage({
       </header>
 
       <div className="stack">
-        <section className="profile-card" aria-label="Resumen de perfil">
-          <div className="profile-top">
-            <span className="avatar">
-              <Icon name="person" size={28} />
-            </span>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-              <h2 className="t-headline-md" style={{ margin: 0 }}>
-                Cocina de Lucía
-              </h2>
-              <p className="t-body-md c-muted num" style={{ margin: 0 }}>
-                {mine.length} {mine.length === 1 ? 'receta creada' : 'recetas creadas'}
-              </p>
-            </div>
-          </div>
-          <button type="button" className="btn-primary" onClick={onCreate}>
-            <Icon name="add" size={20} />
-            Crear nueva receta
-          </button>
-        </section>
+        <button type="button" className="btn-primary" onClick={onCreate}>
+          <Icon name="add" size={20} />
+          Crear nueva receta
+        </button>
 
         <section className="stack-md" aria-labelledby="own-recipes-heading">
           <div className="section-head">

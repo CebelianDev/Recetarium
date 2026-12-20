@@ -8,6 +8,10 @@ import { DetailPage } from '../features/detail/presentation/DetailPage';
 import { CreatePage } from '../features/create/presentation/CreatePage';
 import { MyRecipesPage } from '../features/myrecipes/presentation/MyRecipesPage';
 import { ShoppingPage } from '../features/shopping/presentation/ShoppingPage';
+import { PantryPage } from '../features/pantry/presentation/PantryPage';
+import { CookablePage } from '../features/pantry/presentation/CookablePage';
+import { countShoppingEntries } from '../shared/domain/shoppingList';
+import { Modal } from '../shared/ui/Modal';
 import { Icon } from '../shared/ui/Icon';
 import { BottomNav, type TabId } from './Layout';
 import { useRecetarium } from './useRecetarium';
@@ -19,20 +23,25 @@ type Route =
   | { name: 'detail'; id: string }
   | { name: 'create'; editId?: string }
   | { name: 'myrecipes' }
+  | { name: 'pantry' }
+  | { name: 'pantry-results' }
   | { name: 'shopping' };
 
 const TAB_ROUTES: Record<TabId, Route> = {
   home: { name: 'home' },
   categories: { name: 'categories' },
-  shopping: { name: 'shopping' },
   myrecipes: { name: 'myrecipes' },
+  pantry: { name: 'pantry' },
+  shopping: { name: 'shopping' },
 };
 
 const ROUTE_TABS: Partial<Record<Route['name'], TabId | null>> = {
   home: 'home',
   categories: 'categories',
-  shopping: 'shopping',
   myrecipes: 'myrecipes',
+  pantry: 'pantry',
+  'pantry-results': 'pantry',
+  shopping: 'shopping',
   detail: null,
 };
 
@@ -42,6 +51,9 @@ export default function App() {
 
   const [route, setRoute] = useState<Route>({ name: 'home' });
   const [, setHistory] = useState<Route[]>([]);
+  const [recipeToDelete, setRecipeToDelete] = useState<{ id: string; title: string } | null>(
+    null,
+  );
   const [searchPrefill, setSearchPrefill] = useState<{
     value: SearchPrefill | undefined;
     nonce: number;
@@ -101,11 +113,17 @@ export default function App() {
   const handleDeleteRecipe = useCallback(
     (id: string) => {
       const recipe = state?.recipes.find((r) => r.id === id);
-      if (recipe && !window.confirm(`¿Eliminar «${recipe.title}»?`)) return;
-      store.deleteRecipe(id);
+      if (!recipe) return;
+      setRecipeToDelete({ id, title: recipe.title });
     },
-    [state, store],
+    [state],
   );
+
+  const confirmDeleteRecipe = useCallback(() => {
+    if (!recipeToDelete) return;
+    store.deleteRecipe(recipeToDelete.id);
+    setRecipeToDelete(null);
+  }, [recipeToDelete, store]);
 
   const showNav = route.name !== 'search' && route.name !== 'create';
   const activeTab = ROUTE_TABS[route.name] ?? null;
@@ -119,6 +137,8 @@ export default function App() {
     route.name === 'create' && route.editId
       ? state?.recipes.find((r) => r.id === route.editId)
       : undefined;
+
+  const shoppingCount = state ? countShoppingEntries(state.recipes, state.shopping) : 0;
 
   if (!state) {
     return (
@@ -199,27 +219,68 @@ export default function App() {
         />
       )}
 
+      {route.name === 'pantry' && (
+        <PantryPage
+          recipes={state.recipes}
+          pantry={state.pantry}
+          onOpenCookable={() => push({ name: 'pantry-results' })}
+          onToggleOwned={store.togglePantryOwned}
+          onAddOwned={store.addPantryOwned}
+          onRemoveOwned={store.removePantryOwned}
+          onSetQuantity={store.setPantryQuantity}
+        />
+      )}
+
+      {route.name === 'pantry-results' && (
+        <CookablePage
+          recipes={state.recipes}
+          pantry={state.pantry}
+          shopping={state.shopping}
+          servings={store.sessionServings}
+          onBack={back}
+          onOpenRecipe={openRecipe}
+          onChangeServings={store.setRecipeServings}
+          onAddMissing={store.addMissingToShopping}
+        />
+      )}
+
       {route.name === 'shopping' && (
         <ShoppingPage
           recipes={state.recipes}
           shopping={state.shopping}
-          onBack={back}
           onToggleRecipe={store.toggleShoppingRecipe}
           onAddRecipe={store.saveRecipeToShopping}
           onRemoveItem={store.removeShoppingItem}
-          onToggleChecked={store.toggleShoppingChecked}
+          onTogglePurchased={store.toggleShoppingPurchased}
           onAddExtra={store.addShoppingExtra}
-          onClearChecks={store.clearShoppingChecks}
+          onClearPurchased={store.clearShoppingPurchased}
+          onFinishShopping={store.finishShopping}
         />
       )}
 
       {showNav && (
         <BottomNav
           active={activeTab}
-          shoppingCount={state.shopping.selectedRecipeIds.length}
+          shoppingCount={shoppingCount}
           onTab={goTab}
         />
       )}
+
+      <Modal
+        open={recipeToDelete !== null}
+        title="¿Eliminar receta?"
+        description={
+          recipeToDelete
+            ? `Se eliminará «${recipeToDelete.title}» y no se podrá recuperar.`
+            : undefined
+        }
+        icon="delete"
+        tone="danger"
+        confirmLabel="Eliminar"
+        cancelLabel="Cancelar"
+        onClose={() => setRecipeToDelete(null)}
+        onConfirm={confirmDeleteRecipe}
+      />
     </div>
   );
 }

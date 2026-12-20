@@ -1,17 +1,18 @@
 import { Icon } from '../shared/ui/Icon';
 
-export type TabId = 'home' | 'categories' | 'shopping' | 'myrecipes';
+export type TabId = 'home' | 'categories' | 'myrecipes' | 'pantry' | 'shopping';
 
 const TABS: { id: TabId; label: string; icon: string }[] = [
   { id: 'home', label: 'Inicio', icon: 'home' },
   { id: 'categories', label: 'Explorar', icon: 'explore' },
   { id: 'myrecipes', label: 'Recetas', icon: 'menu_book' },
+  { id: 'pantry', label: 'Despensa', icon: 'kitchen' },
   { id: 'shopping', label: 'Compra', icon: 'shopping_basket' },
 ];
 
 interface BottomNavProps {
   active: TabId | null;
-  /** Recetas guardadas en la lista de la compra (persistidas en la BD). */
+  /** Entradas de la lista de la compra: recetas activas y productos extra. */
   shoppingCount: number;
   onTab: (tab: TabId) => void;
 }
@@ -31,7 +32,7 @@ export function BottomNav({ active, shoppingCount, onTab }: BottomNavProps) {
               aria-current={isActive ? 'page' : undefined}
               aria-label={
                 badge !== null
-                  ? `${tab.label} (${badge} ${badge === 1 ? 'receta' : 'recetas'} en la lista)`
+                  ? `${tab.label} (${badge} ${badge === 1 ? 'elemento' : 'elementos'} en la lista)`
                   : undefined
               }
               onClick={() => onTab(tab.id)}

@@ -1,11 +1,30 @@
 import { useCallback, useEffect, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
-import type { AppState, Recipe, ShoppingState } from '../shared/domain/types';
+import type {
+  AppState,
+  PantryQuantity,
+  PantryState,
+  Recipe,
+  ShoppingState,
+} from '../shared/domain/types';
+import {
+  addOwnedIngredient,
+  canonicalIngredientKey,
+  prunePantryQuantities,
+  removeOwnedIngredient,
+  toggleOwnedIngredient,
+  withPantryQuantity,
+} from '../shared/domain/ingredients';
+import { buildShoppingItems, shortTitle } from '../shared/domain/shoppingList';
+import { scaleAmount, servingsFactor } from '../shared/domain/amounts';
 import {
   clearSeedShoppingPreset,
   db,
+  getPantry,
   getShopping,
+  migrateCheckedKeysToPantry,
   migrateLegacyIfNeeded,
+  setPantry,
   setShopping,
 } from '../shared/data/db';
 
@@ -27,6 +46,7 @@ export function useRecetarium() {
     let alive = true;
     migrateLegacyIfNeeded()
       .then(() => clearSeedShoppingPreset())
+      .then(() => migrateCheckedKeysToPantry())
       .catch((err) => console.error('Recetarium DB: migración:', err))
       .finally(() => {
         if (alive) setReady(true);
@@ -38,18 +58,22 @@ export function useRecetarium() {
 
   const recipes = useLiveQuery(() => db.recipes.orderBy('createdAt').toArray(), [ready]);
   const shoppingRow = useLiveQuery(() => db.settings.get('shopping'), [ready]);
+  const pantryRow = useLiveQuery(() => db.settings.get('pantry'), [ready]);
 
   const state: AppState | undefined =
-    ready && recipes && shoppingRow
+    ready && recipes && shoppingRow && pantryRow
       ? {
           recipes,
           shopping:
             (shoppingRow.value as ShoppingState | undefined) ?? {
               selectedRecipeIds: [],
-              checkedKeys: [],
               extras: [],
               removedKeys: [],
             },
+          pantry: (pantryRow.value as PantryState | undefined) ?? {
+            owned: [],
+            quantities: {},
+          },
         }
       : undefined;
 
@@ -86,6 +110,9 @@ export function useRecetarium() {
           servingsByRecipe,
           selectedRecipeIds: shopping.selectedRecipeIds.filter((r) => r !== id),
           removedKeys: (shopping.removedKeys ?? []).filter((k) => !k.startsWith(`${id}#`)),
+          purchasedKeys: (shopping.purchasedKeys ?? []).filter(
+            (k) => !k.startsWith(`${id}#`),
+          ),
         });
       });
     });
@@ -105,6 +132,9 @@ export function useRecetarium() {
         removedKeys: wasSelected
           ? shopping.removedKeys
           : (shopping.removedKeys ?? []).filter((k) => !k.startsWith(`${id}#`)),
+        purchasedKeys: wasSelected
+          ? shopping.purchasedKeys
+          : (shopping.purchasedKeys ?? []).filter((k) => !k.startsWith(`${id}#`)),
       });
     });
   }, []);
@@ -118,6 +148,7 @@ export function useRecetarium() {
           ? shopping.selectedRecipeIds.filter((r) => r !== id)
           : [...shopping.selectedRecipeIds, id],
         removedKeys: (shopping.removedKeys ?? []).filter((k) => !k.startsWith(`${id}#`)),
+        purchasedKeys: (shopping.purchasedKeys ?? []).filter((k) => !k.startsWith(`${id}#`)),
       });
     });
   }, []);
@@ -125,12 +156,13 @@ export function useRecetarium() {
   const removeShoppingItem = useCallback((key: string) => {
     run(async () => {
       const shopping = await getShopping();
+      const purchasedKeys = (shopping.purchasedKeys ?? []).filter((k) => k !== key);
       if (key.startsWith('extra:')) {
         const extraId = key.slice('extra:'.length);
         await setShopping({
           ...shopping,
           extras: shopping.extras.filter((e) => e.id !== extraId),
-          checkedKeys: shopping.checkedKeys.filter((k) => k !== key),
+          purchasedKeys,
         });
         return;
       }
@@ -138,23 +170,39 @@ export function useRecetarium() {
       await setShopping({
         ...shopping,
         removedKeys: [...(shopping.removedKeys ?? []), key],
-        checkedKeys: shopping.checkedKeys.filter((k) => k !== key),
+        purchasedKeys,
       });
     });
   }, []);
 
+  /**
+   * Cambia las raciones de una receta (en memoria) y, si esa receta ya está en
+   * la compra, actualiza allí sus raciones y las cantidades de sus faltantes
+   * para que no se compre de menos.
+   */
   const setRecipeServings = useCallback((id: string, servings: number) => {
     setSessionServings((prev) => ({ ...prev, [id]: servings }));
-  }, []);
-
-  const toggleShoppingChecked = useCallback((key: string) => {
     run(async () => {
+      const recipe = await db.recipes.get(id);
+      if (!recipe) return;
       const shopping = await getShopping();
+      const factor = servingsFactor(servings, recipe.portions);
+      const selected = shopping.selectedRecipeIds.includes(id);
+      let extrasChanged = false;
+      const extras = shopping.extras.map((extra) => {
+        if (extra.recipeId !== id) return extra;
+        const ingredient = recipe.ingredients.find((ing) => ing.name === extra.text);
+        if (!ingredient) return extra;
+        extrasChanged = true;
+        return { ...extra, amount: scaleAmount(ingredient.amount, factor) };
+      });
+      if (!selected && !extrasChanged) return;
       await setShopping({
         ...shopping,
-        checkedKeys: shopping.checkedKeys.includes(key)
-          ? shopping.checkedKeys.filter((k) => k !== key)
-          : [...shopping.checkedKeys, key],
+        extras,
+        ...(selected
+          ? { servingsByRecipe: { ...shopping.servingsByRecipe, [id]: servings } }
+          : {}),
       });
     });
   }, []);
@@ -171,10 +219,114 @@ export function useRecetarium() {
     });
   }, []);
 
-  const clearShoppingChecks = useCallback(() => {
+  /** Marca o desmarca un ítem de la compra como ya comprado (en la cesta). */
+  const toggleShoppingPurchased = useCallback((key: string) => {
     run(async () => {
       const shopping = await getShopping();
-      await setShopping({ ...shopping, checkedKeys: [] });
+      const purchased = shopping.purchasedKeys ?? [];
+      await setShopping({
+        ...shopping,
+        purchasedKeys: purchased.includes(key)
+          ? purchased.filter((k) => k !== key)
+          : [...purchased, key],
+      });
+    });
+  }, []);
+
+  /** Desmarca todos los ítems comprados; no toca la despensa. */
+  const clearShoppingPurchased = useCallback(() => {
+    run(async () => {
+      const shopping = await getShopping();
+      if ((shopping.purchasedKeys ?? []).length === 0) return;
+      await setShopping({ ...shopping, purchasedKeys: [] });
+    });
+  }, []);
+
+  /** Finaliza la compra: vacía por completo la lista (la despensa no cambia). */
+  const finishShopping = useCallback(() => {
+    run(async () => {
+      await setShopping({
+        selectedRecipeIds: [],
+        extras: [],
+        removedKeys: [],
+        purchasedKeys: [],
+      });
+    });
+  }, []);
+
+  /** Añade a la compra faltantes de una receta como productos extra con su cantidad. */
+  const addMissingToShopping = useCallback(
+    (recipeId: string, names: string[], servings?: number) => {
+      if (names.length === 0) return;
+      run(async () => {
+        const recipes = await db.recipes.toArray();
+        const recipe = recipes.find((r) => r.id === recipeId);
+        if (!recipe) return;
+
+        const factor = servings ? servingsFactor(servings, recipe.portions) : 1;
+        const shopping = await getShopping();
+        const existingKeys = new Set(
+          buildShoppingItems(recipes, shopping).map((item) => canonicalIngredientKey(item.name)),
+        );
+        const extras = [...shopping.extras];
+        const stamp = Date.now();
+        let added = 0;
+
+        for (const name of names) {
+          const ingredient = recipe.ingredients.find((ing) => ing.name === name);
+          if (!ingredient) continue;
+          const key = canonicalIngredientKey(ingredient.name);
+          if (!key || existingKeys.has(key)) continue;
+          existingKeys.add(key);
+          extras.push({
+            id: `extra-${stamp}-${added}`,
+            text: ingredient.name,
+            amount: scaleAmount(ingredient.amount, factor),
+            aisle: ingredient.aisle,
+            sourceLabel: shortTitle(recipe.title),
+            recipeId: recipe.id,
+          });
+          added += 1;
+        }
+
+        if (added > 0) await setShopping({ ...shopping, extras });
+      });
+    },
+    [],
+  );
+
+  const togglePantryOwned = useCallback((name: string) => {
+    run(async () => {
+      const pantry = await getPantry();
+      const owned = toggleOwnedIngredient(pantry.owned, name);
+      await setPantry(prunePantryQuantities({ ...pantry, owned }));
+    });
+  }, []);
+
+  const addPantryOwned = useCallback((name: string) => {
+    const trimmed = name.trim();
+    if (!trimmed) return;
+    run(async () => {
+      const pantry = await getPantry();
+      const next = addOwnedIngredient(pantry.owned, trimmed);
+      if (next !== pantry.owned) await setPantry({ ...pantry, owned: next });
+    });
+  }, []);
+
+  const removePantryOwned = useCallback((name: string) => {
+    run(async () => {
+      const pantry = await getPantry();
+      const next = removeOwnedIngredient(pantry.owned, name);
+      if (next !== pantry.owned) {
+        await setPantry(prunePantryQuantities({ ...pantry, owned: next }));
+      }
+    });
+  }, []);
+
+  const setPantryQuantity = useCallback((name: string, quantity: PantryQuantity | null) => {
+    run(async () => {
+      const pantry = await getPantry();
+      await setPantry(withPantryQuantity(pantry, name, quantity));
     });
   }, []);
 
@@ -188,9 +340,15 @@ export function useRecetarium() {
     saveRecipeToShopping,
     toggleShoppingRecipe,
     removeShoppingItem,
-    toggleShoppingChecked,
     addShoppingExtra,
-    clearShoppingChecks,
+    toggleShoppingPurchased,
+    clearShoppingPurchased,
+    finishShopping,
+    addMissingToShopping,
+    togglePantryOwned,
+    addPantryOwned,
+    removePantryOwned,
+    setPantryQuantity,
   };
 }
 

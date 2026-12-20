@@ -57,19 +57,57 @@ export interface Recipe {
 export interface ShoppingExtra {
   id: string;
   text: string;
+  /** Cantidad opcional (p. ej. al añadir un faltante de una receta). */
+  amount?: string;
+  /** Pasillo opcional para colocar el extra en su sección de la compra. */
+  aisle?: Aisle;
+  /** Origen opcional mostrado como subtítulo (p. ej. "Shakshuka"). */
+  sourceLabel?: string;
+  /** Receta de la que procede (permite rescalar su cantidad al cambiar raciones). */
+  recipeId?: string;
 }
 
 export interface ShoppingState {
   selectedRecipeIds: string[];
-  checkedKeys: string[];
   extras: ShoppingExtra[];
   /** Raciones elegidas por receta; si falta, se usan las de la receta. */
   servingsByRecipe?: Record<string, number>;
   /** Claves de ingredientes eliminados manualmente de la lista ("receta#índice"). */
   removedKeys?: string[];
+  /** Claves de ítems ya comprados / en la cesta (independiente de la despensa). */
+  purchasedKeys?: string[];
+}
+
+/** Unidades disponibles para anotar cantidades en la despensa. */
+export const PANTRY_UNITS = [
+  'uds',
+  'g',
+  'kg',
+  'ml',
+  'l',
+  'cdas',
+  'cdtas',
+  'manojos',
+  'sobres',
+  'pizcas',
+] as const;
+
+export type PantryUnit = (typeof PANTRY_UNITS)[number];
+
+export interface PantryQuantity {
+  value: number;
+  unit: PantryUnit;
+}
+
+/** Ingredientes que hay en casa (misma despensa para Despensa y Compra). */
+export interface PantryState {
+  owned: string[];
+  /** Cantidad disponible por clave canónica de ingrediente. */
+  quantities?: Record<string, PantryQuantity>;
 }
 
 export interface AppState {
   recipes: Recipe[];
   shopping: ShoppingState;
+  pantry: PantryState;
 }

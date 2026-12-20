@@ -112,7 +112,9 @@ export const seedState: AppState = {
   recipes: seedRecipes,
   shopping: {
     selectedRecipeIds: [],
-    checkedKeys: [],
     extras: [],
+  },
+  pantry: {
+    owned: [],
   },
 };

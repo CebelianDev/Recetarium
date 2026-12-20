@@ -3,35 +3,43 @@ import type { ShoppingState } from '../../../shared/domain/types';
 import type { Recipe } from '../../../shared/domain/types';
 import { Icon } from '../../../shared/ui/Icon';
 import { EmptyState } from '../../../shared/ui/RecipeCards';
+import { Modal } from '../../../shared/ui/Modal';
+import { countShoppingEntries } from '../../../shared/domain/shoppingList';
 import { shortTitle, useShoppingList } from '../application/useShoppingList';
 
 interface ShoppingPageProps {
   recipes: Recipe[];
   shopping: ShoppingState;
-  onBack: () => void;
   onToggleRecipe: (id: string) => void;
   onAddRecipe: (id: string, servings: number) => void;
   onRemoveItem: (key: string) => void;
-  onToggleChecked: (key: string) => void;
+  onTogglePurchased: (key: string) => void;
   onAddExtra: (text: string) => void;
-  onClearChecks: () => void;
+  onClearPurchased: () => void;
+  onFinishShopping: () => void;
 }
 
 export function ShoppingPage({
   recipes,
   shopping,
-  onBack,
   onToggleRecipe,
   onAddRecipe,
   onRemoveItem,
-  onToggleChecked,
+  onTogglePurchased,
   onAddExtra,
-  onClearChecks,
+  onClearPurchased,
+  onFinishShopping,
 }: ShoppingPageProps) {
   const [extraText, setExtraText] = useState('');
   const [pickerOpen, setPickerOpen] = useState(false);
+  const [finishOpen, setFinishOpen] = useState(false);
   const [pickerServings, setPickerServings] = useState<Record<string, number>>({});
-  const { groups, selectedRecipes, servingsOf, remaining } = useShoppingList(recipes, shopping);
+  const { groups, selectedRecipes, servingsOf } = useShoppingList(
+    recipes,
+    shopping,
+  );
+  // Mismo conteo que el badge de la navbar de Compra.
+  const entryCount = countShoppingEntries(recipes, shopping);
 
   const notSelected = recipes.filter((r) => !shopping.selectedRecipeIds.includes(r.id));
 
@@ -45,17 +53,15 @@ export function ShoppingPage({
   return (
     <main className="page with-nav">
       <header className="screen-head">
-        <button type="button" className="icon-btn" aria-label="Volver" onClick={onBack}>
-          <Icon name="arrow_back" size={22} />
-        </button>
+        <span aria-hidden="true" style={{ width: 44, flexShrink: 0 }} />
         <h1 className="t-headline-md grow text-center" style={{ margin: 0 }}>
           Lista de la compra
         </h1>
         <button
           type="button"
           className="icon-btn"
-          aria-label="Desmarcar todos los ingredientes"
-          onClick={onClearChecks}
+          aria-label="Desmarcar todos los ingredientes comprados de la lista"
+          onClick={onClearPurchased}
         >
           <Icon name="restart_alt" size={20} />
         </button>
@@ -64,12 +70,9 @@ export function ShoppingPage({
       <div className="stack">
         <section className="banner-dark" aria-label="Resumen de compra" style={{ cursor: 'default' }}>
           <span style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-            <span className="banner-eyebrow">
-              {selectedRecipes.length}{' '}
-              {selectedRecipes.length === 1 ? 'receta activa' : 'recetas activas'}
-            </span>
+            <span className="banner-eyebrow">En la lista</span>
             <span className="banner-title num">
-              {remaining === 0 ? 'Todo en la cesta' : `${remaining} por comprar`}
+              {entryCount} {entryCount === 1 ? 'elemento' : 'elementos'}
             </span>
           </span>
           <span className="sum-icon">
@@ -180,15 +183,13 @@ export function ShoppingPage({
           />
         ) : (
           <section aria-label="Ingredientes por pasillo" style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
-            {groups.map((group, gi) => (
+            {groups.map((group) => (
               <div key={group.aisle} style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
                 <div className="aisle-head">
                   <h3 className="t-title-md" style={{ margin: 0 }}>
                     {group.aisle}
                   </h3>
-                  <span className={`aisle-count num${gi === 0 ? '' : ' soft'}`}>
-                    {group.items.length}
-                  </span>
+                  <span className="aisle-count num">{group.items.length}</span>
                 </div>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
                   {group.items.map((item) => (
@@ -200,12 +201,12 @@ export function ShoppingPage({
                         <input
                           type="checkbox"
                           checked={item.checked}
-                          onChange={() => onToggleChecked(item.key)}
+                          onChange={() => onTogglePurchased(item.key)}
                         />
                         <span className="check-main">
                           <span className="check-name">{item.name}</span>
                           <span className="check-sub">
-                            {item.checked ? 'En despensa' : item.sourceLabel}
+                            {item.checked ? 'En la cesta' : item.sourceLabel}
                           </span>
                         </span>
                       </label>
@@ -225,7 +226,33 @@ export function ShoppingPage({
             ))}
           </section>
         )}
+
+        {groups.length > 0 && (
+          <button
+            type="button"
+            className="btn-primary"
+            onClick={() => setFinishOpen(true)}
+          >
+            <Icon name="check_circle" size={20} />
+            Finalizar compra
+          </button>
+        )}
       </div>
+
+      <Modal
+        open={finishOpen}
+        title="¿Finalizar la compra?"
+        description="Se vaciará toda la lista de la compra. Tu despensa y tus cantidades no cambiarán."
+        icon="shopping_basket"
+        tone="danger"
+        confirmLabel="Vaciar lista"
+        cancelLabel="Cancelar"
+        onClose={() => setFinishOpen(false)}
+        onConfirm={() => {
+          setFinishOpen(false);
+          onFinishShopping();
+        }}
+      />
     </main>
   );
 }
