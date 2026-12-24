@@ -7,7 +7,7 @@ export type HomeChip = 'Todas' | 'Rápidas' | Category;
 
 export const HOME_CHIPS: HomeChip[] = ['Todas', 'Rápidas', 'Desayunos', 'Postres'];
 
-export function useHomeFeed(recipes: Recipe[], filters: SearchFilters) {
+export function useHomeFeed(recipes: Recipe[], filters: SearchFilters = { query: '', time: null, difficulty: null, category: null }) {
   const [chip, setChip] = useState<HomeChip>('Todas');
 
   const searchResults = useSearchRecipes(recipes, filters);
