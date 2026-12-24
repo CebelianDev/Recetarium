@@ -47,7 +47,7 @@ export function SearchPage({ recipes, initial, onOpenRecipe, onBack }: SearchPag
     setFilters({ query: '', time: null, difficulty: null, category: null });
 
   return (
-    <main className="page">
+    <main className="page subpage">
       <header className="screen-head">
         <button type="button" className="icon-btn" aria-label="Volver al inicio" onClick={onBack}>
           <Icon name="arrow_back" size={22} />

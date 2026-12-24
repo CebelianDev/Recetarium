@@ -1,4 +1,6 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useReducer, useRef, useState } from 'react';
+import { App as CapacitorApp } from '@capacitor/app';
+import type { PluginListenerHandle } from '@capacitor/core';
 import type { Recipe } from '../shared/domain/types';
 import { HomePage } from '../features/home/presentation/HomePage';
 import { CategoriesPage } from '../features/categories/presentation/CategoriesPage';
@@ -12,80 +14,68 @@ import { PantryPage } from '../features/pantry/presentation/PantryPage';
 import { CookablePage } from '../features/pantry/presentation/CookablePage';
 import { countShoppingEntries } from '../shared/domain/shoppingList';
 import { Modal } from '../shared/ui/Modal';
-import { Icon } from '../shared/ui/Icon';
+import { BrandMark } from '../shared/ui/BrandMark';
 import { BottomNav, type TabId } from './Layout';
+import {
+  initialNavState,
+  navigationReducer,
+  tabOfRoute,
+  type Route,
+} from './navigation';
 import { useRecetarium } from './useRecetarium';
-
-type Route =
-  | { name: 'home' }
-  | { name: 'categories' }
-  | { name: 'search' }
-  | { name: 'detail'; id: string }
-  | { name: 'create'; editId?: string }
-  | { name: 'myrecipes' }
-  | { name: 'pantry' }
-  | { name: 'pantry-results' }
-  | { name: 'shopping' };
-
-const TAB_ROUTES: Record<TabId, Route> = {
-  home: { name: 'home' },
-  categories: { name: 'categories' },
-  myrecipes: { name: 'myrecipes' },
-  pantry: { name: 'pantry' },
-  shopping: { name: 'shopping' },
-};
-
-const ROUTE_TABS: Partial<Record<Route['name'], TabId | null>> = {
-  home: 'home',
-  categories: 'categories',
-  myrecipes: 'myrecipes',
-  pantry: 'pantry',
-  'pantry-results': 'pantry',
-  shopping: 'shopping',
-  detail: null,
-};
 
 export default function App() {
   const store = useRecetarium();
   const { state } = store;
 
-  const [route, setRoute] = useState<Route>({ name: 'home' });
-  const [, setHistory] = useState<Route[]>([]);
+  const [nav, dispatch] = useReducer(navigationReducer, initialNavState);
+  const { route, history } = nav;
   const [recipeToDelete, setRecipeToDelete] = useState<{ id: string; title: string } | null>(
     null,
   );
+  const deleteModalOpenRef = useRef(false);
+  deleteModalOpenRef.current = recipeToDelete !== null;
   const [searchPrefill, setSearchPrefill] = useState<{
     value: SearchPrefill | undefined;
     nonce: number;
   }>({ value: undefined, nonce: 0 });
 
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [route]);
-
   const goTab = useCallback((tab: TabId) => {
-    setHistory([]);
-    setRoute(TAB_ROUTES[tab]);
+    dispatch({ type: 'openTab', tab });
   }, []);
 
   const push = useCallback((next: Route) => {
-    setRoute((current) => {
-      setHistory((h) => [...h, current]);
-      return next;
-    });
+    dispatch({ type: 'push', route: next });
   }, []);
 
   const back = useCallback(() => {
-    setHistory((h) => {
-      if (h.length === 0) {
-        setRoute({ name: 'home' });
-        return h;
-      }
-      const previous = h[h.length - 1];
-      setRoute(previous);
-      return h.slice(0, -1);
-    });
+    dispatch({ type: 'back' });
   }, []);
+
+  // El botón Atrás de Android sigue exactamente la misma pila que el «Volver» de la app.
+  useEffect(() => {
+    let cancelled = false;
+    let listener: PluginListenerHandle | undefined;
+    CapacitorApp.addListener('backButton', () => {
+      if (deleteModalOpenRef.current) {
+        setRecipeToDelete(null);
+        return;
+      }
+      if (history.length > 0) dispatch({ type: 'back' });
+      else CapacitorApp.exitApp();
+    }).then((handle) => {
+      if (cancelled) handle.remove();
+      else listener = handle;
+    });
+    return () => {
+      cancelled = true;
+      listener?.remove();
+    };
+  }, [history.length]);
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [route]);
 
   const openRecipe = useCallback(
     (id: string) => push({ name: 'detail', id }),
@@ -104,8 +94,11 @@ export default function App() {
     (recipe: Recipe, isEdit: boolean) => {
       if (isEdit) store.updateRecipe(recipe);
       else store.addRecipe(recipe);
-      setHistory([{ name: 'myrecipes' }]);
-      setRoute({ name: 'detail', id: recipe.id });
+      dispatch({
+        type: 'resetTo',
+        history: [{ name: 'myrecipes' }],
+        route: { name: 'detail', id: recipe.id },
+      });
     },
     [store],
   );
@@ -125,8 +118,9 @@ export default function App() {
     setRecipeToDelete(null);
   }, [recipeToDelete, store]);
 
-  const showNav = route.name !== 'search' && route.name !== 'create';
-  const activeTab = ROUTE_TABS[route.name] ?? null;
+  // La barra inferior solo aparece en las 5 raíces de pestaña.
+  const activeTab = tabOfRoute(route);
+  const showNav = activeTab !== null;
 
   const detailRecipe =
     route.name === 'detail' ? state?.recipes.find((r) => r.id === route.id) : undefined;
@@ -147,9 +141,7 @@ export default function App() {
           className="page"
           style={{ alignItems: 'center', justifyContent: 'center' }}
         >
-          <span className="brand-badge">
-            <Icon name="skillet" size={24} />
-          </span>
+          <BrandMark />
           <span className="t-headline-lg">Recetarium</span>
         </main>
       </div>

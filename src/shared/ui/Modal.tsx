@@ -140,7 +140,7 @@ export function Modal({
                 )}
                 <button
                   type="button"
-                  className={`btn-primary modal-btn${tone === 'danger' ? ' btn-terracotta' : ''}`}
+                  className={`btn-primary modal-btn${tone === 'danger' ? ' btn-accent' : ''}`}
                   onClick={onConfirm}
                 >
                   {confirmLabel ?? 'Aceptar'}

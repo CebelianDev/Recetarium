@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { Recipe } from '../../../shared/domain/types';
 import { Icon } from '../../../shared/ui/Icon';
+import { BrandMark } from '../../../shared/ui/BrandMark';
 import type { SearchPrefill } from '../../search/domain/searchTypes';
 
 interface CategoriesPageProps {
@@ -30,7 +31,7 @@ const CATEGORY_DEFS: CategoryDef[] = [
     name: 'Almuerzos',
     icon: 'lunch_dining',
     cardClass: 'warm',
-    iconClass: 'terracotta',
+    iconClass: 'accent',
     count: (rs) => rs.filter((r) => r.category === 'Almuerzos').length,
     prefill: { category: 'Almuerzos' },
   },
@@ -46,7 +47,7 @@ const CATEGORY_DEFS: CategoryDef[] = [
     name: 'Postres',
     icon: 'cake',
     cardClass: 'soft',
-    iconClass: 'terracotta',
+    iconClass: 'accent',
     count: (rs) => rs.filter((r) => r.category === 'Postres').length,
     prefill: { category: 'Postres' },
   },
@@ -62,7 +63,7 @@ const CATEGORY_DEFS: CategoryDef[] = [
     name: 'Rápidas',
     icon: 'bolt',
     cardClass: 'plain',
-    iconClass: 'terracotta',
+    iconClass: 'accent',
     count: (rs) => rs.filter((r) => r.minutes <= 20).length,
     prefill: { time: 'lt30' },
   },
@@ -81,9 +82,7 @@ export function CategoriesPage({ recipes, onOpenSearch }: CategoriesPageProps) {
     <main className="page with-nav">
       <header className="screen-head top-xl">
         <div className="head-left">
-          <span className="brand-badge sm">
-            <Icon name="skillet" size={22} />
-          </span>
+          <BrandMark small />
           <div className="head-text">
             <span className="head-kicker">Explorar por tipo</span>
             <span className="head-title">Categorías</span>

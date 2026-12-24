@@ -78,7 +78,7 @@ export function CookablePage({
   ].filter((section) => (filter === 'all' || filter === section.key) && section.items.length > 0);
 
   return (
-    <main className="page with-nav">
+    <main className="page subpage">
       <header className="screen-head">
         <button type="button" className="icon-btn" aria-label="Volver" onClick={onBack}>
           <Icon name="arrow_back" size={22} />

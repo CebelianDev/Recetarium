@@ -1,5 +1,6 @@
 import type { Recipe } from '../../../shared/domain/types';
 import { Icon } from '../../../shared/ui/Icon';
+import { BrandMark } from '../../../shared/ui/BrandMark';
 import { EmptyState, RecipeRowCard } from '../../../shared/ui/RecipeCards';
 
 interface MyRecipesPageProps {
@@ -23,9 +24,7 @@ export function MyRecipesPage({
     <main className="page with-nav">
       <header className="screen-head top-xl">
         <div className="head-left">
-          <span className="brand-badge sm">
-            <Icon name="skillet" size={22} />
-          </span>
+          <BrandMark small />
           <div className="head-text">
             <span className="head-kicker">Tu cuaderno personal</span>
             <span className="head-title">Mis recetas</span>

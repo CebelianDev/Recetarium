@@ -137,7 +137,7 @@ export function CreatePage({ initial, onSave, onCancel }: CreatePageProps) {
   };
 
   return (
-    <main className="page">
+    <main className="page subpage">
       <header className="screen-head" style={{ borderBottom: '1px solid var(--border)' }}>
         <button type="button" className="icon-btn" aria-label="Cancelar y volver" onClick={onCancel}>
           <Icon name="close" size={22} />

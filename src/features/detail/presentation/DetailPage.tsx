@@ -31,7 +31,7 @@ export function DetailPage({
 
   if (!recipe) {
     return (
-      <main className="page with-nav">
+      <main className="page subpage">
         <EmptyState
           icon="search_off"
           title="Receta no encontrada"
@@ -78,7 +78,7 @@ export function DetailPage({
   const adjusted = servings !== recipe.portions;
 
   return (
-    <main className="page with-nav">
+    <main className="page subpage">
       <header className="screen-head">
         <button type="button" className="icon-btn" aria-label="Volver" onClick={onBack}>
           <Icon name="arrow_back" size={22} />

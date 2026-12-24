@@ -1,10 +1,10 @@
 /* Recetarium — sistema de diseño (tokens exportados de Stitch / tailwind.config) */
 :root {
-  --terracotta: #ff2e54;
-  --on-terracotta: #0e0e12;
-  --terracotta-deep: #24242e;
+  --accent: #00B3C8;
+  --on-accent: #0e0e12;
+  --accent-deep: #24242e;
   --lime: #d9ff00;
-  --terracotta-soft: #eaff66;
+  --accent-soft: #eaff66;
   --cream: #f9f9f6;
   --warm: #f0f0ea;
   --soft: #e4e4dc;
@@ -15,7 +15,7 @@
   --border: #c8c8be;
   --success: #00c48c;
   --warning: #ffb800;
-  --error: #d90429;
+  --error: #00A878;
   --radius-sm: 2px;
   --radius: 4px;
   --radius-md: 6px;
@@ -100,6 +100,10 @@ textarea {
 
 .page.with-nav {
   padding-bottom: 120px;
+}
+
+.page.subpage {
+  padding-bottom: calc(40px + env(safe-area-inset-bottom));
 }
 
 .stack {
@@ -252,12 +256,7 @@ textarea {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: var(--terracotta-soft);
-  border: 1px solid var(--border);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--ink);
+  object-fit: cover;
   flex-shrink: 0;
 }
 
@@ -281,7 +280,7 @@ textarea {
 }
 
 .icon-btn.soft {
-  background: var(--terracotta-soft);
+  background: var(--accent-soft);
 }
 
 .icon-btn:active {
@@ -304,7 +303,7 @@ textarea {
 
 .searchbar:focus-within,
 .searchbar.active {
-  border-color: var(--terracotta);
+  border-color: var(--accent);
 }
 
 .searchbar > .material-symbols-outlined {
@@ -331,11 +330,35 @@ textarea {
   color: var(--ink-2);
 }
 
+/* Contenedor relativo del buscador para el desplegable de filtros. */
+.searchbar-wrap {
+  position: relative;
+}
+
+/* Desplegable inline con las opciones de búsqueda (tiempo, dificultad, tipo de plato). */
+.filters-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+  padding: 12px;
+  min-width: 280px;
+  max-width: 340px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+
 .sb-iconbtn {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: var(--terracotta-soft);
+  background: var(--accent-soft);
   color: var(--ink);
   display: inline-flex;
   align-items: center;
@@ -464,7 +487,7 @@ textarea {
 }
 
 .btn-primary:active {
-  background: var(--terracotta-deep);
+  background: var(--accent-deep);
 }
 
 .btn-primary.lg {
@@ -488,9 +511,9 @@ textarea {
   line-height: 20px;
 }
 
-.btn-terracotta {
-  background: var(--terracotta);
-  color: var(--on-terracotta);
+.btn-accent {
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 .link-btn {
@@ -833,13 +856,14 @@ textarea {
   position: absolute;
   top: 16px;
   left: 16px;
+  opacity: 0.7;
   display: inline-flex;
   align-items: center;
   gap: 4px;
   padding: 4px 12px;
   border-radius: 999px;
-  background: var(--terracotta);
-  color: var(--on-terracotta);
+  background: var(--accent);
+  color: var(--on-accent);
   font-family: var(--font-mono);
   font-size: 13px;
   line-height: 18px;
@@ -912,7 +936,7 @@ textarea {
   gap: 4px;
   padding: 4px 8px;
   border-radius: 999px;
-  background: var(--terracotta-soft);
+  background: var(--accent-soft);
   font-weight: 700;
   font-size: 12px;
   line-height: 16px;
@@ -936,7 +960,7 @@ textarea {
 }
 
 .banner-eyebrow {
-  color: var(--terracotta-soft);
+  color: var(--accent-soft);
   font-weight: 700;
   font-size: 12px;
   line-height: 16px;
@@ -983,7 +1007,7 @@ textarea {
 }
 
 .cat-card.soft {
-  background: var(--terracotta-soft);
+  background: var(--accent-soft);
 }
 
 .cat-card.warm {
@@ -1008,9 +1032,9 @@ textarea {
   color: var(--lime);
 }
 
-.cat-icon.terracotta {
-  background: var(--terracotta);
-  color: var(--on-terracotta);
+.cat-icon.accent {
+  background: var(--accent);
+  color: var(--on-accent);
 }
 
 .cat-icon.success {
@@ -1080,7 +1104,7 @@ textarea {
 }
 
 .input:focus {
-  border-color: var(--terracotta);
+  border-color: var(--accent);
   box-shadow: 0 0 0 3px rgb(255 46 84 / 0.15);
 }
 
@@ -1137,7 +1161,7 @@ select.input {
 }
 
 .photo-drop:active {
-  border-color: var(--terracotta);
+  border-color: var(--accent);
 }
 
 .seg {
@@ -1291,8 +1315,8 @@ select.input {
   left: 16px;
   padding: 4px 12px;
   border-radius: 999px;
-  background: var(--terracotta);
-  color: var(--on-terracotta);
+  background: var(--accent);
+  color: var(--on-accent);
   font-weight: 700;
   font-size: 12px;
   line-height: 16px;
@@ -1305,7 +1329,7 @@ select.input {
   gap: 8px;
   padding: 16px;
   border-radius: var(--radius-md);
-  background: var(--terracotta-soft);
+  background: var(--accent-soft);
   border: 1px solid var(--border);
 }
 
@@ -1603,7 +1627,7 @@ select.input {
   width: 48px;
   height: 48px;
   border-radius: var(--radius-md);
-  background: var(--terracotta-soft);
+  background: var(--accent-soft);
   color: var(--ink);
   display: flex;
   align-items: center;
@@ -1784,7 +1808,7 @@ select.input {
 }
 
 .nav-item.active {
-  background: var(--terracotta-soft);
+  background: var(--accent-soft);
   color: var(--ink);
 }
 
@@ -1942,7 +1966,7 @@ select.input {
   font-size: 11px;
   line-height: 15px;
   font-weight: 700;
-  color: var(--terracotta-soft);
+  color: var(--accent-soft);
 }
 
 .pantry-note {
@@ -2213,7 +2237,7 @@ select.input {
 }
 
 .pantry-match.warn {
-  background: var(--terracotta-soft);
+  background: var(--accent-soft);
   color: var(--ink);
 }
 
@@ -2316,7 +2340,7 @@ select.input {
 }
 
 .pantry-add-all:active {
-  background: var(--terracotta-deep);
+  background: var(--accent-deep);
 }
 
 /* ---------- Modal interno ---------- */
@@ -2393,7 +2417,7 @@ html.modal-open body {
 }
 
 .modal-card.is-danger .modal-icon {
-  background: var(--terracotta-soft);
+  background: var(--accent-soft);
   color: var(--ink);
 }
 
@@ -2427,18 +2451,18 @@ html.modal-open body {
 }
 
 .modal-actions .btn-primary.modal-btn,
-.modal-actions .btn-primary.modal-btn.btn-terracotta {
+.modal-actions .btn-primary.modal-btn.btn-accent {
   background: var(--lime);
   color: var(--ink);
 }
 
 .modal-actions .btn-primary.modal-btn:active,
-.modal-actions .btn-primary.modal-btn.btn-terracotta:active {
-  background: var(--terracotta-soft);
+.modal-actions .btn-primary.modal-btn.btn-accent:active {
+  background: var(--accent-soft);
 }
 
 .modal-actions .btn-secondary.modal-btn {
-  background: var(--terracotta-deep);
+  background: var(--accent-deep);
   color: var(--cream);
   border: 1px solid #3a3a46;
 }
