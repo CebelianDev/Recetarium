@@ -3,7 +3,7 @@ import { App as CapacitorApp } from '@capacitor/app';
 import type { PluginListenerHandle } from '@capacitor/core';
 import type { Recipe } from '../shared/domain/types';
 import { HomePage } from '../features/home/presentation/HomePage';
-import { CategoriesPage } from '../features/categories/presentation/CategoriesPage';
+import { CollectionPage } from '../features/home/presentation/CollectionPage';
 import { SearchPage } from '../features/search/presentation/SearchPage';
 import type { SearchPrefill } from '../features/search/domain/searchTypes';
 import { DetailPage } from '../features/detail/presentation/DetailPage';
@@ -35,10 +35,6 @@ export default function App() {
   );
   const deleteModalOpenRef = useRef(false);
   deleteModalOpenRef.current = recipeToDelete !== null;
-  const [searchPrefill, setSearchPrefill] = useState<{
-    value: SearchPrefill | undefined;
-    nonce: number;
-  }>({ value: undefined, nonce: 0 });
 
   const goTab = useCallback((tab: TabId) => {
     dispatch({ type: 'openTab', tab });
@@ -82,10 +78,10 @@ export default function App() {
     [push],
   );
 
-  const openSearch = useCallback(
-    (prefill?: SearchPrefill) => {
-      setSearchPrefill((s) => ({ value: prefill, nonce: s.nonce + 1 }));
-      push({ name: 'search' });
+  // «Ver todo» de una fila: subpantalla de Inicio (no cambia de pestaña).
+  const openCollection = useCallback(
+    (title: string, prefill: SearchPrefill) => {
+      push({ name: 'collection', title, prefill });
     },
     [push],
   );
@@ -154,23 +150,19 @@ export default function App() {
         <HomePage
           recipes={state.recipes}
           onOpenRecipe={openRecipe}
-          onOpenSearch={(q) => openSearch(q ? { query: q } : {})}
-          onSeeAll={() => goTab('categories')}
+          onOpenCollection={openCollection}
         />
       )}
 
-      {route.name === 'categories' && (
-        <CategoriesPage
-          recipes={state.recipes}
-          onOpenSearch={(prefill) => openSearch(prefill ?? {})}
-        />
+      {route.name === 'explore' && (
+        <SearchPage recipes={state.recipes} onOpenRecipe={openRecipe} />
       )}
 
-      {route.name === 'search' && (
-        <SearchPage
-          key={searchPrefill.nonce}
+      {route.name === 'collection' && (
+        <CollectionPage
           recipes={state.recipes}
-          initial={searchPrefill.value}
+          title={route.title}
+          prefill={route.prefill}
           onOpenRecipe={openRecipe}
           onBack={back}
         />
@@ -190,6 +182,7 @@ export default function App() {
             detailRecipe && store.saveRecipeToShopping(detailRecipe.id, detailServings)
           }
           onBack={back}
+          onDelete={handleDeleteRecipe}
         />
       )}
 

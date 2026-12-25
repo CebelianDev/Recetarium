@@ -42,7 +42,7 @@ Cada slice lleva su `presentation/` y, cuando la lógica lo justifica, capas `do
 
 ```bash
 npm install
-npm run dev      # servidor de desarrollo con HMR
+npm run dev      # servidor de desarrollo con HMR (http://localhost:5174)
 ```
 
 ## Build web

@@ -6,8 +6,12 @@ export default defineConfig({
   plugins: [react()],
   server: {
     allowedHosts: true,
+    port: 5174,
+    strictPort: true,
   },
   preview: {
     allowedHosts: true,
+    port: 4174,
+    strictPort: true,
   },
 })

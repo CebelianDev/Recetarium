@@ -17,14 +17,20 @@ export const CATEGORIES: Category[] = [
 
 export type Aisle =
   | 'Frescos y verdura'
+  | 'Carne y pescado'
   | 'Lácteos y huevos'
   | 'Despensa y pasta'
+  | 'Especias y salsas'
+  | 'Congelados'
   | 'Otros';
 
 export const AISLE_ORDER: Aisle[] = [
   'Frescos y verdura',
+  'Carne y pescado',
   'Lácteos y huevos',
   'Despensa y pasta',
+  'Especias y salsas',
+  'Congelados',
   'Otros',
 ];
 
@@ -34,6 +40,9 @@ export interface Ingredient {
   aisle: Aisle;
 }
 
+/** De dónde viene una receta: creada por el usuario, semilla o catálogo externo (Fase 2). */
+export type RecipeOrigin = 'user' | 'seed' | 'themealdb';
+
 export interface Recipe {
   id: string;
   title: string;
@@ -42,6 +51,11 @@ export interface Recipe {
   portions: number;
   difficulty: Difficulty;
   category: Category;
+  /** Etiquetas por faceta «faceta:valor» (ver taxonomy.ts). Una receta puede tener varias. */
+  tags?: string[];
+  origin?: RecipeOrigin;
+  /** Identificador en la fuente externa (Fase 2, p. ej. TheMealDB), para deduplicar/reimportar. */
+  externalId?: string;
   /** Etiqueta corta opcional para la insignia del detalle (p. ej. "Desayuno y cena"). */
   badge?: string;
   image: string | null;

@@ -15,6 +15,8 @@ export const seedRecipes: Recipe[] = [
     portions: 2,
     difficulty: 'Fácil',
     category: 'Desayunos',
+    tags: ['momento:desayuno', 'momento:cena', 'dieta:vegetariana', 'cocina:mediterranea'],
+    origin: 'seed',
     badge: 'Desayuno y cena',
     image: shakshukaImg,
     ingredients: [
@@ -41,6 +43,14 @@ export const seedRecipes: Recipe[] = [
     portions: 2,
     difficulty: 'Fácil',
     category: 'Almuerzos',
+    tags: [
+      'momento:almuerzo',
+      'momento:comida',
+      'dieta:vegetariana',
+      'cocina:italiana',
+      'tipo:pasta',
+    ],
+    origin: 'seed',
     image: pastaLimonImg,
     ingredients: [
       { name: 'Tagliatelle frescos', amount: '250 g', aisle: 'Despensa y pasta' },
@@ -65,6 +75,14 @@ export const seedRecipes: Recipe[] = [
     portions: 4,
     difficulty: 'Fácil',
     category: 'Sopas y cremas',
+    tags: [
+      'momento:comida',
+      'momento:cena',
+      'dieta:vegetariana',
+      'tipo:sopas',
+      'temporada:otono',
+    ],
+    origin: 'seed',
     image: cremaCalabazaImg,
     ingredients: [
       { name: 'Calabaza', amount: '800 g', aisle: 'Frescos y verdura' },
@@ -90,6 +108,8 @@ export const seedRecipes: Recipe[] = [
     portions: 8,
     difficulty: 'Media',
     category: 'Postres',
+    tags: ['momento:merienda', 'dulce:postre', 'dulce:reposteria', 'temporada:invierno'],
+    origin: 'seed',
     image: bizcochoImg,
     ingredients: [
       { name: 'Huevos', amount: '4 uds', aisle: 'Lácteos y huevos' },

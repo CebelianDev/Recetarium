@@ -1,9 +1,10 @@
 import type { TabId } from './Layout';
+import type { SearchPrefill } from '../features/search/domain/searchTypes';
 
 export type Route =
   | { name: 'home' }
-  | { name: 'categories' }
-  | { name: 'search' }
+  | { name: 'explore' }
+  | { name: 'collection'; title: string; prefill: SearchPrefill }
   | { name: 'detail'; id: string }
   | { name: 'create'; editId?: string }
   | { name: 'myrecipes' }
@@ -13,7 +14,7 @@ export type Route =
 
 export const TAB_ROUTES: Record<TabId, Route> = {
   home: { name: 'home' },
-  categories: { name: 'categories' },
+  explore: { name: 'explore' },
   myrecipes: { name: 'myrecipes' },
   pantry: { name: 'pantry' },
   shopping: { name: 'shopping' },
@@ -38,8 +39,8 @@ export function tabOfRoute(route: Route): TabId | null {
   switch (route.name) {
     case 'home':
       return 'home';
-    case 'categories':
-      return 'categories';
+    case 'explore':
+      return 'explore';
     case 'myrecipes':
       return 'myrecipes';
     case 'pantry':

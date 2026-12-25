@@ -443,6 +443,40 @@ textarea {
   display: none;
 }
 
+/* Filas del catálogo de Inicio: desplazamiento horizontal de tarjetas. */
+.rail-scroll {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  margin: 0 -20px;
+  padding: 2px 20px 8px;
+  scrollbar-width: none;
+}
+
+.rail-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.rail-item {
+  flex: 0 0 auto;
+  width: 168px;
+  min-width: 0;
+}
+
+.rail-item .recipe-grid-card {
+  width: 100%;
+  height: 100%;
+}
+
+/* Mismo alto de título en todas las tarjetas de la fila. */
+.rail-item .recipe-grid-title {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 44px;
+}
+
 .suggest-row {
   display: flex;
   flex-wrap: wrap;
@@ -1533,6 +1567,12 @@ select.input {
 .check-row.is-checked .check-sub,
 .check-row.is-checked .check-amount {
   color: var(--ink-muted);
+}
+
+/* Glifos de fracción (¼, ½…) más grandes que las cifras que los acompañan. */
+.frac-glyph {
+  font-size: 1.55em;
+  line-height: 0.85;
 }
 
 .step-card {

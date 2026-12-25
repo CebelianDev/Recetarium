@@ -1,5 +1,10 @@
 import { useRef, useState } from 'react';
 import type { Aisle, Category, Difficulty, Recipe } from '../../../shared/domain/types';
+import {
+  FACETS,
+  deriveTagsFromCategory,
+  makeTag,
+} from '../../../shared/domain/taxonomy';
 import { Icon } from '../../../shared/ui/Icon';
 
 interface CreatePageProps {
@@ -65,6 +70,15 @@ export function CreatePage({ initial, onSave, onCancel }: CreatePageProps) {
   const [servings, setServings] = useState(initial?.portions ?? 4);
   const [difficulty, setDifficulty] = useState<Difficulty>(initial?.difficulty ?? 'Fácil');
   const [category, setCategory] = useState<Category>(initial?.category ?? 'Almuerzos');
+  const [tags, setTags] = useState<string[]>(
+    initial?.tags && initial.tags.length > 0
+      ? initial.tags
+      : deriveTagsFromCategory(initial?.category ?? 'Almuerzos'),
+  );
+  const toggleTag = (tag: string) =>
+    setTags((prev) =>
+      prev.includes(tag) ? prev.filter((t) => t !== tag) : [...prev, tag],
+    );
   const [ingredients, setIngredients] = useState<string[]>(
     initial ? initial.ingredients.map((i) => `${i.amount} · ${i.name}`) : [''],
   );
@@ -125,6 +139,9 @@ export function CreatePage({ initial, onSave, onCancel }: CreatePageProps) {
       portions,
       difficulty,
       category,
+      tags,
+      origin: initial?.origin ?? 'user',
+      externalId: initial?.externalId,
       badge: initial?.badge,
       image: photo,
       ingredients: parsedIngredients,
@@ -259,6 +276,37 @@ export function CreatePage({ initial, onSave, onCancel }: CreatePageProps) {
             ))}
           </select>
         </div>
+
+        <fieldset className="field" style={{ border: 'none', margin: 0, padding: 0 }}>
+          <legend className="field-label">Etiquetas (opcional)</legend>
+          <span className="t-body-md c-muted">
+            Aparecerá en estas filas de Inicio y en estos filtros de Explorar.
+          </span>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 16, marginTop: 12 }}>
+            {FACETS.map((facet) => (
+              <div key={facet.id}>
+                <span className="filter-label">{facet.label}</span>
+                <div className="chip-row" style={{ marginTop: 8 }}>
+                  {facet.values.map((v) => {
+                    const tag = makeTag(facet.id, v.value);
+                    const selected = tags.includes(tag);
+                    return (
+                      <button
+                        key={tag}
+                        type="button"
+                        aria-pressed={selected}
+                        className={`chip sm card-chip${selected ? ' selected' : ''}`}
+                        onClick={() => toggleTag(tag)}
+                      >
+                        {v.label}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
+          </div>
+        </fieldset>
 
         <section aria-labelledby="ing-form-heading" style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
           <div className="section-head">

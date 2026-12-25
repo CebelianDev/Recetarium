@@ -1,10 +1,10 @@
 import { Icon } from '../shared/ui/Icon';
 
-export type TabId = 'home' | 'categories' | 'myrecipes' | 'pantry' | 'shopping';
+export type TabId = 'home' | 'explore' | 'myrecipes' | 'pantry' | 'shopping';
 
 const TABS: { id: TabId; label: string; icon: string }[] = [
   { id: 'home', label: 'Inicio', icon: 'home' },
-  { id: 'categories', label: 'Explorar', icon: 'explore' },
+  { id: 'explore', label: 'Explorar', icon: 'explore' },
   { id: 'myrecipes', label: 'Recetas', icon: 'menu_book' },
   { id: 'pantry', label: 'Despensa', icon: 'kitchen' },
   { id: 'shopping', label: 'Compra', icon: 'shopping_basket' },

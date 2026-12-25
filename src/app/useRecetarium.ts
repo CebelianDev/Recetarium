@@ -18,10 +18,12 @@ import {
 import { buildShoppingItems, shortTitle } from '../shared/domain/shoppingList';
 import { scaleAmount, servingsFactor } from '../shared/domain/amounts';
 import {
+  addCatalogTombstones,
   clearSeedShoppingPreset,
   db,
   getPantry,
   getShopping,
+  importCatalogIfNeeded,
   migrateCheckedKeysToPantry,
   migrateLegacyIfNeeded,
   setPantry,
@@ -45,6 +47,7 @@ export function useRecetarium() {
   useEffect(() => {
     let alive = true;
     migrateLegacyIfNeeded()
+      .then(() => importCatalogIfNeeded())
       .then(() => clearSeedShoppingPreset())
       .then(() => migrateCheckedKeysToPantry())
       .catch((err) => console.error('Recetarium DB: migración:', err))
@@ -100,8 +103,13 @@ export function useRecetarium() {
 
   const deleteRecipe = useCallback((id: string) => {
     run(async () => {
+      const target = await db.recipes.get(id);
       await db.transaction('rw', db.recipes, db.settings, async () => {
         await db.recipes.delete(id);
+        // Si era del catálogo, queda en tumbas: no resucitará al reimportar.
+        if (target?.origin === 'themealdb' && target.externalId) {
+          await addCatalogTombstones([target.externalId]);
+        }
         const shopping = await getShopping();
         const servingsByRecipe = { ...shopping.servingsByRecipe };
         delete servingsByRecipe[id];

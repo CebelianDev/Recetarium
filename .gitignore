@@ -2,6 +2,9 @@
 node_modules/
 dist/
 
+# Caché del importador del catálogo (scripts/import-catalog.mjs)
+scripts/.cache/
+
 # Entorno / secretos
 .env
 .env.*

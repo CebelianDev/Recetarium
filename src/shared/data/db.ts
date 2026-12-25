@@ -3,6 +3,19 @@ import type { AppState, PantryState, Recipe, ShoppingState } from '../domain/typ
 import { addOwnedIngredient, sanitizePantryQuantities } from '../domain/ingredients';
 import { seedState } from './seed';
 import { clearLegacyState, loadState } from '../storage/appStorage';
+import { deriveTagsFromCategory } from '../domain/taxonomy';
+import type { RecipeOrigin } from '../domain/types';
+import { CATALOG_VERSION, catalogRecipes } from './catalog';
+
+/** Rellena etiquetas/origen en recetas guardadas antes de existir esos campos. */
+function enrichRecipe(r: Recipe): Recipe {
+  const origin: RecipeOrigin = r.origin ?? (r.createdByUser ? 'user' : 'seed');
+  return {
+    ...r,
+    origin,
+    tags: r.tags && r.tags.length > 0 ? r.tags : deriveTagsFromCategory(r.category),
+  };
+}
 
 export interface SettingRow {
   key: string;
@@ -19,6 +32,31 @@ class RecetariumDatabase extends Dexie {
       recipes: 'id, category, difficulty, createdByUser, featured, createdAt, minutes',
       settings: 'key',
     });
+    // v2: etiquetas por faceta y origen (user/seed/themealdb) en cada receta.
+    this.version(2)
+      .stores({
+        recipes: 'id, category, difficulty, createdByUser, featured, createdAt, minutes, origin',
+        settings: 'key',
+      })
+      .upgrade(async (tx) => {
+        const rows = (await tx.table('recipes').toArray()) as Recipe[];
+        await tx.table('recipes').bulkPut(rows.map(enrichRecipe));
+      });
+    // v3: se retira el campo sourceUrl de las recetas ya guardadas.
+    this.version(3)
+      .stores({
+        recipes: 'id, category, difficulty, createdByUser, featured, createdAt, minutes, origin',
+        settings: 'key',
+      })
+      .upgrade(async (tx) => {
+        const rows = (await tx.table('recipes').toArray()) as (Recipe & { sourceUrl?: string })[];
+        await tx.table('recipes').bulkPut(
+          rows.map((r) => {
+            const { sourceUrl: _retirado, ...rest } = r;
+            return rest;
+          }),
+        );
+      });
   }
 }
 
@@ -26,6 +64,8 @@ export const db = new RecetariumDatabase();
 
 const SHOPPING_KEY = 'shopping';
 const PANTRY_KEY = 'pantry';
+const CATALOG_VERSION_KEY = 'catalogVersion';
+const CATALOG_TOMBSTONES_KEY = 'catalogTombstones';
 
 const EMPTY_SHOPPING: ShoppingState = {
   selectedRecipeIds: [],
@@ -164,7 +204,7 @@ export async function migrateLegacyIfNeeded(): Promise<void> {
 
   const initial: AppState = loadState() ?? seedState;
   const recipes = initial.recipes.map((r, i) => ({
-    ...r,
+    ...enrichRecipe(r),
     createdAt: r.createdAt ?? 1000 + i,
   }));
 
@@ -177,4 +217,36 @@ export async function migrateLegacyIfNeeded(): Promise<void> {
   });
 
   clearLegacyState();
+}
+
+/** Ids externos del catálogo que el usuario borró: no deben resucitar al reimportar. */
+export async function getCatalogTombstones(): Promise<string[]> {
+  const row = await db.settings.get(CATALOG_TOMBSTONES_KEY);
+  const value = row?.value;
+  return Array.isArray(value) ? value.filter((v): v is string => typeof v === 'string') : [];
+}
+
+export async function addCatalogTombstones(externalIds: string[]): Promise<void> {
+  if (externalIds.length === 0) return;
+  const existing = await getCatalogTombstones();
+  const merged = [...new Set([...existing, ...externalIds])];
+  await db.settings.put({ key: CATALOG_TOMBSTONES_KEY, value: merged });
+}
+
+/**
+ * Importa el catálogo externo (Fase 2) a la tabla de recetas una sola vez
+ * por versión. Son filas normales: el usuario puede editarlas y borrarlas;
+ * las borradas quedan en tumbas para no reaparecer en futuras versiones.
+ */
+export async function importCatalogIfNeeded(): Promise<void> {
+  const row = await db.settings.get(CATALOG_VERSION_KEY);
+  if (row?.value === CATALOG_VERSION) return;
+  const tombstones = new Set(await getCatalogTombstones());
+  const fresh = catalogRecipes
+    .filter((r) => !r.externalId || !tombstones.has(r.externalId))
+    .map((r, i) => ({ ...r, createdAt: 2000 + ((i * 7919) % 80000) }));
+  await db.transaction('rw', db.recipes, db.settings, async () => {
+    if (fresh.length > 0) await db.recipes.bulkPut(fresh);
+    await db.settings.put({ key: CATALOG_VERSION_KEY, value: CATALOG_VERSION });
+  });
 }

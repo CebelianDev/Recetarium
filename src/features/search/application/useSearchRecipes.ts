@@ -1,5 +1,6 @@
 import { useMemo } from 'react';
 import type { Recipe } from '../../../shared/domain/types';
+import { recipeMatchesTag, tagLabel } from '../../../shared/domain/taxonomy';
 import type { SearchFilters } from '../domain/searchTypes';
 
 function normalize(text: string): string {
@@ -29,11 +30,14 @@ export function useSearchRecipes(recipes: Recipe[], filters: SearchFilters): Rec
       if (filters.difficulty && r.difficulty !== filters.difficulty) return false;
       if (filters.category && r.category !== filters.category) return false;
       if (!matchesTime(r.minutes, filters.time)) return false;
+      if (filters.tags?.some((t) => !recipeMatchesTag(r, t))) return false;
       if (q) {
+        const tagText = (r.tags ?? []).map(tagLabel).join(' ');
+        const tokens = q.split(/\s+/).filter(Boolean);
         const haystack = normalize(
-          `${r.title} ${r.description} ${r.category} ${r.ingredients.map((i) => i.name).join(' ')}`,
+          `${r.title} ${r.description} ${r.category} ${tagText} ${r.ingredients.map((i) => i.name).join(' ')}`,
         );
-        if (!haystack.includes(q)) return false;
+        if (!tokens.every((token) => haystack.includes(token))) return false;
       }
       return true;
     });

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import type { Recipe } from '../../../shared/domain/types';
 import { scaleAmount, servingsFactor } from '../../../shared/domain/amounts';
 import { Icon } from '../../../shared/ui/Icon';
+import { FractionText } from '../../../shared/ui/FractionText';
 import { EmptyState, RecipeImage } from '../../../shared/ui/RecipeCards';
 
 interface DetailPageProps {
@@ -11,6 +12,8 @@ interface DetailPageProps {
   onChangeServings: (servings: number) => void;
   onSaveToShopping: () => void;
   onBack: () => void;
+  /** Solo para recetas del catálogo importado: eliminarlas de la app. */
+  onDelete?: (id: string) => void;
 }
 
 const MIN_SERVINGS = 1;
@@ -23,6 +26,7 @@ export function DetailPage({
   onChangeServings,
   onSaveToShopping,
   onBack,
+  onDelete,
 }: DetailPageProps) {
   const [tab, setTab] = useState<'ingredientes' | 'pasos'>('ingredientes');
   const [checked, setChecked] = useState<Set<number>>(new Set());
@@ -93,6 +97,16 @@ export function DetailPage({
           >
             <Icon name="share" size={20} />
           </button>
+          {recipe.origin === 'themealdb' && onDelete && (
+            <button
+              type="button"
+              className="icon-btn"
+              aria-label="Eliminar del catálogo"
+              onClick={() => onDelete(recipe.id)}
+            >
+              <Icon name="delete" size={20} />
+            </button>
+          )}
         </div>
       </header>
 
@@ -214,7 +228,9 @@ export function DetailPage({
                     />
                     <span className="check-name">{ing.name}</span>
                   </span>
-                  <span className="check-amount num">{scaleAmount(ing.amount, factor)}</span>
+                  <span className="check-amount num">
+                    <FractionText text={scaleAmount(ing.amount, factor)} />
+                  </span>
                 </label>
               ))}
             </div>

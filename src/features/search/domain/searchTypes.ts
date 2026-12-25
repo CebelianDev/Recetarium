@@ -7,6 +7,8 @@ export interface SearchFilters {
   time: TimeFilter | null;
   difficulty: Difficulty | null;
   category: Category | null;
+  /** Etiquetas por faceta («momento:cena»…) y estilos derivados («estilo:rapida»). Todas deben cumplirse. */
+  tags: string[];
 }
 
 /** Valores con los que se puede abrir la pantalla de búsqueda desde otras vistas. */
@@ -15,6 +17,7 @@ export interface SearchPrefill {
   time?: TimeFilter | null;
   difficulty?: Difficulty;
   category?: Category | null;
+  tags?: string[];
 }
 
 export const TIME_OPTIONS: { value: TimeFilter; label: string }[] = [
@@ -24,8 +27,21 @@ export const TIME_OPTIONS: { value: TimeFilter; label: string }[] = [
 ];
 
 export const PROTOTYPE_DEFAULTS: SearchFilters = {
-  query: 'tomate',
-  time: 'lt30',
-  difficulty: 'Fácil',
+  query: '',
+  time: null,
+  difficulty: null,
   category: null,
+  tags: [],
 };
+
+/** Convierte un prefill (p. ej. el de una fila de Inicio) en filtros completos. */
+export function filtersFromPrefill(prefill?: SearchPrefill): SearchFilters {
+  if (!prefill) return { ...PROTOTYPE_DEFAULTS, tags: [] };
+  return {
+    query: prefill.query ?? '',
+    time: prefill.time ?? null,
+    difficulty: prefill.difficulty ?? null,
+    category: prefill.category ?? null,
+    tags: prefill.tags ?? [],
+  };
+}

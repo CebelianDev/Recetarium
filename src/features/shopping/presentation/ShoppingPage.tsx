@@ -2,6 +2,7 @@ import { useState } from 'react';
 import type { ShoppingState } from '../../../shared/domain/types';
 import type { Recipe } from '../../../shared/domain/types';
 import { Icon } from '../../../shared/ui/Icon';
+import { FractionText } from '../../../shared/ui/FractionText';
 import { EmptyState } from '../../../shared/ui/RecipeCards';
 import { Modal } from '../../../shared/ui/Modal';
 import { countShoppingEntries } from '../../../shared/domain/shoppingList';
@@ -210,7 +211,11 @@ export function ShoppingPage({
                           </span>
                         </span>
                       </label>
-                      {item.amount && <span className="check-amount num">{item.amount}</span>}
+                      {item.amount && (
+                        <span className="check-amount num">
+                          <FractionText text={item.amount} />
+                        </span>
+                      )}
                       <button
                         type="button"
                         className="check-delete"

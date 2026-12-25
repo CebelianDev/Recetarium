@@ -1,39 +1,33 @@
 import { useState } from 'react';
 import type { Category, Difficulty, Recipe } from '../../../shared/domain/types';
 import { CATEGORIES } from '../../../shared/domain/types';
+import {
+  ESTILO_TAGS,
+  FACETS,
+  makeTag,
+} from '../../../shared/domain/taxonomy';
+import { BrandMark } from '../../../shared/ui/BrandMark';
 import { Icon } from '../../../shared/ui/Icon';
 import { EmptyState, RecipeWideCard } from '../../../shared/ui/RecipeCards';
 import { useSearchRecipes } from '../application/useSearchRecipes';
 import {
-  PROTOTYPE_DEFAULTS,
   TIME_OPTIONS,
+  filtersFromPrefill,
   type SearchFilters,
-  type SearchPrefill,
   type TimeFilter,
 } from '../domain/searchTypes';
 
 interface SearchPageProps {
   recipes: Recipe[];
-  initial?: SearchPrefill;
   onOpenRecipe: (id: string) => void;
-  onBack: () => void;
 }
 
 const DIFFICULTIES: Difficulty[] = ['Fácil', 'Media', 'Elaborada'];
 const SUGGESTIONS = ['limón', 'calabaza', 'huevos'];
 
-function initialFilters(prefill?: SearchPrefill): SearchFilters {
-  if (!prefill) return { ...PROTOTYPE_DEFAULTS };
-  return {
-    query: prefill.query ?? '',
-    time: prefill.time ?? null,
-    difficulty: prefill.difficulty ?? null,
-    category: prefill.category ?? null,
-  };
-}
-
-export function SearchPage({ recipes, initial, onOpenRecipe, onBack }: SearchPageProps) {
-  const [filters, setFilters] = useState<SearchFilters>(() => initialFilters(initial));
+/** Explorar es pestaña raíz: tiene buscador propio y filtros por facetas. */
+export function SearchPage({ recipes, onOpenRecipe }: SearchPageProps) {
+  const [filters, setFilters] = useState<SearchFilters>(() => filtersFromPrefill());
   const results = useSearchRecipes(recipes, filters);
 
   const toggleTime = (t: TimeFilter) =>
@@ -42,42 +36,48 @@ export function SearchPage({ recipes, initial, onOpenRecipe, onBack }: SearchPag
     setFilters((f) => ({ ...f, difficulty: f.difficulty === d ? null : d }));
   const toggleCategory = (c: Category) =>
     setFilters((f) => ({ ...f, category: f.category === c ? null : c }));
+  const toggleTag = (tag: string) =>
+    setFilters((f) => ({
+      ...f,
+      tags: f.tags.includes(tag) ? f.tags.filter((t) => t !== tag) : [...f.tags, tag],
+    }));
 
-  const clearAll = () =>
-    setFilters({ query: '', time: null, difficulty: null, category: null });
+  const clearAll = () => setFilters({ query: '', time: null, difficulty: null, category: null, tags: [] });
+  const hasFilters =
+    filters.query.trim() !== '' ||
+    filters.time !== null ||
+    filters.difficulty !== null ||
+    filters.category !== null ||
+    filters.tags.length > 0;
 
   return (
-    <main className="page subpage">
-      <header className="screen-head">
-        <button type="button" className="icon-btn" aria-label="Volver al inicio" onClick={onBack}>
-          <Icon name="arrow_back" size={22} />
-        </button>
-        <h1 className="t-headline-md grow text-center" style={{ margin: 0 }}>
-          Buscar y filtrar
-        </h1>
-        <button type="button" className="link-btn" onClick={clearAll} style={{ minHeight: 44, padding: '0 8px' }}>
-          Limpiar
-        </button>
+    <main className="page with-nav">
+      <header className="screen-head top-xl">
+        <div className="head-left">
+          <BrandMark small />
+          <div className="head-text">
+            <span className="head-kicker">Por nombre, alimento o tipo</span>
+            <span className="head-title">Explorar</span>
+          </div>
+        </div>
+        {hasFilters && (
+          <button type="button" className="link-btn" onClick={clearAll}>
+            Limpiar
+          </button>
+        )}
       </header>
 
       <div className="stack">
         <section aria-label="Campo de búsqueda" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-          <form
-            className="searchbar active"
-            role="search"
-            onSubmit={(e) => e.preventDefault()}
-          >
+          <form className="searchbar" role="search" onSubmit={(e) => e.preventDefault()}>
             <Icon name="search" size={20} style={{ color: 'var(--ink)' }} />
             <input
               type="search"
-              aria-label="Buscar recetas o ingredientes"
+              aria-label="Buscar por nombre, alimento o tipo"
               placeholder="Prueba con 'calabaza', 'pasta' o 'rápida'"
               value={filters.query}
               onChange={(e) => setFilters((f) => ({ ...f, query: e.target.value }))}
             />
-            <button type="submit" className="sb-iconbtn plain" aria-label="Buscar">
-              <Icon name="arrow_forward" size={20} />
-            </button>
           </form>
           <div className="suggest-row">
             <span className="suggest-label">Sugerencias:</span>
@@ -96,7 +96,7 @@ export function SearchPage({ recipes, initial, onOpenRecipe, onBack }: SearchPag
 
         <section className="panel" aria-labelledby="filters-heading">
           <h2 id="filters-heading" className="t-title-md" style={{ margin: 0 }}>
-            Filtros activos
+            Filtros
           </h2>
 
           <div className="filter-group">
@@ -113,6 +113,21 @@ export function SearchPage({ recipes, initial, onOpenRecipe, onBack }: SearchPag
                   {o.label}
                 </button>
               ))}
+              {ESTILO_TAGS.map((o) => {
+                const tag = `estilo:${o.value}`;
+                const selected = filters.tags.includes(tag);
+                return (
+                  <button
+                    key={tag}
+                    type="button"
+                    aria-pressed={selected}
+                    className={`chip sm card-chip${selected ? ' selected' : ''}`}
+                    onClick={() => toggleTag(tag)}
+                  >
+                    {o.label}
+                  </button>
+                );
+              })}
             </div>
           </div>
 
@@ -149,6 +164,29 @@ export function SearchPage({ recipes, initial, onOpenRecipe, onBack }: SearchPag
               ))}
             </div>
           </div>
+
+          {FACETS.map((facet) => (
+            <div className="filter-group" key={facet.id}>
+              <span className="filter-label">{facet.label}</span>
+              <div className="chip-row">
+                {facet.values.map((v) => {
+                  const tag = makeTag(facet.id, v.value);
+                  const selected = filters.tags.includes(tag);
+                  return (
+                    <button
+                      key={tag}
+                      type="button"
+                      aria-pressed={selected}
+                      className={`chip sm card-chip${selected ? ' selected' : ''}`}
+                      onClick={() => toggleTag(tag)}
+                    >
+                      {v.label}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
         </section>
 
         <section className="stack-md" aria-labelledby="results-heading">
@@ -170,12 +208,7 @@ export function SearchPage({ recipes, initial, onOpenRecipe, onBack }: SearchPag
           ) : (
             <div className="results-list">
               {results.map((r) => (
-                <RecipeWideCard
-                  key={r.id}
-                  recipe={r}
-                  onOpen={() => onOpenRecipe(r.id)}
-                  {...{}}
-                />
+                <RecipeWideCard key={r.id} recipe={r} onOpen={() => onOpenRecipe(r.id)} />
               ))}
             </div>
           )}
