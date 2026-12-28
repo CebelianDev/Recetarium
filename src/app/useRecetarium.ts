@@ -17,6 +17,7 @@ import {
 } from '../shared/domain/ingredients';
 import { buildShoppingItems, shortTitle } from '../shared/domain/shoppingList';
 import { scaleAmount, servingsFactor } from '../shared/domain/amounts';
+import { capitalizeTitle } from '../shared/domain/text';
 import {
   addCatalogTombstones,
   clearSeedShoppingPreset,
@@ -82,21 +83,26 @@ export function useRecetarium() {
 
   const addRecipe = useCallback((recipe: Recipe) => {
     run(async () => {
-      await db.recipes.add({ ...recipe, createdAt: recipe.createdAt ?? Date.now() });
+      await db.recipes.add({
+        ...recipe,
+        title: capitalizeTitle(recipe.title),
+        createdAt: recipe.createdAt ?? Date.now(),
+      });
     });
   }, []);
 
   const updateRecipe = useCallback((recipe: Recipe) => {
     run(async () => {
       const existing = await db.recipes.get(recipe.id);
+      const normalized = { ...recipe, title: capitalizeTitle(recipe.title) };
       if (!existing) {
-        await db.recipes.add({ ...recipe, createdAt: recipe.createdAt ?? Date.now() });
+        await db.recipes.add({ ...normalized, createdAt: normalized.createdAt ?? Date.now() });
         return;
       }
       await db.recipes.put({
         ...existing,
-        ...recipe,
-        createdAt: existing.createdAt ?? recipe.createdAt ?? Date.now(),
+        ...normalized,
+        createdAt: existing.createdAt ?? normalized.createdAt ?? Date.now(),
       });
     });
   }, []);
@@ -123,6 +129,15 @@ export function useRecetarium() {
           ),
         });
       });
+    });
+  }, []);
+
+  /** Marca o desmarca una receta como favorita. */
+  const toggleFavorite = useCallback((id: string) => {
+    run(async () => {
+      const recipe = await db.recipes.get(id);
+      if (!recipe) return;
+      await db.recipes.put({ ...recipe, favorite: !recipe.favorite });
     });
   }, []);
 
@@ -344,6 +359,7 @@ export function useRecetarium() {
     addRecipe,
     updateRecipe,
     deleteRecipe,
+    toggleFavorite,
     setRecipeServings,
     saveRecipeToShopping,
     toggleShoppingRecipe,

@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Recetarium — propuesta Despensa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&family=Lato:wght@400;700&family=Source+Code+Pro:wght@600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --terracotta: #ff2e54;
+    --on-terracotta: #0e0e12;
+    --terracotta-deep: #24242e;
+    --lime: #d9ff00;
+    --terracotta-soft: #eaff66;
+    --cream: #f9f9f6;
+    --warm: #f0f0ea;
+    --soft: #e4e4dc;
+    --card: #ffffff;
+    --ink: #0e0e12;
+    --ink-2: #52525c;
+    --ink-muted: #32323a;
+    --border: #c8c8be;
+    --success: #00c48c;
+    --radius-sm: 2px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+    --shadow-sm: 0 1px 2px rgb(14 14 18 / 0.06);
+    --shadow-md: 0 4px 12px rgb(14 14 18 / 0.1);
+    --font-display: 'Crimson Pro', Georgia, 'Times New Roman', serif;
+    --font-ui: 'Lato', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'Source Code Pro', ui-monospace, SFMono-Regular, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: transparent; font-family: var(--font-ui); }
+  .wrap { display: flex; justify-content: center; align-items: flex-start; gap: 20px; flex-wrap: wrap; padding: 4px 0 0; }
+  .col { width: 340px; }
+  .caption { display: flex; flex-direction: column; gap: 2px; padding: 0 6px 8px; }
+  .caption b { font-size: 13px; line-height: 18px; color: inherit; }
+  .caption span { font-size: 12px; line-height: 16px; color: inherit; opacity: 0.65; }
+  .phone {
+    width: 340px; height: 780px; background: var(--cream); border: 1px solid #d6d6cc;
+    border-radius: 30px; overflow: hidden; box-shadow: 0 12px 32px rgb(14 14 18 / 0.12);
+    display: flex; flex-direction: column; position: relative; color: var(--ink);
+  }
+  .statusbar { height: 26px; flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; font-size: 10px; font-weight: 700; color: var(--ink-2); }
+  .statusbar .dots { letter-spacing: 2px; }
+  .screen { flex: 1; min-height: 0; display: flex; flex-direction: column; position: relative; }
+  .page { flex: 1; min-height: 0; padding: 8px 16px 0; display: flex; flex-direction: column; gap: 14px; overflow: hidden; }
+  .head { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+  .head .grow { flex: 1; min-width: 0; }
+  .head.center { text-align: center; }
+  .kicker { font-size: 10px; line-height: 13px; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; color: var(--ink-2); }
+  h1 { font-family: var(--font-display); font-size: 26px; line-height: 30px; font-weight: 600; margin: 0; letter-spacing: -0.2px; }
+  .iconbtn { width: 36px; height: 36px; border-radius: 50%; background: var(--card); border: 1px solid var(--border); display: inline-flex; align-items: center; justify-content: center; color: var(--ink); flex-shrink: 0; }
+  .ic { width: 20px; height: 20px; display: block; }
+  .ic.sm { width: 16px; height: 16px; }
+  .ic.lg { width: 22px; height: 22px; }
+  .banner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 14px 14px 16px; border-radius: var(--radius-lg); background: var(--ink); color: var(--lime); text-align: left; flex-shrink: 0; }
+  .banner .eyebrow { display: block; font-size: 11px; line-height: 15px; font-weight: 700; color: var(--terracotta-soft); }
+  .banner .btitle { display: block; font-family: var(--font-display); font-size: 21px; line-height: 25px; font-weight: 600; color: var(--lime); }
+  .banner .sub { display: block; font-size: 11px; line-height: 15px; color: #b9b9ad; margin-top: 2px; }
+  .banner-arrow { width: 38px; height: 38px; border-radius: 50%; background: var(--cream); color: var(--ink); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .search { display: flex; align-items: center; gap: 8px; padding: 0 10px 0 12px; min-height: 42px; border-radius: var(--radius-md); background: var(--card); border: 1px solid var(--border); color: var(--ink-2); font-size: 13px; flex-shrink: 0; }
+  .search.focused { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
+  .search .query { flex: 1; color: var(--ink); font-weight: 700; }
+  .search-plus { width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: var(--lime); display: inline-flex; align-items: center; justify-content: center; font-size: 16px; line-height: 1; font-weight: 700; flex-shrink: 0; }
+  .search-clear { width: 24px; height: 24px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: var(--ink-2); font-size: 17px; line-height: 1; flex-shrink: 0; }
+  .add-suggestion { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--radius-md); background: var(--ink); color: var(--lime); text-align: left; flex-shrink: 0; }
+  .add-plus { width: 28px; height: 28px; border-radius: 50%; background: var(--lime); color: var(--ink); display: inline-flex; align-items: center; justify-content: center; font-size: 18px; line-height: 1; font-weight: 700; flex-shrink: 0; }
+  .add-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+  .add-text b { font-size: 12.5px; line-height: 16px; font-weight: 700; }
+  .add-text small { font-size: 10px; line-height: 13px; font-weight: 700; color: var(--terracotta-soft); }
+  .muted-note { margin: 0; font-size: 11px; line-height: 15px; color: var(--ink-2); }
+  .trash { width: 26px; height: 26px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: var(--ink-2); flex-shrink: 0; }
+  .group { display: flex; flex-direction: column; gap: 6px; }
+  .grouphead { display: flex; align-items: center; justify-content: space-between; padding-top: 2px; }
+  .grouphead h2 { font-family: var(--font-display); font-size: 17px; line-height: 21px; font-weight: 600; margin: 0; }
+  .count { min-width: 22px; padding: 2px 6px; border-radius: var(--radius-sm); background: var(--terracotta); color: var(--on-terracotta); font-family: var(--font-mono); font-size: 11px; line-height: 15px; font-weight: 600; text-align: center; }
+  .count.soft { background: var(--soft); color: var(--ink); }
+  .count.lime { background: var(--lime); color: var(--ink); }
+  .prow { display: flex; align-items: center; gap: 10px; min-height: 38px; padding: 6px 10px; border-radius: var(--radius-md); background: var(--card); border: 1px solid var(--border); }
+  .prow .box { width: 19px; height: 19px; border-radius: 4px; border: 1.5px solid var(--border); background: var(--card); display: inline-flex; align-items: center; justify-content: center; color: var(--card); flex-shrink: 0; }
+  .prow.on { background: var(--warm); }
+  .prow.on .box { background: var(--ink); border-color: var(--ink); color: var(--lime); }
+  .prow .name { font-size: 13px; line-height: 17px; font-weight: 700; flex: 1; min-width: 0; }
+  .prow.on .name { color: var(--ink); }
+  .prow .tag { font-size: 9px; line-height: 12px; font-weight: 700; color: var(--ink-2); }
+  .fade { position: relative; margin-top: -4px; padding: 10px 0 0; text-align: center; font-size: 11px; line-height: 15px; font-weight: 700; color: var(--ink-2); flex-shrink: 0; }
+  .fade::before { content: ''; position: absolute; inset: -26px 0 auto; height: 28px; background: linear-gradient(to bottom, rgb(249 249 246 / 0), var(--cream)); pointer-events: none; }
+  .nav { flex-shrink: 0; border-top: 1px solid var(--border); background: var(--cream); display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; padding: 6px 2px 8px; }
+  .navitem { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 44px; border-radius: var(--radius-md); color: var(--ink-2); font-size: 9px; line-height: 12px; font-weight: 700; }
+  .navitem.active { background: var(--terracotta-soft); color: var(--ink); }
+  .navitem .ic { width: 19px; height: 19px; }
+  .navicon { position: relative; display: inline-flex; }
+  .nbadge { position: absolute; top: -4px; right: -8px; min-width: 14px; height: 14px; padding: 0 3px; border-radius: 999px; background: var(--ink); color: var(--lime); font-size: 8px; line-height: 14px; font-weight: 700; text-align: center; box-shadow: 0 0 0 2px var(--cream); }
+  .filters { display: flex; gap: 6px; flex-wrap: wrap; flex-shrink: 0; }
+  .fchip { padding: 5px 9px; border-radius: 999px; background: var(--warm); border: 1px solid var(--border); font-size: 10px; line-height: 14px; font-weight: 700; color: var(--ink-2); white-space: nowrap; }
+  .fchip.active { background: var(--ink); color: var(--lime); border-color: var(--ink); }
+  .sec { display: flex; flex-direction: column; gap: 7px; }
+  .sechead { display: flex; align-items: baseline; justify-content: space-between; }
+  .sechead h2 { font-family: var(--font-display); font-size: 18px; line-height: 22px; font-weight: 600; margin: 0; }
+  .rcard { display: flex; gap: 10px; padding: 9px; border-radius: var(--radius-md); background: var(--card); border: 1px solid var(--border); }
+  .thumb { width: 52px; height: 52px; border-radius: 5px; object-fit: cover; flex-shrink: 0; background: var(--soft); }
+  .rbody { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+  .rtop { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .rtitle { font-size: 12.5px; line-height: 16px; font-weight: 700; color: var(--ink); }
+  .match { font-family: var(--font-mono); font-size: 10px; line-height: 14px; font-weight: 600; padding: 1px 5px; border-radius: 3px; flex-shrink: 0; }
+  .match.ok { background: var(--lime); color: var(--ink); }
+  .match.warn { background: var(--terracotta-soft); color: var(--ink); }
+  .match.off { background: var(--soft); color: var(--ink-2); }
+  .rsub { font-size: 10px; line-height: 14px; color: var(--ink-2); display: flex; align-items: center; gap: 4px; }
+  .rsub .okdot { width: 6px; height: 6px; border-radius: 50%; background: var(--success); display: inline-block; }
+  .bar { height: 3px; border-radius: 999px; background: var(--soft); overflow: hidden; margin-top: 2px; }
+  .bar i { display: block; height: 100%; background: var(--ink); border-radius: 999px; }
+  .bar i.full { background: var(--success); }
+  .missing { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: 2px; }
+  .mchip { padding: 3px 7px; border-radius: 999px; background: var(--warm); border: 1px solid var(--border); font-size: 9.5px; line-height: 13px; font-weight: 700; color: var(--ink); }
+  .addmini { display: inline-flex; align-items: center; gap: 2px; padding: 3px 8px; border-radius: 999px; background: var(--ink); color: var(--lime); font-size: 9.5px; line-height: 13px; font-weight: 700; white-space: nowrap; }
+  .more { font-size: 9.5px; line-height: 13px; font-weight: 700; color: var(--ink-2); }
+  .legend { max-width: 720px; margin: 14px auto 0; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; font-size: 11px; line-height: 16px; color: inherit; opacity: 0.7; }
+  .legend b { color: inherit; }
+  .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 4px; vertical-align: 1px; }
+  @media (max-width: 760px) { .wrap { gap: 24px; } .col, .phone { width: min(340px, calc(100vw - 48px)); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="col">
+    <div class="caption"><b>1 · Despensa</b><span>Toca los ingredientes que tienes: se marcan como «Tengo»</span></div>
+    <div class="phone">
+      <div class="statusbar"><span>9:41</span><span class="dots">●●●</span></div>
+      <div class="screen">
+        <div class="page">
+          <header class="head">
+            <div class="grow">
+              <div class="kicker">Lo que tienes en casa</div>
+              <h1>Despensa</h1>
+            </div>
+          </header>
+
+          <button class="banner">
+            <span>
+              <span class="eyebrow">15 ingredientes en casa</span>
+              <span class="btitle">2 recetas completas</span>
+              <span class="sub">Ver qué puedes cocinar</span>
+            </span>
+            <span class="banner-arrow">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="M13 6l6 6-6 6"/></svg>
+            </span>
+          </button>
+
+          <div class="search">
+            <svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16.5 16.5L21 21"/></svg>
+            <span style="flex: 1">Buscar o añadir (ej. sal, pan)…</span>
+            <span class="search-plus">+</span>
+          </div>
+
+          <section class="group">
+            <div class="grouphead"><h2>Frescos y verdura</h2><span class="count">6</span></div>
+            <div class="prow on"><span class="box"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span class="name">Calabaza</span><span class="tag">Tengo</span></div>
+            <div class="prow on"><span class="box"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span class="name">Cebolla</span><span class="tag">Tengo</span></div>
+            <div class="prow on"><span class="box"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span class="name">Patata</span><span class="tag">Tengo</span></div>
+            <div class="prow on"><span class="box"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span class="name">Naranjas</span><span class="tag">Tengo</span></div>
+            <div class="prow on"><span class="box"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span class="name">Tomate triturado natural</span><span class="tag">Tengo</span></div>
+            <div class="prow on"><span class="box"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span class="name">Pimiento rojo asado</span><span class="tag">Tengo</span></div>
+          </section>
+
+          <section class="group">
+            <div class="grouphead"><h2>Lácteos y huevos</h2><span class="count">2</span></div>
+            <div class="prow on"><span class="box"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span class="name">Huevos</span><span class="tag">Tengo</span></div>
+            <div class="prow on"><span class="box"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span><span class="name">Nata para cocinar</span><span class="tag">Tengo</span></div>
+          </section>
+
+          <div class="fade">+ Despensa y pasta · 7 ingredientes</div>
+        </div>
+
+        <nav class="nav">
+          <span class="navitem">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 11l8-7 8 7v8a1 1 0 01-1 1h-4.5v-6h-5v6H5a1 1 0 01-1-1z"/></svg>
+            Inicio
+          </span>
+          <span class="navitem">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M15.5 8.5l-2.2 5.3-5.3 2.2 2.2-5.3z" fill="currentColor" stroke="none"/></svg>
+            Explorar
+          </span>
+          <span class="navitem">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5a2 2 0 012-2h4v18H6a2 2 0 01-2-2zM20 5a2 2 0 00-2-2h-4v18h4a2 2 0 002-2z"/></svg>
+            Recetas
+          </span>
+          <span class="navitem active">
+            <span class="navicon">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 10h12"/><path d="M9 6v2"/><path d="M9 13v3"/></svg>
+            </span>
+            Despensa
+          </span>
+          <span class="navitem">
+            <span class="navicon">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 9h16l-1.4 10.2a1 1 0 01-1 .8H6.4a1 1 0 01-1-.8z"/><path d="M8 9l2.2-5M16 9l-2.2-5"/></svg>
+              <span class="nbadge">3</span>
+            </span>
+            Compra
+          </span>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="caption"><b>2 · Qué puedes cocinar</b><span>Completas primero y luego las que menos ingredientes necesitan</span></div>
+    <div class="phone">
+      <div class="statusbar"><span>9:41</span><span class="dots">●●●</span></div>
+      <div class="screen">
+        <div class="page">
+          <header class="head">
+            <button class="iconbtn" aria-label="Volver">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <div class="grow center">
+              <div class="kicker">Despensa</div>
+              <h1>Qué cocinar</h1>
+            </div>
+            <span class="count lime" style="min-width: 34px">15</span>
+          </header>
+
+          <div class="filters">
+            <span class="fchip active">Todas · 4</span>
+            <span class="fchip">Completas · 2</span>
+            <span class="fchip">Casi · 1</span>
+          </div>
+
+          <section class="sec">
+            <div class="sechead"><h2>Puedes cocinar ahora</h2><span class="count lime">2</span></div>
+
+            <article class="rcard">
+              <img class="thumb" src="/Users/carlosmac/OpenCodeProjects/Recetarium/src/assets/bizcocho.jpg" alt="" />
+              <div class="rbody">
+                <div class="rtop"><span class="rtitle">Bizcocho de naranja y oliva</span><span class="match ok">6/6</span></div>
+                <div class="rsub"><span class="okdot"></span> No falta nada · 45 min</div>
+                <div class="bar"><i class="full" style="width:100%"></i></div>
+              </div>
+            </article>
+
+            <article class="rcard">
+              <img class="thumb" src="/Users/carlosmac/OpenCodeProjects/Recetarium/src/assets/crema-calabaza.jpg" alt="" />
+              <div class="rbody">
+                <div class="rtop"><span class="rtitle">Crema de calabaza asada</span><span class="match ok">6/6</span></div>
+                <div class="rsub"><span class="okdot"></span> No falta nada · 35 min</div>
+                <div class="bar"><i class="full" style="width:100%"></i></div>
+              </div>
+            </article>
+          </section>
+
+          <section class="sec">
+            <div class="sechead"><h2>Casi lista</h2><span class="count">1</span></div>
+            <article class="rcard">
+              <img class="thumb" src="/Users/carlosmac/OpenCodeProjects/Recetarium/src/assets/shakshuka.jpg" alt="" />
+              <div class="rbody">
+                <div class="rtop"><span class="rtitle">Shakshuka con tomate asado</span><span class="match warn">4/5</span></div>
+                <div class="rsub">Te falta 1 ingrediente</div>
+                <div class="missing">
+                  <span class="mchip">Dientes de ajo y comino</span>
+                  <span class="addmini">+ Añadir</span>
+                </div>
+                <div class="bar"><i style="width:80%"></i></div>
+              </div>
+            </article>
+          </section>
+
+          <section class="sec">
+            <div class="sechead"><h2>Otras ideas</h2><span class="count soft">1</span></div>
+            <article class="rcard">
+              <img class="thumb" src="/Users/carlosmac/OpenCodeProjects/Recetarium/src/assets/pasta-limon.jpg" alt="" />
+              <div class="rbody">
+                <div class="rtop"><span class="rtitle">Pasta fresca al limón y albahaca</span><span class="match off">1/5</span></div>
+                <div class="rsub">Te faltan 4 ingredientes</div>
+                <div class="missing">
+                  <span class="mchip">Tagliatelle frescos</span>
+                  <span class="mchip">Limones frescos</span>
+                  <span class="mchip">Albahaca fresca</span>
+                  <span class="mchip">Queso parmesano</span>
+                  <span class="more">+ Añadir a la compra</span>
+                </div>
+                <div class="bar"><i style="width:20%"></i></div>
+              </div>
+            </article>
+          </section>
+        </div>
+
+        <nav class="nav">
+          <span class="navitem">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 11l8-7 8 7v8a1 1 0 01-1 1h-4.5v-6h-5v6H5a1 1 0 01-1-1z"/></svg>
+            Inicio
+          </span>
+          <span class="navitem">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M15.5 8.5l-2.2 5.3-5.3 2.2 2.2-5.3z" fill="currentColor" stroke="none"/></svg>
+            Explorar
+          </span>
+          <span class="navitem">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5a2 2 0 012-2h4v18H6a2 2 0 01-2-2zM20 5a2 2 0 00-2-2h-4v18h4a2 2 0 002-2z"/></svg>
+            Recetas
+          </span>
+          <span class="navitem active">
+            <span class="navicon">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 10h12"/><path d="M9 6v2"/><path d="M9 13v3"/></svg>
+            </span>
+            Despensa
+          </span>
+          <span class="navitem">
+            <span class="navicon">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 9h16l-1.4 10.2a1 1 0 01-1 .8H6.4a1 1 0 01-1-.8z"/><path d="M8 9l2.2-5M16 9l-2.2-5"/></svg>
+              <span class="nbadge">3</span>
+            </span>
+            Compra
+          </span>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="caption"><b>3 · Añadir algo que no está en tus recetas</b><span>Escribe y añade productos propios a la despensa</span></div>
+    <div class="phone">
+      <div class="statusbar"><span>9:41</span><span class="dots">●●●</span></div>
+      <div class="screen">
+        <div class="page">
+          <header class="head">
+            <div class="grow">
+              <div class="kicker">Lo que tienes en casa</div>
+              <h1>Despensa</h1>
+            </div>
+          </header>
+
+          <div class="search focused">
+            <svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16.5 16.5L21 21"/></svg>
+            <span class="query">sal</span>
+            <span class="search-clear">
+              <svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+            </span>
+          </div>
+
+          <div class="add-suggestion">
+            <span class="add-plus">+</span>
+            <span class="add-text">
+              <b>Añadir «Sal» a mi despensa</b>
+              <small>Producto propio · no está en tus recetas</small>
+            </span>
+          </div>
+
+          <p class="muted-note">Se guarda en «Otros». Si un día lo quitas, toca la papelera.</p>
+
+          <section class="group">
+            <div class="grouphead"><h2>Otros</h2><span class="count">1</span></div>
+            <div class="prow on">
+              <span class="box"><svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 6.5"/></svg></span>
+              <span class="name">Pan</span>
+              <span class="tag">Añadido por ti</span>
+              <span class="trash" aria-label="Quitar de la despensa">
+                <svg class="ic sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M10 11v6M14 11v6"/><path d="M6 7l1 12a2 2 0 002 2h6a2 2 0 002-2l1-12"/><path d="M9 7V4h6v3"/></svg>
+              </span>
+            </div>
+          </section>
+
+          <div class="fade">Esto es solo un ejemplo de cómo añadir productos propios</div>
+        </div>
+
+        <nav class="nav">
+          <span class="navitem">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 11l8-7 8 7v8a1 1 0 01-1 1h-4.5v-6h-5v6H5a1 1 0 01-1-1z"/></svg>
+            Inicio
+          </span>
+          <span class="navitem">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M15.5 8.5l-2.2 5.3-5.3 2.2 2.2-5.3z" fill="currentColor" stroke="none"/></svg>
+            Explorar
+          </span>
+          <span class="navitem">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5a2 2 0 012-2h4v18H6a2 2 0 01-2-2zM20 5a2 2 0 00-2-2h-4v18h4a2 2 0 002-2z"/></svg>
+            Recetas
+          </span>
+          <span class="navitem active">
+            <span class="navicon">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M6 10h12"/><path d="M9 6v2"/><path d="M9 13v3"/></svg>
+            </span>
+            Despensa
+          </span>
+          <span class="navitem">
+            <span class="navicon">
+              <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 9h16l-1.4 10.2a1 1 0 01-1 .8H6.4a1 1 0 01-1-.8z"/><path d="M8 9l2.2-5M16 9l-2.2-5"/></svg>
+              <span class="nbadge">3</span>
+            </span>
+            Compra
+          </span>
+        </nav>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="legend">
+  <span><b><span class="dot" style="background: var(--success)"></span>Completas</b> no falta nada</span>
+  <span><b><span class="dot" style="background: var(--terracotta-soft)"></span>Casi listas</b> faltan 1–2</span>
+  <span><b><span class="dot" style="background: var(--soft)"></span>Otras ideas</b> faltan 3 o más</span>
+</div>
+</body>
+</html>

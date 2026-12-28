@@ -151,11 +151,16 @@ export default function App() {
           recipes={state.recipes}
           onOpenRecipe={openRecipe}
           onOpenCollection={openCollection}
+          onToggleFavorite={store.toggleFavorite}
         />
       )}
 
       {route.name === 'explore' && (
-        <SearchPage recipes={state.recipes} onOpenRecipe={openRecipe} />
+        <SearchPage
+          recipes={state.recipes}
+          onOpenRecipe={openRecipe}
+          onToggleFavorite={store.toggleFavorite}
+        />
       )}
 
       {route.name === 'collection' && (
@@ -183,6 +188,7 @@ export default function App() {
           }
           onBack={back}
           onDelete={handleDeleteRecipe}
+          onToggleFavorite={store.toggleFavorite}
         />
       )}
 
@@ -201,6 +207,7 @@ export default function App() {
           onCreate={() => push({ name: 'create' })}
           onEdit={(id) => push({ name: 'create', editId: id })}
           onDelete={handleDeleteRecipe}
+          onToggleFavorite={store.toggleFavorite}
         />
       )}
 

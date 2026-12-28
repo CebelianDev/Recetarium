@@ -14,6 +14,7 @@ interface DetailPageProps {
   onBack: () => void;
   /** Solo para recetas del catálogo importado: eliminarlas de la app. */
   onDelete?: (id: string) => void;
+  onToggleFavorite?: (id: string) => void;
 }
 
 const MIN_SERVINGS = 1;
@@ -27,6 +28,7 @@ export function DetailPage({
   onSaveToShopping,
   onBack,
   onDelete,
+  onToggleFavorite,
 }: DetailPageProps) {
   const [tab, setTab] = useState<'ingredientes' | 'pasos'>('ingredientes');
   const [checked, setChecked] = useState<Set<number>>(new Set());
@@ -61,22 +63,6 @@ export function DetailPage({
     setCookOpen(true);
   };
 
-  const handleShare = async () => {
-    try {
-      await navigator.share({
-        title: recipe.title,
-        text: `${recipe.title} — ${recipe.description}`,
-      });
-    } catch {
-      // Sin Web Share (o cancelado): copiar al portapapeles si se puede.
-      try {
-        await navigator.clipboard.writeText(`${recipe.title} — ${recipe.description}`);
-      } catch {
-        /* sin portapapeles disponible */
-      }
-    }
-  };
-
   const lastStep = cookStep >= recipe.steps.length - 1;
   const factor = servingsFactor(servings, recipe.portions);
   const adjusted = servings !== recipe.portions;
@@ -89,19 +75,21 @@ export function DetailPage({
         </button>
         <span className="t-label-lg c-ink2 grow text-center">{recipe.badge ?? recipe.category}</span>
         <div className="row-actions">
-          <button
-            type="button"
-            className="icon-btn"
-            aria-label="Compartir receta"
-            onClick={handleShare}
-          >
-            <Icon name="share" size={20} />
-          </button>
-          {recipe.origin === 'themealdb' && onDelete && (
+          {!recipe.createdByUser && onToggleFavorite && (
+            <button
+              type="button"
+              className={`icon-btn fav-toggle${recipe.favorite ? ' active' : ''}`}
+              aria-label={recipe.favorite ? 'Quitar de favoritos' : 'Añadir a favoritos'}
+              onClick={() => onToggleFavorite?.(recipe.id)}
+            >
+              <Icon name="chef_hat" size={20} />
+            </button>
+          )}
+          {onDelete && (
             <button
               type="button"
               className="icon-btn"
-              aria-label="Eliminar del catálogo"
+              aria-label="Eliminar receta"
               onClick={() => onDelete(recipe.id)}
             >
               <Icon name="delete" size={20} />

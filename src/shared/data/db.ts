@@ -4,6 +4,7 @@ import { addOwnedIngredient, sanitizePantryQuantities } from '../domain/ingredie
 import { seedState } from './seed';
 import { clearLegacyState, loadState } from '../storage/appStorage';
 import { deriveTagsFromCategory } from '../domain/taxonomy';
+import { capitalizeTitle } from '../domain/text';
 import type { RecipeOrigin } from '../domain/types';
 import { CATALOG_VERSION, catalogRecipes } from './catalog';
 
@@ -12,7 +13,9 @@ function enrichRecipe(r: Recipe): Recipe {
   const origin: RecipeOrigin = r.origin ?? (r.createdByUser ? 'user' : 'seed');
   return {
     ...r,
+    title: capitalizeTitle(r.title),
     origin,
+    favorite: r.favorite ?? false,
     tags: r.tags && r.tags.length > 0 ? r.tags : deriveTagsFromCategory(r.category),
   };
 }
@@ -55,6 +58,30 @@ class RecetariumDatabase extends Dexie {
             const { sourceUrl: _retirado, ...rest } = r;
             return rest;
           }),
+        );
+      });
+    // v4: títulos de receta con la inicial en mayúscula.
+    this.version(4)
+      .stores({
+        recipes: 'id, category, difficulty, createdByUser, featured, createdAt, minutes, origin',
+        settings: 'key',
+      })
+      .upgrade(async (tx) => {
+        const rows = (await tx.table('recipes').toArray()) as Recipe[];
+        await tx.table('recipes').bulkPut(
+          rows.map((r) => ({ ...r, title: capitalizeTitle(r.title) })),
+        );
+      });
+    // v5: campo favorite en las recetas (false por defecto).
+    this.version(5)
+      .stores({
+        recipes: 'id, category, difficulty, createdByUser, featured, createdAt, minutes, origin',
+        settings: 'key',
+      })
+      .upgrade(async (tx) => {
+        const rows = (await tx.table('recipes').toArray()) as Recipe[];
+        await tx.table('recipes').bulkPut(
+          rows.map((r) => ({ ...r, favorite: r.favorite ?? false })),
         );
       });
   }
@@ -244,7 +271,12 @@ export async function importCatalogIfNeeded(): Promise<void> {
   const tombstones = new Set(await getCatalogTombstones());
   const fresh = catalogRecipes
     .filter((r) => !r.externalId || !tombstones.has(r.externalId))
-    .map((r, i) => ({ ...r, createdAt: 2000 + ((i * 7919) % 80000) }));
+    .map((r, i) => ({
+      ...r,
+      title: capitalizeTitle(r.title),
+      favorite: false,
+      createdAt: 2000 + ((i * 7919) % 80000),
+    }));
   await db.transaction('rw', db.recipes, db.settings, async () => {
     if (fresh.length > 0) await db.recipes.bulkPut(fresh);
     await db.settings.put({ key: CATALOG_VERSION_KEY, value: CATALOG_VERSION });

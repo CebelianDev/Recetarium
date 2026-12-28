@@ -64,6 +64,8 @@ export interface Recipe {
   notes?: string;
   createdByUser: boolean;
   featured?: boolean;
+  /** Marcada como favorita (guardada en la sección de Recetas). */
+  favorite?: boolean;
   /** Orden de inserción en la BD (índice de listados). */
   createdAt?: number;
 }

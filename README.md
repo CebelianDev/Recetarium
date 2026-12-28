@@ -36,7 +36,7 @@ Cada slice lleva su `presentation/` y, cuando la lógica lo justifica, capas `do
 ## Diseño
 
 - Tokens en `src/index.css` (`:root`): tinta `#0E0E12`, lima `#EAFF66`/`#D9FF00`, terracota `#FF2E54`, superficies `#F9F9F6`/`#F0F0EA`/`#E4E4DC`, borde `#C8C8BE`.
-- Tipografías: Crimson Pro (titulares), Lato (UI) y Source Code Pro (mono); iconos Material Symbols.
+- Tipografías: Waterfall (titulares), Lato (UI) y Source Code Pro (mono); iconos Material Symbols.
 
 ## Desarrollo
 

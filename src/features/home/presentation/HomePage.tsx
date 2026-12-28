@@ -10,9 +10,10 @@ interface HomePageProps {
   onOpenRecipe: (id: string) => void;
   /** Abre la colección de una fila como subpantalla de Inicio («Ver todo»). */
   onOpenCollection: (title: string, prefill: SearchPrefill) => void;
+  onToggleFavorite: (id: string) => void;
 }
 
-export function HomePage({ recipes, onOpenRecipe, onOpenCollection }: HomePageProps) {
+export function HomePage({ recipes, onOpenRecipe, onOpenCollection, onToggleFavorite }: HomePageProps) {
   const { rails, surprise, rerollSurprise } = useHomeFeed(recipes);
 
   return (
@@ -46,30 +47,52 @@ export function HomePage({ recipes, onOpenRecipe, onOpenCollection }: HomePagePr
                 </button>
               </div>
 
-              <button
-                type="button"
-                className="featured-card"
-                onClick={() => onOpenRecipe(surprise.id)}
-              >
-                <span className="featured-media">
-                  <RecipeImage recipe={surprise} className="featured-img" />
-                  <span className="featured-gradient" />
-                  <span className="featured-time">
-                    <Icon name="schedule" size={16} />
-                    {surprise.minutes} min
+              <div className="featured-card">
+                <button
+                  type="button"
+                  className="featured-main"
+                  onClick={() => onOpenRecipe(surprise.id)}
+                >
+                  <span className="featured-media">
+                    <RecipeImage recipe={surprise} className="featured-img" />
+                    <span className="card-shade" aria-hidden="true" />
+                    <span className="card-time-pill featured-time">
+                      <Icon name="schedule" size={14} />
+                      {surprise.minutes} min
+                    </span>
                   </span>
-                  <span className="featured-title-row">
-                    <span className="featured-title">{surprise.title}</span>
-                    <span className="diff-chip">{surprise.difficulty}</span>
+                  <span className="featured-body">
+                    <span className="featured-head">
+                      <span className="featured-title">{surprise.title}</span>
+                      <span className="featured-arrow">
+                        <Icon name="arrow_forward" size={20} />
+                      </span>
+                    </span>
+                    <span className="featured-meta">
+                      <span className="diff-indicator" data-difficulty={surprise.difficulty}>
+                        <span className="diff-dot" aria-hidden="true" />
+                        {surprise.difficulty}
+                      </span>
+                      <span className="meta-sep" aria-hidden="true">
+                        ·
+                      </span>
+                      <span>{surprise.portions} porc.</span>
+                    </span>
+                    <span className="featured-desc">{surprise.description}</span>
                   </span>
-                </span>
-                <span className="featured-foot">
-                  <span className="featured-desc">{surprise.description}</span>
-                  <span className="arrow-circle">
-                    <Icon name="arrow_forward" size={20} />
-                  </span>
-                </span>
-              </button>
+                </button>
+                <button
+                  type="button"
+                  className={`icon-btn fav-toggle featured-fav${surprise.favorite ? ' active' : ''}`}
+                  aria-label={surprise.favorite ? 'Quitar de favoritos' : 'Añadir a favoritos'}
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    onToggleFavorite(surprise.id);
+                  }}
+                >
+                  <Icon name="chef_hat" size={20} />
+                </button>
+              </div>
             </section>
           )}
 
@@ -90,7 +113,12 @@ export function HomePage({ recipes, onOpenRecipe, onOpenCollection }: HomePagePr
               <div className="rail-scroll">
                 {rail.recipes.map((r) => (
                   <div key={r.id} className="rail-item">
-                    <RecipeGridCard recipe={r} onOpen={() => onOpenRecipe(r.id)} />
+                    <RecipeGridCard
+                      recipe={r}
+                      onOpen={() => onOpenRecipe(r.id)}
+                      isFavorite={Boolean(r.favorite)}
+                      onToggleFavorite={onToggleFavorite}
+                    />
                   </div>
                 ))}
               </div>
