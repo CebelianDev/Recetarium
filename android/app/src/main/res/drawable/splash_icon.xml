@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono del splash nativo (Android 12+).
+     El PNG ya representa el lienzo completo de 288x288 dp: el logo ocupa 133.33 dp
+     centrado (con su sombra), de modo que sus esquinas caben dentro de la máscara
+     circular de 192 dp que aplica el sistema y no se recortan. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:inset="0dp">
+    <bitmap
+        android:gravity="fill"
+        android:src="@drawable/splash_logo" />
+</inset>
