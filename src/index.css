@@ -35,7 +35,7 @@
 html,
 body,
 #root {
-  min-height: 100%;
+  height: 100%;
 }
 
 body {
@@ -45,6 +45,9 @@ body {
   font-family: var(--font-ui);
   line-height: 1.4;
   -webkit-font-smoothing: antialiased;
+  /* El desplazamiento vive en main.page, no en la ventana: así la barra de
+     scroll termina por encima de la navegación inferior y nunca la toca. */
+  overflow: hidden;
 }
 
 button {
@@ -81,25 +84,35 @@ textarea {
 /* ---------- Shell y páginas ---------- */
 .app-shell {
   width: 100%;
-  max-width: 480px;
-  margin: 0 auto;
-  min-height: 100dvh;
+  height: 100vh;
+  height: 100dvh;
   position: relative;
   display: flex;
   flex-direction: column;
+  overflow: hidden;
   background: var(--cream);
 }
 
 .page {
   flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(14 14 18 / 0.22) transparent;
   display: flex;
   flex-direction: column;
   gap: 32px;
   padding: 16px 20px 40px;
 }
 
+/* La navegación inferior ya no flota sobre el contenido, así que solo hace
+   falta un respiro visual bajo el último elemento. */
 .page.with-nav {
-  padding-bottom: 120px;
+  padding-bottom: 48px;
 }
 
 .page.subpage {
@@ -215,43 +228,74 @@ textarea {
 }
 
 /* ---------- Cabeceras ---------- */
-.screen-head {
-  display: flex;
+.app-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  gap: 12px;
   padding-bottom: 16px;
 }
 
-.screen-head.top-xl {
-  padding-top: 8px;
-}
-
-.head-left {
+.app-header-side {
   display: flex;
   align-items: center;
   gap: 8px;
   min-width: 0;
 }
 
-.head-text {
+.app-header-side-right {
+  justify-content: flex-end;
+}
+
+.app-header-brand {
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 0;
 }
 
-.head-kicker {
-  font-size: 12px;
-  line-height: 16px;
-  font-weight: 700;
-  color: var(--ink-2);
+/* Wordmark «Recetarium» con el diseño del splash (Baloo 2 + hoja en la i). */
+.head-wordmark {
+  display: block;
+  height: clamp(16px, 5.2vw, 26px);
+  width: auto;
+  flex-shrink: 0;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 
-.head-title {
-  font-family: var(--font-display);
-  font-size: 40px;
-  line-height: 40px;
-  font-weight: 400;
-  color: var(--ink);
+/* Acciones de receta (detalle) algo más compactas en la cabecera para no
+   empujar la marca en pantallas estrechas. */
+.app-header .row-actions .icon-btn {
+  width: 38px;
+  height: 38px;
+}
+
+/* En móviles estrechos (≤ 389 px) se compacta la cabecera para que la marca
+   siga centrada sin chocar con las acciones laterales. */
+@media (max-width: 389px) {
+  .app-header {
+    gap: 8px;
+  }
+
+  .app-header-brand {
+    gap: 8px;
+  }
+
+  .app-header-brand .brand-badge.sm {
+    width: 34px;
+    height: 34px;
+  }
+
+  .app-header .row-actions {
+    gap: 4px;
+  }
+
+  .app-header .row-actions .icon-btn {
+    width: 34px;
+    height: 34px;
+  }
 }
 
 .brand-badge {
@@ -706,11 +750,36 @@ textarea {
   gap: 12px;
 }
 
+.section-head-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  align-self: center;
+}
+
+.section-toggle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-2);
+  flex-shrink: 0;
+  transition: background-color 0.15s ease-out, color 0.15s ease-out;
+}
+
+.section-toggle:hover {
+  background: var(--card);
+  color: var(--ink);
+}
+
 .section-title {
   font-family: var(--font-display);
   font-size: 34px;
   line-height: 34px;
-  font-weight: 400;
+  font-weight: 600;
   color: var(--ink);
 }
 
@@ -767,7 +836,6 @@ textarea {
 /* ---------- Tarjetas de receta: base visual compartida ---------- */
 .recipe-grid-card,
 .featured-card,
-.recipe-wide-card,
 .recipe-row-card,
 .pantry-card {
   background: var(--card);
@@ -936,7 +1004,9 @@ textarea {
 
 .recipe-grid-title {
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 550;
+  /* Igual que el título destacado: trazo fino en vez de la negrita sintética de 600. */
+  -webkit-text-stroke: 0.3px currentColor;
   font-size: 28px;
   /* Waterfall necesita más interlineado que su tamaño para no cortar ascendentes/descendentes. */
   line-height: 36px;
@@ -956,114 +1026,37 @@ textarea {
   font-variant-numeric: tabular-nums;
 }
 
-.recipe-wide-card {
-  position: relative;
-  display: block;
-  width: 100%;
-  text-align: left;
+.recipe-row-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  overflow: hidden;
   transition:
     transform 180ms ease,
     box-shadow 180ms ease;
 }
 
+.recipe-row-card.pad-sm {
+  padding: 8px;
+}
+
 @media (hover: hover) {
-  .recipe-wide-card:hover {
+  .recipe-row-card:hover {
     transform: translateY(-2px);
     box-shadow:
       0 2px 4px rgb(14 14 18 / 0.06),
       0 18px 30px -14px rgb(14 14 18 / 0.32);
   }
+
+  .recipe-row-card:hover .recipe-row-img {
+    transform: scale(1.07);
+  }
 }
 
-.recipe-wide-card:active {
+.recipe-row-card:active {
   transform: scale(0.99);
   transition-duration: 80ms;
-}
-
-.recipe-wide-main {
-  display: grid;
-  grid-template-columns: 112px 1fr;
-  align-items: center;
-  gap: 14px;
-  padding: 10px;
-  width: 100%;
-  text-align: left;
-  background: none;
-  border: none;
-  font: inherit;
-  color: inherit;
-}
-
-.recipe-wide-card.sm .recipe-wide-main {
-  grid-template-columns: 104px 1fr;
-}
-
-.recipe-wide-img {
-  width: 112px;
-  height: 96px;
-  object-fit: cover;
-  border-radius: 12px;
-  display: block;
-  background: var(--soft);
-}
-
-.recipe-wide-card.sm .recipe-wide-img {
-  width: 104px;
-}
-
-.recipe-wide-body {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding-right: 44px;
-  min-width: 0;
-}
-
-.recipe-wide-fav {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  z-index: 2;
-}
-
-.recipe-wide-eyebrow {
-  font-weight: 700;
-  font-size: 11px;
-  line-height: 14px;
-  color: var(--ink-2);
-  letter-spacing: 0.01em;
-}
-
-.recipe-wide-title {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 26px;
-  line-height: 28px;
-  color: var(--ink);
-}
-
-.recipe-wide-meta {
-  display: inline-flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 4px;
-  font-weight: 600;
-  font-size: 11px;
-  line-height: 16px;
-  color: var(--ink-2);
-  letter-spacing: 0.01em;
-  font-variant-numeric: tabular-nums;
-}
-
-.recipe-row-card {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 12px;
-}
-
-.recipe-row-card.pad-sm {
-  padding: 8px;
 }
 
 .recipe-row-main {
@@ -1075,33 +1068,68 @@ textarea {
   text-align: left;
 }
 
-.recipe-row-img {
-  width: 64px;
-  height: 64px;
-  object-fit: cover;
-  border-radius: 12px;
+.recipe-row-media {
+  position: relative;
+  width: 120px;
+  height: 120px;
   flex-shrink: 0;
+  border-radius: 14px;
+  overflow: hidden;
   display: block;
   background: var(--soft);
 }
 
+.recipe-row-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 420ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+/* Tamaño grande para vista de lista */
 .recipe-row-img.lg {
-  width: 88px;
-  height: 88px;
+  width: 128px;
+  height: 128px;
+}
+
+.recipe-row-time {
+  left: 6px;
+  bottom: 6px;
+  gap: 2px;
+  padding: 3px 7px 3px 5px;
+  font-size: 10px;
+  line-height: 13px;
+  box-shadow: 0 1px 5px rgb(14 14 18 / 0.25);
 }
 
 .recipe-row-body {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 2px;
   min-width: 0;
+  flex: 1;
+}
+
+.recipe-row-eyebrow {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .recipe-row-title {
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 26px;
-  line-height: 28px;
+  font-weight: 600;
+  font-size: 28px;
+  /* Waterfall necesita más interlineado que su tamaño para no cortar ascendentes/descendentes. */
+  line-height: 34px;
   color: var(--ink);
 }
 
@@ -1121,8 +1149,22 @@ textarea {
 .row-actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   flex-shrink: 0;
+}
+
+.recipe-row-card .row-actions .icon-btn {
+  width: 38px;
+  height: 38px;
+  color: var(--ink-2);
+  transition:
+    background-color 0.15s ease-out,
+    color 0.15s ease-out;
+}
+
+.recipe-row-card .row-actions .icon-btn:hover {
+  background: var(--card);
+  color: var(--ink);
 }
 
 .empty-state {
@@ -1248,7 +1290,10 @@ textarea {
   font-family: var(--font-display);
   font-size: 38px;
   line-height: 40px;
-  font-weight: 700;
+  font-weight: 550;
+  /* Waterfall solo tiene peso 400: un trazo muy fino engorda la letra lo justo
+     para resaltarla sin llegar al negrita sintética de font-weight 600. */
+  -webkit-text-stroke: 0.4px currentColor;
   color: var(--ink);
 }
 
@@ -2135,10 +2180,7 @@ select.input {
 
 /* ---------- Navegación inferior ---------- */
 .bottom-nav {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
+  flex-shrink: 0;
   z-index: 30;
   background: var(--cream);
   border-top: 1px solid var(--border);
@@ -2750,7 +2792,8 @@ select.input {
 
 /* Con un modal abierto, la página de debajo no se puede desplazar. */
 html.modal-open,
-html.modal-open body {
+html.modal-open body,
+html.modal-open .page {
   overflow: hidden;
 }
 

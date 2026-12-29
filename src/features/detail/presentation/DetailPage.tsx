@@ -2,6 +2,8 @@ import { useState } from 'react';
 import type { Recipe } from '../../../shared/domain/types';
 import { scaleAmount, servingsFactor } from '../../../shared/domain/amounts';
 import { Icon } from '../../../shared/ui/Icon';
+import { AppHeader } from '../../../shared/ui/AppHeader';
+import { ChefHatIcon } from '../../../shared/ui/ChefHatIcon';
 import { FractionText } from '../../../shared/ui/FractionText';
 import { EmptyState, RecipeImage } from '../../../shared/ui/RecipeCards';
 
@@ -69,34 +71,37 @@ export function DetailPage({
 
   return (
     <main className="page subpage">
-      <header className="screen-head">
-        <button type="button" className="icon-btn" aria-label="Volver" onClick={onBack}>
-          <Icon name="arrow_back" size={22} />
-        </button>
-        <span className="t-label-lg c-ink2 grow text-center">{recipe.badge ?? recipe.category}</span>
-        <div className="row-actions">
-          {!recipe.createdByUser && onToggleFavorite && (
-            <button
-              type="button"
-              className={`icon-btn fav-toggle${recipe.favorite ? ' active' : ''}`}
-              aria-label={recipe.favorite ? 'Quitar de favoritos' : 'Añadir a favoritos'}
-              onClick={() => onToggleFavorite?.(recipe.id)}
-            >
-              <Icon name="chef_hat" size={20} />
-            </button>
-          )}
-          {onDelete && (
-            <button
-              type="button"
-              className="icon-btn"
-              aria-label="Eliminar receta"
-              onClick={() => onDelete(recipe.id)}
-            >
-              <Icon name="delete" size={20} />
-            </button>
-          )}
-        </div>
-      </header>
+      <AppHeader
+        left={
+          <button type="button" className="icon-btn" aria-label="Volver" onClick={onBack}>
+            <Icon name="arrow_back" size={22} />
+          </button>
+        }
+        right={
+          <div className="row-actions">
+            {!recipe.createdByUser && onToggleFavorite && (
+              <button
+                type="button"
+                className={`icon-btn fav-toggle${recipe.favorite ? ' active' : ''}`}
+                aria-label={recipe.favorite ? 'Quitar de favoritos' : 'Añadir a favoritos'}
+                onClick={() => onToggleFavorite?.(recipe.id)}
+              >
+                <ChefHatIcon size={20} />
+              </button>
+            )}
+            {onDelete && (
+              <button
+                type="button"
+                className="icon-btn"
+                aria-label="Eliminar receta"
+                onClick={() => onDelete(recipe.id)}
+              >
+                <Icon name="delete" size={20} />
+              </button>
+            )}
+          </div>
+        }
+      />
 
       <div className="stack">
         <section style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>

@@ -1,6 +1,7 @@
 import type { Recipe } from '../../../shared/domain/types';
 import { Icon } from '../../../shared/ui/Icon';
-import { BrandMark } from '../../../shared/ui/BrandMark';
+import { ChefHatIcon } from '../../../shared/ui/ChefHatIcon';
+import { AppHeader } from '../../../shared/ui/AppHeader';
 import { EmptyState, RecipeGridCard, RecipeImage } from '../../../shared/ui/RecipeCards';
 import { useHomeFeed } from '../application/useHomeFeed';
 import type { SearchPrefill } from '../../search/domain/searchTypes';
@@ -18,15 +19,7 @@ export function HomePage({ recipes, onOpenRecipe, onOpenCollection, onToggleFavo
 
   return (
     <main className="page with-nav">
-      <header className="screen-head top-xl">
-        <div className="head-left">
-          <BrandMark small />
-          <div className="head-text">
-            <span className="head-kicker">Tu cuaderno de cocina</span>
-            <span className="head-title">Recetarium</span>
-          </div>
-        </div>
-      </header>
+      <AppHeader />
 
       {recipes.length === 0 ? (
         <EmptyState
@@ -90,7 +83,7 @@ export function HomePage({ recipes, onOpenRecipe, onOpenCollection, onToggleFavo
                     onToggleFavorite(surprise.id);
                   }}
                 >
-                  <Icon name="chef_hat" size={20} />
+                  <ChefHatIcon size={20} />
                 </button>
               </div>
             </section>

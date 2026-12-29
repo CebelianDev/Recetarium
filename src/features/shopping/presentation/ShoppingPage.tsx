@@ -2,6 +2,7 @@ import { useState } from 'react';
 import type { ShoppingState } from '../../../shared/domain/types';
 import type { Recipe } from '../../../shared/domain/types';
 import { Icon } from '../../../shared/ui/Icon';
+import { AppHeader } from '../../../shared/ui/AppHeader';
 import { FractionText } from '../../../shared/ui/FractionText';
 import { EmptyState } from '../../../shared/ui/RecipeCards';
 import { Modal } from '../../../shared/ui/Modal';
@@ -53,20 +54,18 @@ export function ShoppingPage({
 
   return (
     <main className="page with-nav">
-      <header className="screen-head">
-        <span aria-hidden="true" style={{ width: 44, flexShrink: 0 }} />
-        <h1 className="t-headline-md grow text-center" style={{ margin: 0 }}>
-          Lista de la compra
-        </h1>
-        <button
-          type="button"
-          className="icon-btn"
-          aria-label="Desmarcar todos los ingredientes comprados de la lista"
-          onClick={onClearPurchased}
-        >
-          <Icon name="restart_alt" size={20} />
-        </button>
-      </header>
+      <AppHeader
+        right={
+          <button
+            type="button"
+            className="icon-btn"
+            aria-label="Desmarcar todos los ingredientes comprados de la lista"
+            onClick={onClearPurchased}
+          >
+            <Icon name="restart_alt" size={20} />
+          </button>
+        }
+      />
 
       <div className="stack">
         <section className="banner-dark" aria-label="Resumen de compra" style={{ cursor: 'default' }}>

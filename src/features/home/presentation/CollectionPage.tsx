@@ -1,6 +1,7 @@
 import { useMemo } from 'react';
 import type { Recipe } from '../../../shared/domain/types';
 import { Icon } from '../../../shared/ui/Icon';
+import { AppHeader } from '../../../shared/ui/AppHeader';
 import { EmptyState, RecipeWideCard } from '../../../shared/ui/RecipeCards';
 import { useSearchRecipes } from '../../search/application/useSearchRecipes';
 import {
@@ -26,15 +27,13 @@ export function CollectionPage({ recipes, title, prefill, onOpenRecipe, onBack }
 
   return (
     <main className="page subpage">
-      <header className="screen-head">
-        <button type="button" className="icon-btn" aria-label="Volver a Inicio" onClick={onBack}>
-          <Icon name="arrow_back" size={22} />
-        </button>
-        <h1 className="t-headline-md grow text-center" style={{ margin: 0 }}>
-          {title}
-        </h1>
-        <span style={{ width: 44 }} aria-hidden="true" />
-      </header>
+      <AppHeader
+        left={
+          <button type="button" className="icon-btn" aria-label="Volver a Inicio" onClick={onBack}>
+            <Icon name="arrow_back" size={22} />
+          </button>
+        }
+      />
 
       <section className="stack-md" aria-label={title}>
         <div className="section-head">

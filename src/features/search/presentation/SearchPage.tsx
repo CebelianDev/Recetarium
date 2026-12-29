@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { Category, Difficulty, Recipe } from '../../../shared/domain/types';
-import { BrandMark } from '../../../shared/ui/BrandMark';
+import { AppHeader } from '../../../shared/ui/AppHeader';
 import { Icon } from '../../../shared/ui/Icon';
 import { EmptyState, RecipeWideCard } from '../../../shared/ui/RecipeCards';
 import { useSearchRecipes } from '../application/useSearchRecipes';
@@ -75,20 +75,15 @@ export function SearchPage({ recipes, onOpenRecipe, onToggleFavorite }: SearchPa
 
   return (
     <main className="page with-nav">
-      <header className="screen-head top-xl">
-        <div className="head-left">
-          <BrandMark small />
-          <div className="head-text">
-            <span className="head-kicker">Por nombre, alimento o tipo</span>
-            <span className="head-title">Explorar</span>
-          </div>
-        </div>
-        {hasFilters && (
-          <button type="button" className="link-btn" onClick={clearAll}>
-            Limpiar
-          </button>
-        )}
-      </header>
+      <AppHeader
+        right={
+          hasFilters ? (
+            <button type="button" className="link-btn" onClick={clearAll}>
+              Limpiar
+            </button>
+          ) : undefined
+        }
+      />
 
       <div className="stack">
         <section aria-label="Campo de búsqueda" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>

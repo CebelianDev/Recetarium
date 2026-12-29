@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import type { Recipe } from '../domain/types';
 import { Icon } from './Icon';
+import { ChefHatIcon } from './ChefHatIcon';
 
 export function RecipeImage({ recipe, className = '' }: { recipe: Recipe; className?: string }) {
   if (recipe.image) {
@@ -59,55 +60,66 @@ export function RecipeGridCard({
         }}
         aria-label={isFavorite ? 'Quitar de favoritos' : 'Añadir a favoritos'}
       >
-        <Icon name="chef_hat" size={20} />
+        <ChefHatIcon size={20} />
       </button>
     </div>
   );
 }
 
-/** Tarjeta horizontal ancha (Inicio/Búsqueda): foto pequeña + título + meta. */
+/** Tarjeta horizontal ancha (Inicio/Búsqueda): misma estética que las filas de recetas. */
 export function RecipeWideCard({
   recipe,
   onOpen,
-  showCategory = false,
   isFavorite = false,
   onToggleFavorite,
 }: {
   recipe: Recipe;
   onOpen: () => void;
+  /** Conservado por compatibilidad: el diseño de fila siempre muestra la categoría. */
   showCategory?: boolean;
   isFavorite?: boolean;
   onToggleFavorite?: (id: string) => void;
 }) {
   return (
-    <div className="recipe-wide-card">
-      <button type="button" className="recipe-wide-main" onClick={onOpen}>
-        <RecipeImage recipe={recipe} className="recipe-wide-img" />
-        <span className="recipe-wide-body">
-          {showCategory && <span className="recipe-wide-eyebrow">{recipe.category}</span>}
-          <span className="recipe-wide-title">{recipe.title}</span>
-          <span className="recipe-wide-meta">
-            {recipe.minutes} min ·{' '}
+    <div className="recipe-row-card">
+      <button type="button" className="recipe-row-main" onClick={onOpen}>
+        <span className="recipe-row-media">
+          <RecipeImage recipe={recipe} className="recipe-row-img" />
+          <span className="card-shade" aria-hidden="true" />
+          <span className="card-time-pill recipe-row-time">
+            <Icon name="schedule" size={12} />
+            {recipe.minutes} min
+          </span>
+        </span>
+        <span className="recipe-row-body">
+          <span className="recipe-row-eyebrow">{recipe.category}</span>
+          <span className="recipe-row-title">{recipe.title}</span>
+          <span className="recipe-row-meta">
             <span className="diff-indicator" data-difficulty={recipe.difficulty}>
               <span className="diff-dot" aria-hidden="true" />
               {recipe.difficulty}
-            </span>{' '}
-            · {recipe.portions} porc.
+            </span>
+            <span className="meta-sep" aria-hidden="true">
+              ·
+            </span>
+            <span>{recipe.portions} porc.</span>
           </span>
         </span>
       </button>
       {onToggleFavorite && (
-        <button
-          type="button"
-          className={`icon-btn fav-toggle recipe-wide-fav${isFavorite ? ' active' : ''}`}
-          aria-label={isFavorite ? 'Quitar de favoritos' : 'Añadir a favoritos'}
-          onClick={(e) => {
-            e.stopPropagation();
-            onToggleFavorite(recipe.id);
-          }}
-        >
-          <Icon name="chef_hat" size={20} />
-        </button>
+        <div className="row-actions">
+          <button
+            type="button"
+            className={`icon-btn fav-toggle${isFavorite ? ' active' : ''}`}
+            aria-label={isFavorite ? 'Quitar de favoritos' : 'Añadir a favoritos'}
+            onClick={(e) => {
+              e.stopPropagation();
+              onToggleFavorite(recipe.id);
+            }}
+          >
+            <ChefHatIcon size={20} />
+          </button>
+        </div>
       )}
     </div>
   );
@@ -126,15 +138,26 @@ export function RecipeRowCard({
   return (
     <div className="recipe-row-card">
       <button type="button" className="recipe-row-main" onClick={onOpen}>
-        <RecipeImage recipe={recipe} className="recipe-row-img" />
+        <span className="recipe-row-media">
+          <RecipeImage recipe={recipe} className="recipe-row-img" />
+          <span className="card-shade" aria-hidden="true" />
+          <span className="card-time-pill recipe-row-time">
+            <Icon name="schedule" size={12} />
+            {recipe.minutes} min
+          </span>
+        </span>
         <span className="recipe-row-body">
+          <span className="recipe-row-eyebrow">{recipe.category}</span>
           <span className="recipe-row-title">{recipe.title}</span>
           <span className="recipe-row-meta">
-            {recipe.minutes} min ·{' '}
             <span className="diff-indicator" data-difficulty={recipe.difficulty}>
               <span className="diff-dot" aria-hidden="true" />
               {recipe.difficulty}
             </span>
+            <span className="meta-sep" aria-hidden="true">
+              ·
+            </span>
+            <span>{recipe.portions} porc.</span>
           </span>
         </span>
       </button>

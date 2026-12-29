@@ -6,6 +6,7 @@ import {
   makeTag,
 } from '../../../shared/domain/taxonomy';
 import { Icon } from '../../../shared/ui/Icon';
+import { AppHeader } from '../../../shared/ui/AppHeader';
 
 interface CreatePageProps {
   /** Si viene, el formulario edita esta receta; si no, crea una nueva. */
@@ -87,8 +88,6 @@ export function CreatePage({ initial, onSave, onCancel }: CreatePageProps) {
   const [photo, setPhoto] = useState<string | null>(initial?.image ?? null);
   const fileRef = useRef<HTMLInputElement>(null);
 
-  const isEditing = Boolean(initial);
-
   const handlePhoto = (file: File | undefined) => {
     if (!file) return;
     // Comprimir antes de guardar: máx. 1200 px JPEG para no saturar la BD.
@@ -155,15 +154,13 @@ export function CreatePage({ initial, onSave, onCancel }: CreatePageProps) {
 
   return (
     <main className="page subpage">
-      <header className="screen-head" style={{ borderBottom: '1px solid var(--border)' }}>
-        <button type="button" className="icon-btn" aria-label="Cancelar y volver" onClick={onCancel}>
-          <Icon name="close" size={22} />
-        </button>
-        <h1 className="t-headline-md grow text-center" style={{ margin: 0 }}>
-          {isEditing ? 'Editar receta' : 'Nueva receta'}
-        </h1>
-        <span style={{ width: 44 }} aria-hidden="true" />
-      </header>
+      <AppHeader
+        left={
+          <button type="button" className="icon-btn" aria-label="Cancelar y volver" onClick={onCancel}>
+            <Icon name="close" size={22} />
+          </button>
+        }
+      />
 
       <form className="stack" onSubmit={submit} noValidate>
         <div className="field">

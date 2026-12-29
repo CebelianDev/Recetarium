@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import type { PantryQuantity, PantryState, Recipe } from '../../../shared/domain/types';
 import { Icon } from '../../../shared/ui/Icon';
+import { AppHeader } from '../../../shared/ui/AppHeader';
 import { EmptyState } from '../../../shared/ui/RecipeCards';
 import {
   capitalizeIngredient,
@@ -91,16 +92,7 @@ export function PantryPage({
 
   return (
     <main className="page with-nav">
-      <header className="screen-head">
-        <div className="head-left">
-          <div className="head-text">
-            <span className="head-kicker">Lo que tienes en casa</span>
-            <h1 className="head-title" style={{ margin: 0 }}>
-              Despensa
-            </h1>
-          </div>
-        </div>
-      </header>
+      <AppHeader />
 
       <div className="stack">
         <button type="button" className="banner-dark" onClick={onOpenCookable}>

@@ -70,7 +70,7 @@ export default function App() {
   }, [history.length]);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
+    document.querySelector('main.page')?.scrollTo(0, 0);
   }, [route]);
 
   const openRecipe = useCallback(

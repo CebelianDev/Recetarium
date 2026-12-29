@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import type { PantryState, Recipe, ShoppingState } from '../../../shared/domain/types';
 import { Icon } from '../../../shared/ui/Icon';
+import { AppHeader } from '../../../shared/ui/AppHeader';
 import { EmptyState, RecipeImage } from '../../../shared/ui/RecipeCards';
 import { canonicalIngredientKey } from '../../../shared/domain/ingredients';
 import { buildShoppingItems } from '../../../shared/domain/shoppingList';
@@ -79,24 +80,22 @@ export function CookablePage({
 
   return (
     <main className="page subpage">
-      <header className="screen-head">
-        <button type="button" className="icon-btn" aria-label="Volver" onClick={onBack}>
-          <Icon name="arrow_back" size={22} />
-        </button>
-        <div className="head-text grow text-center">
-          <span className="head-kicker">Despensa</span>
-          <h1 className="head-title" style={{ margin: 0 }}>
-            Qué cocinar
-          </h1>
-        </div>
-        <span
-          className="aisle-count lime num"
-          style={{ minWidth: 40, textAlign: 'center' }}
-          aria-label={`${pantry.owned.length} ingredientes en casa`}
-        >
-          {pantry.owned.length}
-        </span>
-      </header>
+      <AppHeader
+        left={
+          <button type="button" className="icon-btn" aria-label="Volver" onClick={onBack}>
+            <Icon name="arrow_back" size={22} />
+          </button>
+        }
+        right={
+          <span
+            className="aisle-count lime num"
+            style={{ minWidth: 40, textAlign: 'center' }}
+            aria-label={`${pantry.owned.length} ingredientes en casa`}
+          >
+            {pantry.owned.length}
+          </span>
+        }
+      />
 
       <div className="stack">
         <div className="chip-row" role="group" aria-label="Filtrar recetas">
