@@ -33,7 +33,6 @@ export function DetailPage({
   onToggleFavorite,
 }: DetailPageProps) {
   const [tab, setTab] = useState<'ingredientes' | 'pasos'>('ingredientes');
-  const [checked, setChecked] = useState<Set<number>>(new Set());
   const [cookOpen, setCookOpen] = useState(false);
   const [cookStep, setCookStep] = useState(0);
 
@@ -51,14 +50,6 @@ export function DetailPage({
       </main>
     );
   }
-
-  const toggleChecked = (index: number) =>
-    setChecked((prev) => {
-      const next = new Set(prev);
-      if (next.has(index)) next.delete(index);
-      else next.add(index);
-      return next;
-    });
 
   const openCookMode = () => {
     setCookStep(0);
@@ -106,17 +97,17 @@ export function DetailPage({
       <div className="stack">
         <section style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
           <div className="detail-hero">
-            <RecipeImage recipe={recipe} className="detail-img" />
+            <RecipeImage recipe={recipe} className="detail-img" eager />
             <span className="detail-gradient" />
             <span className="detail-badge">{recipe.badge ?? recipe.category}</span>
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
-            <h1 className="t-display" style={{ margin: 0 }}>
+            <h1 className="t-display detail-title" style={{ margin: 0 }}>
               {recipe.title}
             </h1>
             <p className="t-body-lg c-ink2" style={{ margin: 0 }}>
-              {recipe.description}
+              <FractionText text={recipe.description} />
             </p>
           </div>
 
@@ -158,16 +149,16 @@ export function DetailPage({
             </div>
           </div>
 
-          <button type="button" className="btn-primary" onClick={openCookMode}>
-            <Icon name="skillet" size={20} />
-            Empezar modo cocina
-          </button>
-          <button type="button" className="btn-secondary" onClick={onSaveToShopping}>
-            <Icon name={inShopping ? 'check_circle' : 'shopping_basket'} size={20} />
-            {inShopping
-              ? 'Guardada en la lista de la compra'
-              : 'Añadir a la lista de la compra'}
-          </button>
+          <div className="detail-actions">
+            <button type="button" className="btn-primary" onClick={openCookMode}>
+              <Icon name="skillet" size={20} />
+              Modo Chef
+            </button>
+            <button type="button" className="btn-secondary" onClick={onSaveToShopping}>
+              <Icon name={inShopping ? 'check_circle' : 'shopping_basket'} size={20} />
+              {inShopping ? 'Guardada en la cesta' : 'Añadir a la cesta'}
+            </button>
+          </div>
         </section>
 
         <section aria-label="Contenido de la receta">
@@ -212,19 +203,12 @@ export function DetailPage({
                 </div>
               )}
               {recipe.ingredients.map((ing, i) => (
-                <label key={`${ing.name}-${i}`} className="check-row">
-                  <span className="check-left">
-                    <input
-                      type="checkbox"
-                      checked={checked.has(i)}
-                      onChange={() => toggleChecked(i)}
-                    />
-                    <span className="check-name">{ing.name}</span>
-                  </span>
+                <div key={`${ing.name}-${i}`} className="check-row detail-ingredient">
+                  <span className="check-name">{ing.name}</span>
                   <span className="check-amount num">
                     <FractionText text={scaleAmount(ing.amount, factor)} />
                   </span>
-                </label>
+                </div>
               ))}
             </div>
           ) : (
@@ -234,14 +218,16 @@ export function DetailPage({
                   <span className="step-kicker">
                     Paso {i + 1} de {recipe.steps.length}
                   </span>
-                  <p className="step-text">{step}</p>
+                  <p className="step-text">
+                    <FractionText text={step} />
+                  </p>
                 </article>
               ))}
               {recipe.notes && (
                 <div className="notes-card">
                   <span className="t-label-lg">Notas de cocina</span>
                   <p className="t-body-md c-muted" style={{ margin: 0 }}>
-                    {recipe.notes}
+                    <FractionText text={recipe.notes} />
                   </p>
                 </div>
               )}
@@ -268,7 +254,9 @@ export function DetailPage({
             <span className="cook-counter num">
               Paso {cookStep + 1} / {recipe.steps.length}
             </span>
-            <p className="cook-text">{recipe.steps[cookStep]}</p>
+            <p className="cook-text">
+              <FractionText text={recipe.steps[cookStep]} />
+            </p>
           </div>
           <div className="cook-actions">
             <button

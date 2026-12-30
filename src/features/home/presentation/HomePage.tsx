@@ -3,6 +3,7 @@ import { Icon } from '../../../shared/ui/Icon';
 import { ChefHatIcon } from '../../../shared/ui/ChefHatIcon';
 import { AppHeader } from '../../../shared/ui/AppHeader';
 import { EmptyState, RecipeGridCard, RecipeImage } from '../../../shared/ui/RecipeCards';
+import { FractionText } from '../../../shared/ui/FractionText';
 import { useHomeFeed } from '../application/useHomeFeed';
 import type { SearchPrefill } from '../../search/domain/searchTypes';
 
@@ -47,7 +48,7 @@ export function HomePage({ recipes, onOpenRecipe, onOpenCollection, onToggleFavo
                   onClick={() => onOpenRecipe(surprise.id)}
                 >
                   <span className="featured-media">
-                    <RecipeImage recipe={surprise} className="featured-img" />
+                    <RecipeImage recipe={surprise} className="featured-img" eager />
                     <span className="card-shade" aria-hidden="true" />
                     <span className="card-time-pill featured-time">
                       <Icon name="schedule" size={14} />
@@ -71,7 +72,9 @@ export function HomePage({ recipes, onOpenRecipe, onOpenCollection, onToggleFavo
                       </span>
                       <span>{surprise.portions} porc.</span>
                     </span>
-                    <span className="featured-desc">{surprise.description}</span>
+                    <span className="featured-desc">
+                      <FractionText text={surprise.description} />
+                    </span>
                   </span>
                 </button>
                 <button
@@ -108,7 +111,7 @@ export function HomePage({ recipes, onOpenRecipe, onOpenCollection, onToggleFavo
                   <div key={r.id} className="rail-item">
                     <RecipeGridCard
                       recipe={r}
-                      onOpen={() => onOpenRecipe(r.id)}
+                      onOpen={onOpenRecipe}
                       isFavorite={Boolean(r.favorite)}
                       onToggleFavorite={onToggleFavorite}
                     />

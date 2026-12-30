@@ -3,6 +3,7 @@ import type { Category, Difficulty, Recipe } from '../../../shared/domain/types'
 import { AppHeader } from '../../../shared/ui/AppHeader';
 import { Icon } from '../../../shared/ui/Icon';
 import { EmptyState, RecipeWideCard } from '../../../shared/ui/RecipeCards';
+import { useIncrementalList } from '../../../shared/ui/useIncrementalList';
 import { useSearchRecipes } from '../application/useSearchRecipes';
 import {
   filtersFromPrefill,
@@ -26,6 +27,7 @@ export function SearchPage({ recipes, onOpenRecipe, onToggleFavorite }: SearchPa
   const filtersRef = useRef<HTMLDivElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const results = useSearchRecipes(recipes, filters);
+  const { visible, hasMore, sentinelRef } = useIncrementalList(results);
 
   const toggleTime = (t: TimeFilter) =>
     setFilters((f) => ({ ...f, time: f.time === t ? null : t }));
@@ -166,15 +168,16 @@ export function SearchPage({ recipes, onOpenRecipe, onToggleFavorite }: SearchPa
             />
           ) : (
             <div className="results-list">
-              {results.map((r) => (
+              {visible.map((r) => (
                 <RecipeWideCard
                   key={r.id}
                   recipe={r}
-                  onOpen={() => onOpenRecipe(r.id)}
+                  onOpen={onOpenRecipe}
                   isFavorite={Boolean(r.favorite)}
                   onToggleFavorite={onToggleFavorite}
                 />
               ))}
+              {hasMore && <div ref={sentinelRef} className="list-sentinel" aria-hidden="true" />}
             </div>
           )}
         </section>

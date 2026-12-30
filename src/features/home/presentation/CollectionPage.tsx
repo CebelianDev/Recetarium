@@ -3,6 +3,7 @@ import type { Recipe } from '../../../shared/domain/types';
 import { Icon } from '../../../shared/ui/Icon';
 import { AppHeader } from '../../../shared/ui/AppHeader';
 import { EmptyState, RecipeWideCard } from '../../../shared/ui/RecipeCards';
+import { useIncrementalList } from '../../../shared/ui/useIncrementalList';
 import { useSearchRecipes } from '../../search/application/useSearchRecipes';
 import {
   filtersFromPrefill,
@@ -24,6 +25,7 @@ interface CollectionPageProps {
 export function CollectionPage({ recipes, title, prefill, onOpenRecipe, onBack }: CollectionPageProps) {
   const filters = useMemo(() => filtersFromPrefill(prefill), [prefill]);
   const results = useSearchRecipes(recipes, filters);
+  const { visible, hasMore, sentinelRef } = useIncrementalList(results);
 
   return (
     <main className="page subpage">
@@ -49,9 +51,10 @@ export function CollectionPage({ recipes, title, prefill, onOpenRecipe, onBack }
           />
         ) : (
           <div className="results-list">
-            {results.map((r) => (
-              <RecipeWideCard key={r.id} recipe={r} showCategory onOpen={() => onOpenRecipe(r.id)} />
+            {visible.map((r) => (
+              <RecipeWideCard key={r.id} recipe={r} showCategory onOpen={onOpenRecipe} />
             ))}
+            {hasMore && <div ref={sentinelRef} className="list-sentinel" aria-hidden="true" />}
           </div>
         )}
       </section>

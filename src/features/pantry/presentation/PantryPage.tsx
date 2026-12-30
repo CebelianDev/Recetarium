@@ -1,14 +1,16 @@
 import { useMemo, useState } from 'react';
-import type { PantryQuantity, PantryState, Recipe } from '../../../shared/domain/types';
+import type { PantryQuantity, PantryState, Recipe, ShoppingState } from '../../../shared/domain/types';
 import { Icon } from '../../../shared/ui/Icon';
 import { AppHeader } from '../../../shared/ui/AppHeader';
 import { EmptyState } from '../../../shared/ui/RecipeCards';
 import {
+  canonicalIngredientKey,
   capitalizeIngredient,
   formatPantryQuantity,
   normalizeIngredient,
   PANTRY_UNIT_OPTIONS,
 } from '../../../shared/domain/ingredients';
+import { buildShoppingItems } from '../../../shared/domain/shoppingList';
 import {
   buildPantryCatalog,
   filterPantryCatalog,
@@ -16,11 +18,17 @@ import {
   groupPantryCatalog,
   type PantryCatalogItem,
 } from '../domain/pantry';
+import { CookableRecipeCard } from './CookableRecipeCard';
 
 interface PantryPageProps {
   recipes: Recipe[];
   pantry: PantryState;
-  onOpenCookable: () => void;
+  shopping: ShoppingState;
+  /** Raciones elegidas por receta (solo en memoria); si falta, se usa recipe.portions. */
+  servings: Record<string, number>;
+  onOpenRecipe: (id: string) => void;
+  onChangeServings: (recipeId: string, servings: number) => void;
+  onAddMissing: (recipeId: string, ingredientNames: string[], servings?: number) => void;
   onToggleOwned: (name: string) => void;
   onAddOwned: (name: string) => void;
   onRemoveOwned: (name: string) => void;
@@ -37,7 +45,11 @@ function sanitizeQuantityInput(value: string): string {
 export function PantryPage({
   recipes,
   pantry,
-  onOpenCookable,
+  shopping,
+  servings,
+  onOpenRecipe,
+  onChangeServings,
+  onAddMissing,
   onToggleOwned,
   onAddOwned,
   onRemoveOwned,
@@ -47,15 +59,28 @@ export function PantryPage({
   const [editingKey, setEditingKey] = useState<string | null>(null);
   const [draftValue, setDraftValue] = useState('');
   const [draftUnit, setDraftUnit] = useState<PantryQuantity['unit']>('uds');
+  const [recipesExpanded, setRecipesExpanded] = useState(false);
 
   const catalog = useMemo(
     () => buildPantryCatalog(recipes, pantry.owned),
     [recipes, pantry.owned],
   );
-  const readyCount = useMemo(
-    () => getCookableGroups(recipes, pantry.owned).ready.length,
+  const cookableGroups = useMemo(
+    () => getCookableGroups(recipes, pantry.owned),
     [recipes, pantry.owned],
   );
+  const readyCount = cookableGroups.ready.length;
+  const inShoppingKeys = useMemo(
+    () =>
+      new Set(
+        buildShoppingItems(recipes, shopping).map((item) => canonicalIngredientKey(item.name)),
+      ),
+    [recipes, shopping],
+  );
+  const inlineSections = [
+    { key: 'ready' as const, title: 'Puedes cocinar ahora', items: cookableGroups.ready, countClass: 'lime' },
+    { key: 'almost' as const, title: 'Casi lista', items: cookableGroups.almost, countClass: '' },
+  ].filter((section) => section.items.length > 0);
 
   const filtered = useMemo(() => filterPantryCatalog(catalog, query), [catalog, query]);
   const groups = useMemo(() => groupPantryCatalog(filtered), [filtered]);
@@ -95,7 +120,20 @@ export function PantryPage({
       <AppHeader />
 
       <div className="stack">
-        <button type="button" className="banner-dark" onClick={onOpenCookable}>
+        <div className="page-hint">
+          <p className="section-title page-hint-title">¿Qué puedo cocinar con lo que tengo?</p>
+          <p className="page-hint-text">
+            Anota aquí los ingredientes que tienes en casa y te mostraremos las recetas que
+            puedes cocinar o a las que les falta muy poco.
+          </p>
+        </div>
+
+        <button
+          type="button"
+          className="banner-dark"
+          aria-expanded={recipesExpanded}
+          onClick={() => setRecipesExpanded((open) => !open)}
+        >
           <span className="pantry-banner-text">
             <span className="banner-eyebrow">
               {ownedCount} {ownedCount === 1 ? 'ingrediente' : 'ingredientes'} en casa
@@ -103,12 +141,62 @@ export function PantryPage({
             <span className="banner-title">
               {readyCount} {readyCount === 1 ? 'receta completa' : 'recetas completas'}
             </span>
-            <span className="pantry-banner-sub">Ver qué puedes cocinar</span>
+            <span className="pantry-banner-sub">
+              {recipesExpanded ? 'Ocultar recetas' : 'Ver qué puedes cocinar'}
+            </span>
           </span>
           <span className="banner-arrow">
-            <Icon name="arrow_forward" size={20} />
+            <Icon name={recipesExpanded ? 'expand_less' : 'expand_more'} size={22} />
           </span>
         </button>
+
+        {recipesExpanded && (
+          <div className="pantry-inline-results">
+            {inlineSections.length === 0 ? (
+              <p className="t-body-md c-muted" style={{ margin: 0 }}>
+                Todavía no hay recetas completas ni casi listas. Añade ingredientes a tu despensa
+                para ver qué puedes cocinar.
+              </p>
+            ) : (
+              inlineSections.map((section) => (
+                <section
+                  key={section.key}
+                  className="pantry-result-section"
+                  aria-label={section.title}
+                >
+                  <div className="pantry-result-head">
+                    <h2 className="pantry-result-title">{section.title}</h2>
+                    <span className={`aisle-count ${section.countClass}`}>
+                      {section.items.length}
+                    </span>
+                  </div>
+                  <div className="pantry-result-list">
+                    {section.items.map((entry) => {
+                      const { recipe } = entry;
+                      const portions =
+                        servings[recipe.id] ??
+                        (shopping.selectedRecipeIds.includes(recipe.id)
+                          ? shopping.servingsByRecipe?.[recipe.id]
+                          : undefined) ??
+                        recipe.portions;
+                      return (
+                        <CookableRecipeCard
+                          key={recipe.id}
+                          entry={entry}
+                          portions={portions}
+                          inShoppingKeys={inShoppingKeys}
+                          onOpenRecipe={onOpenRecipe}
+                          onChangeServings={onChangeServings}
+                          onAddMissing={onAddMissing}
+                        />
+                      );
+                    })}
+                  </div>
+                </section>
+              ))
+            )}
+          </div>
+        )}
 
         <div className="pantry-search">
           <Icon name="search" size={18} style={{ color: 'var(--ink)', flexShrink: 0 }} />

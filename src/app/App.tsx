@@ -11,8 +11,7 @@ import { CreatePage } from '../features/create/presentation/CreatePage';
 import { MyRecipesPage } from '../features/myrecipes/presentation/MyRecipesPage';
 import { ShoppingPage } from '../features/shopping/presentation/ShoppingPage';
 import { PantryPage } from '../features/pantry/presentation/PantryPage';
-import { CookablePage } from '../features/pantry/presentation/CookablePage';
-import { countShoppingEntries } from '../shared/domain/shoppingList';
+import { countShoppingItems } from '../shared/domain/shoppingList';
 import { Modal } from '../shared/ui/Modal';
 import { BrandMark } from '../shared/ui/BrandMark';
 import { BottomNav, type TabId } from './Layout';
@@ -128,7 +127,7 @@ export default function App() {
       ? state?.recipes.find((r) => r.id === route.editId)
       : undefined;
 
-  const shoppingCount = state ? countShoppingEntries(state.recipes, state.shopping) : 0;
+  const shoppingCount = state ? countShoppingItems(state.recipes, state.shopping) : 0;
 
   if (!state) {
     return (
@@ -215,24 +214,15 @@ export default function App() {
         <PantryPage
           recipes={state.recipes}
           pantry={state.pantry}
-          onOpenCookable={() => push({ name: 'pantry-results' })}
+          shopping={state.shopping}
+          servings={store.sessionServings}
+          onOpenRecipe={openRecipe}
+          onChangeServings={store.setRecipeServings}
+          onAddMissing={store.addMissingToShopping}
           onToggleOwned={store.togglePantryOwned}
           onAddOwned={store.addPantryOwned}
           onRemoveOwned={store.removePantryOwned}
           onSetQuantity={store.setPantryQuantity}
-        />
-      )}
-
-      {route.name === 'pantry-results' && (
-        <CookablePage
-          recipes={state.recipes}
-          pantry={state.pantry}
-          shopping={state.shopping}
-          servings={store.sessionServings}
-          onBack={back}
-          onOpenRecipe={openRecipe}
-          onChangeServings={store.setRecipeServings}
-          onAddMissing={store.addMissingToShopping}
         />
       )}
 

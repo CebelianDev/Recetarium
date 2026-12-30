@@ -6,7 +6,7 @@ import { AppHeader } from '../../../shared/ui/AppHeader';
 import { FractionText } from '../../../shared/ui/FractionText';
 import { EmptyState } from '../../../shared/ui/RecipeCards';
 import { Modal } from '../../../shared/ui/Modal';
-import { countShoppingEntries } from '../../../shared/domain/shoppingList';
+import { countShoppingItems } from '../../../shared/domain/shoppingList';
 import { shortTitle, useShoppingList } from '../application/useShoppingList';
 
 interface ShoppingPageProps {
@@ -40,8 +40,8 @@ export function ShoppingPage({
     recipes,
     shopping,
   );
-  // Mismo conteo que el badge de la navbar de Compra.
-  const entryCount = countShoppingEntries(recipes, shopping);
+  // Mismo conteo que el badge de la navbar de Compra: productos visibles de la lista.
+  const itemCount = countShoppingItems(recipes, shopping);
 
   const notSelected = recipes.filter((r) => !shopping.selectedRecipeIds.includes(r.id));
 
@@ -72,7 +72,7 @@ export function ShoppingPage({
           <span style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
             <span className="banner-eyebrow">En la lista</span>
             <span className="banner-title num">
-              {entryCount} {entryCount === 1 ? 'elemento' : 'elementos'}
+              {itemCount} {itemCount === 1 ? 'producto' : 'productos'}
             </span>
           </span>
           <span className="sum-icon">

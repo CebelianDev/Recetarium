@@ -16,6 +16,9 @@ export interface HomeRail {
   prefill: SearchPrefill;
 }
 
+/** Recetas visibles por fila en Inicio (el resto, en «Ver todo»). */
+const RAIL_PREVIEW_SIZE = 12;
+
 function facetValues(facetId: string) {
   return FACETS.find((f) => f.id === facetId)?.values ?? [];
 }
@@ -90,7 +93,10 @@ export function useHomeFeed(recipes: Recipe[]) {
       result.push({ id: 'recientes', title: 'Recién añadidas', recipes: recent, prefill: {} });
     }
 
-    return result.filter((r) => r.recipes.length > 0);
+    // Cada fila muestra una vista previa; el resto se ve con «Ver todo».
+    return result
+      .filter((r) => r.recipes.length > 0)
+      .map((r) => ({ ...r, recipes: r.recipes.slice(0, RAIL_PREVIEW_SIZE) }));
   }, [recipes]);
 
   return { rails, surprise, rerollSurprise };

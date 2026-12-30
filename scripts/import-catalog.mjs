@@ -19,7 +19,7 @@ const CACHE_DIR = new URL('./.cache/', import.meta.url).pathname;
 const RAW_CACHE = `${CACHE_DIR}raw-meals.json`;
 const TRANS_CACHE = `${CACHE_DIR}translations.json`;
 const OUT_FILE = new URL('../src/shared/data/catalog.ts', import.meta.url).pathname;
-const CATALOG_VERSION = 15;
+const CATALOG_VERSION = 17;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -412,8 +412,17 @@ function normalizeFractionsInText(text) {
 }
 
 function convertMeasure(raw) {
-  return normalizeFractionsInText(convertMeasureRaw(raw));
+  // «1-⅓ cups» / «2-½ cups»: guion entre entero y fracción => número mixto.
+  const fixed = (raw ?? '').trim().replace(/^(\d+)\s*[-–—]\s*(?=\d+\/\d+|[¼½¾⅓⅔⅛⅜⅝⅞])/, '$1 ');
+  return normalizeFractionsInText(convertMeasureRaw(fixed));
 }
+
+/** Corrige medidas mal transcritas en TheMealDB (clave: idMeal:índiceIngrediente). */
+const MEASURE_OVERRIDES = {
+  // La receta original (Scandinavian Cookbook) usa 1/3 taza en la masa y 1/3 en la crema.
+  '53119:3': '⅓ cup',
+  '53119:9': '⅓ cup',
+};
 
 function convertMeasureRaw(raw) {
   const text = (raw ?? '').trim();
@@ -439,7 +448,7 @@ function convertMeasureRaw(raw) {
     [/^litres?\b|^liters?\b|^l\b/, 'l'],
   ];
   // Cantidad inicial: mezcla «1 1/2», fracción «1/2», decimal o rango.
-  const qtyMatch = text.match(/^(\d+\s+\d+\/\d+|\d+\/\d+|[¼½¾⅓⅔⅛]|\d+(?:\.\d+)?(?:-\d+)?)\s*(.*)$/);
+  const qtyMatch = text.match(/^(\d+\s+\d+\/\d+|\d+\s+[¼½¾⅓⅔⅛⅜⅝⅞]|\d+\/\d+|[¼½¾⅓⅔⅛⅜⅝⅞]|\d+(?:\.\d+)?(?:-\d+)?)\s*(.*)$/);
   if (qtyMatch) {
     const qtyRaw = formatQtyRaw(qtyMatch[1]);
     const rest = qtyMatch[2].trim();
@@ -477,10 +486,12 @@ function convertMeasureRaw(raw) {
   return translateMeasureTail(text);
 }
 
-const UNICODE_FRACTIONS = { '¼': 0.25, '½': 0.5, '¾': 0.75, '⅓': 1 / 3, '⅔': 2 / 3, '⅛': 0.125 };
+const UNICODE_FRACTIONS = { '¼': 0.25, '½': 0.5, '¾': 0.75, '⅓': 1 / 3, '⅔': 2 / 3, '⅛': 0.125, '⅜': 3 / 8, '⅝': 5 / 8, '⅞': 7 / 8 };
 
 function parseQty(qty) {
   if (UNICODE_FRACTIONS[qty] !== undefined) return UNICODE_FRACTIONS[qty];
+  const mixedGlyph = qty.match(/^(\d+)\s+([¼½¾⅓⅔⅛⅜⅝⅞])$/);
+  if (mixedGlyph) return parseInt(mixedGlyph[1], 10) + UNICODE_FRACTIONS[mixedGlyph[2]];
   const range = qty.match(/^(\d+(?:\.\d+)?)-(\d+)$/);
   if (range) return parseFloat(range[2]);
   const mixed = qty.match(/^(\d+)\s+(\d+)\/(\d+)$/);
@@ -539,9 +550,10 @@ function normalizeMeal(m, translatedTitle, rawSteps) {
     const name = (m[`strIngredient${i}`] ?? '').trim();
     if (!name) continue;
     ingsEn.push(name.toLowerCase());
+    const override = MEASURE_OVERRIDES[`${m.idMeal}:${i}`];
     ingredients.push({
       name: translateIngredientName(name),
-      amount: convertMeasure(m[`strMeasure${i}`] ?? ''),
+      amount: convertMeasure(override ?? m[`strMeasure${i}`] ?? ''),
       aisle: aisleFor(name.toLowerCase()),
     });
   }
@@ -617,7 +629,8 @@ function normalizeMeal(m, translatedTitle, rawSteps) {
     tags: [...tags].sort(),
     origin: 'themealdb',
     externalId: `themealdb:${m.idMeal}`,
-    image: (m.strMealThumb ?? '').trim() || null,
+    // Imagen local optimizada (ver scripts/catalog-images.mjs).
+    image: `/catalog-images/themealdb-${m.idMeal}.webp`,
     ingredients,
     steps: translatedSteps,
     createdByUser: false,

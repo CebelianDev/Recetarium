@@ -3,7 +3,7 @@
 // No editar a mano: regenerar con el script (versión en CATALOG_VERSION).
 import type { Recipe } from '../domain/types';
 
-export const CATALOG_VERSION = 15;
+export const CATALOG_VERSION = 17;
 
 export const catalogRecipes: Recipe[] = [
  {
@@ -25,7 +25,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52764",
-  "image": "https://www.themealdb.com/images/media/meals/wuvryu1468232995.jpg",
+  "image": "/catalog-images/themealdb-52764.webp",
   "ingredients": [
    {
     "name": "Langostinos",
@@ -97,7 +97,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52765",
-  "image": "https://www.themealdb.com/images/media/meals/qtuwxu1468233098.jpg",
+  "image": "/catalog-images/themealdb-52765.webp",
   "ingredients": [
    {
     "name": "Salsa de enchilada",
@@ -148,7 +148,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52767",
-  "image": "https://www.themealdb.com/images/media/meals/wyrqqq1468233628.jpg",
+  "image": "/catalog-images/themealdb-52767.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -232,7 +232,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52768",
-  "image": "https://www.themealdb.com/images/media/meals/wxywrq1468235067.jpg",
+  "image": "/catalog-images/themealdb-52768.webp",
   "ingredients": [
    {
     "name": "Galletas digestivas",
@@ -310,7 +310,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52769",
-  "image": "https://www.themealdb.com/images/media/meals/sxysrt1468240488.jpg",
+  "image": "/catalog-images/themealdb-52769.webp",
   "ingredients": [
    {
     "name": "Fries",
@@ -383,7 +383,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52770",
-  "image": "https://www.themealdb.com/images/media/meals/sutysw1468247559.jpg",
+  "image": "/catalog-images/themealdb-52770.webp",
   "ingredients": [
    {
     "name": "Cebollas",
@@ -472,7 +472,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52771",
-  "image": "https://www.themealdb.com/images/media/meals/ustsqw1468250014.jpg",
+  "image": "/catalog-images/themealdb-52771.webp",
   "ingredients": [
    {
     "name": "Pasta penne rigate",
@@ -540,7 +540,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52772",
-  "image": "https://www.themealdb.com/images/media/meals/wvpsxx1468256321.jpg",
+  "image": "/catalog-images/themealdb-52772.webp",
   "ingredients": [
    {
     "name": "Salsa de soja",
@@ -616,7 +616,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52773",
-  "image": "https://www.themealdb.com/images/media/meals/xxyupu1468262513.jpg",
+  "image": "/catalog-images/themealdb-52773.webp",
   "ingredients": [
    {
     "name": "Salmón",
@@ -668,7 +668,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52774",
-  "image": "https://www.themealdb.com/images/media/meals/uuuspp1468263334.jpg",
+  "image": "/catalog-images/themealdb-52774.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz planos",
@@ -758,7 +758,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52775",
-  "image": "https://www.themealdb.com/images/media/meals/rvxxuy1468312893.jpg",
+  "image": "/catalog-images/themealdb-52775.webp",
   "ingredients": [
    {
     "name": "Mezcla de lentejas rojas y verdes",
@@ -847,7 +847,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52776",
-  "image": "https://www.themealdb.com/images/media/meals/tqtywx1468317395.jpg",
+  "image": "/catalog-images/themealdb-52776.webp",
   "ingredients": [
    {
     "name": "Chocolate negro",
@@ -909,7 +909,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52777",
-  "image": "https://www.themealdb.com/images/media/meals/wvqpwt1468339226.jpg",
+  "image": "/catalog-images/themealdb-52777.webp",
   "ingredients": [
    {
     "name": "Bolitas de mozzarella",
@@ -986,7 +986,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52779",
-  "image": "https://www.themealdb.com/images/media/meals/wurrux1468416624.jpg",
+  "image": "/catalog-images/themealdb-52779.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -1073,7 +1073,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52780",
-  "image": "https://www.themealdb.com/images/media/meals/qwrtut1468418027.jpg",
+  "image": "/catalog-images/themealdb-52780.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -1150,7 +1150,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52781",
-  "image": "https://www.themealdb.com/images/media/meals/sxxpst1468569714.jpg",
+  "image": "/catalog-images/themealdb-52781.webp",
   "ingredients": [
    {
     "name": "Trigo integral",
@@ -1247,7 +1247,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52782",
-  "image": "https://www.themealdb.com/images/media/meals/qtwtss1468572261.jpg",
+  "image": "/catalog-images/themealdb-52782.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -1375,7 +1375,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52783",
-  "image": "https://www.themealdb.com/images/media/meals/qtqvys1468573168.jpg",
+  "image": "/catalog-images/themealdb-52783.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -1495,7 +1495,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52784",
-  "image": "https://www.themealdb.com/images/media/meals/uwxqwy1483389553.jpg",
+  "image": "/catalog-images/themealdb-52784.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -1628,7 +1628,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52785",
-  "image": "https://www.themealdb.com/images/media/meals/wuxrtu1483564410.jpg",
+  "image": "/catalog-images/themealdb-52785.webp",
   "ingredients": [
    {
     "name": "Toor dal",
@@ -1637,7 +1637,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Agua",
-    "amount": "2-½ tazas",
+    "amount": "2 ½ tazas",
     "aisle": "Frescos y verdura"
    },
    {
@@ -1739,7 +1739,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52786",
-  "image": "https://www.themealdb.com/images/media/meals/vtxyxv1483567157.jpg",
+  "image": "/catalog-images/themealdb-52786.webp",
   "ingredients": [
    {
     "name": "Mini nubes de azúcar",
@@ -1798,7 +1798,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52787",
-  "image": "https://www.themealdb.com/images/media/meals/xrysxr1483568462.jpg",
+  "image": "/catalog-images/themealdb-52787.webp",
   "ingredients": [
    {
     "name": "Pepitas de chocolate",
@@ -1822,12 +1822,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pepitas de chocolate blanco",
-    "amount": "1 -⅓ tazas",
+    "amount": "1 ⅓ tazas",
     "aisle": "Despensa y pasta"
    },
    {
     "name": "Mini nubes de azúcar",
-    "amount": "1 -½ tazas",
+    "amount": "1 ½ tazas",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -1865,7 +1865,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52788",
-  "image": "https://www.themealdb.com/images/media/meals/vvusxs1483907034.jpg",
+  "image": "/catalog-images/themealdb-52788.webp",
   "ingredients": [
    {
     "name": "Mantequilla salada",
@@ -1924,7 +1924,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52791",
-  "image": "https://www.themealdb.com/images/media/meals/uuxwvq1483907861.jpg",
+  "image": "/catalog-images/themealdb-52791.webp",
   "ingredients": [
    {
     "name": "Fresas",
@@ -1977,7 +1977,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52792",
-  "image": "https://www.themealdb.com/images/media/meals/xqwwpy1483908697.jpg",
+  "image": "/catalog-images/themealdb-52792.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -2056,7 +2056,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52793",
-  "image": "https://www.themealdb.com/images/media/meals/xrptpq1483909204.jpg",
+  "image": "/catalog-images/themealdb-52793.webp",
   "ingredients": [
    {
     "name": "Dátiles medjool",
@@ -2159,7 +2159,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52794",
-  "image": "https://www.themealdb.com/images/media/meals/qxutws1486978099.jpg",
+  "image": "/catalog-images/themealdb-52794.webp",
   "ingredients": [
    {
     "name": "Harina con levadura",
@@ -2226,7 +2226,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52795",
-  "image": "https://www.themealdb.com/images/media/meals/wyxwsp1486979827.jpg",
+  "image": "/catalog-images/themealdb-52795.webp",
   "ingredients": [
    {
     "name": "Pollo",
@@ -2340,7 +2340,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52796",
-  "image": "https://www.themealdb.com/images/media/meals/syqypv1486981727.jpg",
+  "image": "/catalog-images/themealdb-52796.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -2464,7 +2464,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52797",
-  "image": "https://www.themealdb.com/images/media/meals/urtwux1486983078.jpg",
+  "image": "/catalog-images/themealdb-52797.webp",
   "ingredients": [
    {
     "name": "Patatas pequeñas",
@@ -2552,7 +2552,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52802",
-  "image": "https://www.themealdb.com/images/media/meals/ysxwuq1487323065.jpg",
+  "image": "/catalog-images/themealdb-52802.webp",
   "ingredients": [
    {
     "name": "Patatas harinosas",
@@ -2658,7 +2658,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52803",
-  "image": "https://www.themealdb.com/images/media/meals/vvpprx1487325699.jpg",
+  "image": "/catalog-images/themealdb-52803.webp",
   "ingredients": [
    {
     "name": "mushrooms",
@@ -2728,7 +2728,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52804",
-  "image": "https://www.themealdb.com/images/media/meals/uuyrrx1487327597.jpg",
+  "image": "/catalog-images/themealdb-52804.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -2778,7 +2778,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52805",
-  "image": "https://www.themealdb.com/images/media/meals/xrttsx1487339558.jpg",
+  "image": "/catalog-images/themealdb-52805.webp",
   "ingredients": [
    {
     "name": "Anacardos",
@@ -2918,7 +2918,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52806",
-  "image": "https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg",
+  "image": "/catalog-images/themealdb-52806.webp",
   "ingredients": [
    {
     "name": "Limones",
@@ -3007,7 +3007,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52807",
-  "image": "https://www.themealdb.com/images/media/meals/urtpqw1487341253.jpg",
+  "image": "/catalog-images/themealdb-52807.webp",
   "ingredients": [
    {
     "name": "Berenjena",
@@ -3106,7 +3106,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52808",
-  "image": "https://www.themealdb.com/images/media/meals/vvstvq1487342592.jpg",
+  "image": "/catalog-images/themealdb-52808.webp",
   "ingredients": [
    {
     "name": "Cebolla",
@@ -3205,7 +3205,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52809",
-  "image": "https://www.themealdb.com/images/media/meals/uwxusv1487344500.jpg",
+  "image": "/catalog-images/themealdb-52809.webp",
   "ingredients": [
    {
     "name": "Caballa",
@@ -3317,7 +3317,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52810",
-  "image": "https://www.themealdb.com/images/media/meals/wwuqvt1487345467.jpg",
+  "image": "/catalog-images/themealdb-52810.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -3445,7 +3445,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52811",
-  "image": "https://www.themealdb.com/images/media/meals/xrrwpx1487347049.jpg",
+  "image": "/catalog-images/themealdb-52811.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -3543,7 +3543,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52812",
-  "image": "https://www.themealdb.com/images/media/meals/ursuup1487348423.jpg",
+  "image": "/catalog-images/themealdb-52812.webp",
   "ingredients": [
    {
     "name": "Pecho de ternera",
@@ -3639,7 +3639,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52813",
-  "image": "https://www.themealdb.com/images/media/meals/40r49m1763197022.jpg",
+  "image": "/catalog-images/themealdb-52813.webp",
   "ingredients": [
    {
     "name": "Pollo",
@@ -3757,7 +3757,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52814",
-  "image": "https://www.themealdb.com/images/media/meals/sstssx1487349585.jpg",
+  "image": "/catalog-images/themealdb-52814.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -3847,7 +3847,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52815",
-  "image": "https://www.themealdb.com/images/media/meals/vwwspt1487394060.jpg",
+  "image": "/catalog-images/themealdb-52815.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -3922,7 +3922,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52816",
-  "image": "https://www.themealdb.com/images/media/meals/ysqrus1487425681.jpg",
+  "image": "/catalog-images/themealdb-52816.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -4027,7 +4027,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52817",
-  "image": "https://www.themealdb.com/images/media/meals/yqwtvu1487426027.jpg",
+  "image": "/catalog-images/themealdb-52817.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -4094,7 +4094,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52818",
-  "image": "https://www.themealdb.com/images/media/meals/qrqywr1503066605.jpg",
+  "image": "/catalog-images/themealdb-52818.webp",
   "ingredients": [
    {
     "name": "Macarrones",
@@ -4184,7 +4184,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52819",
-  "image": "https://www.themealdb.com/images/media/meals/uvuyxu1503067369.jpg",
+  "image": "/catalog-images/themealdb-52819.webp",
   "ingredients": [
    {
     "name": "cajun",
@@ -4274,7 +4274,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52820",
-  "image": "https://www.themealdb.com/images/media/meals/vwrpps1503068729.jpg",
+  "image": "/catalog-images/themealdb-52820.webp",
   "ingredients": [
    {
     "name": "Pechuga de pollo",
@@ -4385,7 +4385,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52821",
-  "image": "https://www.themealdb.com/images/media/meals/rvypwy1503069308.jpg",
+  "image": "/catalog-images/themealdb-52821.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -4464,7 +4464,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52822",
-  "image": "https://www.themealdb.com/images/media/meals/ytuvwr1503070420.jpg",
+  "image": "/catalog-images/themealdb-52822.webp",
   "ingredients": [
    {
     "name": "Salchichas",
@@ -4529,7 +4529,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52823",
-  "image": "https://www.themealdb.com/images/media/meals/xxrxux1503070723.jpg",
+  "image": "/catalog-images/themealdb-52823.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -4615,7 +4615,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52824",
-  "image": "https://www.themealdb.com/images/media/meals/ssrrrs1503664277.jpg",
+  "image": "/catalog-images/themealdb-52824.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -4687,7 +4687,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52826",
-  "image": "https://www.themealdb.com/images/media/meals/uuqvwu1504629254.jpg",
+  "image": "/catalog-images/themealdb-52826.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -4803,7 +4803,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52827",
-  "image": "https://www.themealdb.com/images/media/meals/tvttqv1504640475.jpg",
+  "image": "/catalog-images/themealdb-52827.webp",
   "ingredients": [
    {
     "name": "Cacahuetes",
@@ -4895,7 +4895,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52828",
-  "image": "https://www.themealdb.com/images/media/meals/qqwypw1504642429.jpg",
+  "image": "/catalog-images/themealdb-52828.webp",
   "ingredients": [
    {
     "name": "Cerdo",
@@ -4989,7 +4989,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52829",
-  "image": "https://www.themealdb.com/images/media/meals/xutquv1505330523.jpg",
+  "image": "/catalog-images/themealdb-52829.webp",
   "ingredients": [
    {
     "name": "Macarrones",
@@ -5114,7 +5114,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52830",
-  "image": "https://www.themealdb.com/images/media/meals/ypxvwv1505333929.jpg",
+  "image": "/catalog-images/themealdb-52830.webp",
   "ingredients": [
    {
     "name": "Pechugas de pollo",
@@ -5221,7 +5221,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52831",
-  "image": "https://www.themealdb.com/images/media/meals/tyywsw1505930373.jpg",
+  "image": "/catalog-images/themealdb-52831.webp",
   "ingredients": [
    {
     "name": "Pollo",
@@ -5296,7 +5296,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52832",
-  "image": "https://www.themealdb.com/images/media/meals/qstyvs1505931190.jpg",
+  "image": "/catalog-images/themealdb-52832.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -5419,7 +5419,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52833",
-  "image": "https://www.themealdb.com/images/media/meals/xqrwyr1511133646.jpg",
+  "image": "/catalog-images/themealdb-52833.webp",
   "ingredients": [
    {
     "name": "Galletas digestivas",
@@ -5509,7 +5509,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52834",
-  "image": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg",
+  "image": "/catalog-images/themealdb-52834.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -5593,7 +5593,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52835",
-  "image": "https://www.themealdb.com/images/media/meals/uquqtu1511178042.jpg",
+  "image": "/catalog-images/themealdb-52835.webp",
   "ingredients": [
    {
     "name": "Nata espesa",
@@ -5657,7 +5657,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52836",
-  "image": "https://www.themealdb.com/images/media/meals/wqqvyq1511179730.jpg",
+  "image": "/catalog-images/themealdb-52836.webp",
   "ingredients": [
    {
     "name": "Mejillones",
@@ -5759,7 +5759,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52837",
-  "image": "https://www.themealdb.com/images/media/meals/vvtvtr1511180578.jpg",
+  "image": "/catalog-images/themealdb-52837.webp",
   "ingredients": [
    {
     "name": "Espaguetis",
@@ -5831,7 +5831,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52838",
-  "image": "https://www.themealdb.com/images/media/meals/qvrwpt1511181864.jpg",
+  "image": "/catalog-images/themealdb-52838.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -5935,7 +5935,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52839",
-  "image": "https://www.themealdb.com/images/media/meals/usywpp1511189717.jpg",
+  "image": "/catalog-images/themealdb-52839.webp",
   "ingredients": [
    {
     "name": "Linguine",
@@ -6027,7 +6027,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52840",
-  "image": "https://www.themealdb.com/images/media/meals/rvtvuw1511190488.jpg",
+  "image": "/catalog-images/themealdb-52840.webp",
   "ingredients": [
    {
     "name": "Almejas",
@@ -6112,7 +6112,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52841",
-  "image": "https://www.themealdb.com/images/media/meals/stpuws1511191310.jpg",
+  "image": "/catalog-images/themealdb-52841.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -6207,7 +6207,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52842",
-  "image": "https://www.themealdb.com/images/media/meals/tvvxpv1511191952.jpg",
+  "image": "/catalog-images/themealdb-52842.webp",
   "ingredients": [
    {
     "name": "Aceite de colza",
@@ -6281,7 +6281,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52843",
-  "image": "https://www.themealdb.com/images/media/meals/yuwtuu1511295751.jpg",
+  "image": "/catalog-images/themealdb-52843.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -6386,7 +6386,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52844",
-  "image": "https://www.themealdb.com/images/media/meals/wtsvxx1511296896.jpg",
+  "image": "/catalog-images/themealdb-52844.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -6490,7 +6490,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52845",
-  "image": "https://www.themealdb.com/images/media/meals/ypuxtw1511297463.jpg",
+  "image": "/catalog-images/themealdb-52845.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -6575,7 +6575,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52846",
-  "image": "https://www.themealdb.com/images/media/meals/uuuspp1511297945.jpg",
+  "image": "/catalog-images/themealdb-52846.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -6659,7 +6659,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52847",
-  "image": "https://www.themealdb.com/images/media/meals/wxuvuv1511299147.jpg",
+  "image": "/catalog-images/themealdb-52847.webp",
   "ingredients": [
    {
     "name": "Grasa de oca",
@@ -6768,7 +6768,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52848",
-  "image": "https://www.themealdb.com/images/media/meals/vxuyrx1511302687.jpg",
+  "image": "/catalog-images/themealdb-52848.webp",
   "ingredients": [
    {
     "name": "Salchichas",
@@ -6821,7 +6821,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52849",
-  "image": "https://www.themealdb.com/images/media/meals/wspuvp1511303478.jpg",
+  "image": "/catalog-images/themealdb-52849.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -6925,7 +6925,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52850",
-  "image": "https://www.themealdb.com/images/media/meals/qxytrx1511304021.jpg",
+  "image": "/catalog-images/themealdb-52850.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -7003,7 +7003,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52851",
-  "image": "https://www.themealdb.com/images/media/meals/yxsurp1511304301.jpg",
+  "image": "/catalog-images/themealdb-52851.webp",
   "ingredients": [
    {
     "name": "Chile rojo",
@@ -7074,7 +7074,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52852",
-  "image": "https://www.themealdb.com/images/media/meals/yypwwq1511304979.jpg",
+  "image": "/catalog-images/themealdb-52852.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -7148,7 +7148,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52853",
-  "image": "https://www.themealdb.com/images/media/meals/uttuxy1511382180.jpg",
+  "image": "/catalog-images/themealdb-52853.webp",
   "ingredients": [
    {
     "name": "Plátano",
@@ -7217,7 +7217,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52854",
-  "image": "https://www.themealdb.com/images/media/meals/rwuyqx1511383174.jpg",
+  "image": "/catalog-images/themealdb-52854.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -7281,7 +7281,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52855",
-  "image": "https://www.themealdb.com/images/media/meals/sywswr1511383814.jpg",
+  "image": "/catalog-images/themealdb-52855.webp",
   "ingredients": [
    {
     "name": "Plátano",
@@ -7342,7 +7342,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52856",
-  "image": "https://www.themealdb.com/images/media/meals/rqvwxt1511384809.jpg",
+  "image": "/catalog-images/themealdb-52856.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -7431,7 +7431,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52857",
-  "image": "https://www.themealdb.com/images/media/meals/usuqtp1511385394.jpg",
+  "image": "/catalog-images/themealdb-52857.webp",
   "ingredients": [
    {
     "name": "Calabaza",
@@ -7515,7 +7515,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52858",
-  "image": "https://www.themealdb.com/images/media/meals/swttys1511385853.jpg",
+  "image": "/catalog-images/themealdb-52858.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -7606,7 +7606,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52859",
-  "image": "https://www.themealdb.com/images/media/meals/qpqtuu1511386216.jpg",
+  "image": "/catalog-images/themealdb-52859.webp",
   "ingredients": [
    {
     "name": "Galletas digestivas",
@@ -7675,7 +7675,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52860",
-  "image": "https://www.themealdb.com/images/media/meals/yypvst1511386427.jpg",
+  "image": "/catalog-images/themealdb-52860.webp",
   "ingredients": [
    {
     "name": "Chocolate negro",
@@ -7743,7 +7743,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52861",
-  "image": "https://www.themealdb.com/images/media/meals/qtuuys1511387068.jpg",
+  "image": "/catalog-images/themealdb-52861.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -7824,7 +7824,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52862",
-  "image": "https://www.themealdb.com/images/media/meals/ssxvup1511387476.jpg",
+  "image": "/catalog-images/themealdb-52862.webp",
   "ingredients": [
    {
     "name": "Harina de maíz",
@@ -7910,7 +7910,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52863",
-  "image": "https://www.themealdb.com/images/media/meals/vptwyt1511450962.jpg",
+  "image": "/catalog-images/themealdb-52863.webp",
   "ingredients": [
    {
     "name": "Aceite de colza",
@@ -8015,7 +8015,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52864",
-  "image": "https://www.themealdb.com/images/media/meals/ssyqwr1511451678.jpg",
+  "image": "/catalog-images/themealdb-52864.webp",
   "ingredients": [
    {
     "name": "Mushrooms",
@@ -8107,7 +8107,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52865",
-  "image": "https://www.themealdb.com/images/media/meals/xxpqsy1511452222.jpg",
+  "image": "/catalog-images/themealdb-52865.webp",
   "ingredients": [
    {
     "name": "Aceite de girasol",
@@ -8194,7 +8194,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52866",
-  "image": "https://www.themealdb.com/images/media/meals/wxswxy1511452625.jpg",
+  "image": "/catalog-images/themealdb-52866.webp",
   "ingredients": [
    {
     "name": "Calabaza violín",
@@ -8248,7 +8248,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52867",
-  "image": "https://www.themealdb.com/images/media/meals/wqurxy1511453156.jpg",
+  "image": "/catalog-images/themealdb-52867.webp",
   "ingredients": [
    {
     "name": "Roasted Vegetables",
@@ -8296,7 +8296,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52868",
-  "image": "https://www.themealdb.com/images/media/meals/sywrsu1511463066.jpg",
+  "image": "/catalog-images/themealdb-52868.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -8383,7 +8383,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52869",
-  "image": "https://www.themealdb.com/images/media/meals/vpxyqt1511464175.jpg",
+  "image": "/catalog-images/themealdb-52869.webp",
   "ingredients": [
    {
     "name": "Tahini",
@@ -8464,7 +8464,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52870",
-  "image": "https://www.themealdb.com/images/media/meals/tvtxpq1511464705.jpg",
+  "image": "/catalog-images/themealdb-52870.webp",
   "ingredients": [
    {
     "name": "Garbanzos",
@@ -8561,7 +8561,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52871",
-  "image": "https://www.themealdb.com/images/media/meals/wrustq1511475474.jpg",
+  "image": "/catalog-images/themealdb-52871.webp",
   "ingredients": [
    {
     "name": "Fideos udon",
@@ -8639,7 +8639,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52872",
-  "image": "https://www.themealdb.com/images/media/meals/quuxsx1511476154.jpg",
+  "image": "/catalog-images/themealdb-52872.webp",
   "ingredients": [
    {
     "name": "Cebolla",
@@ -8720,7 +8720,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52873",
-  "image": "https://www.themealdb.com/images/media/meals/uyqrrv1511553350.jpg",
+  "image": "/catalog-images/themealdb-52873.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -8851,7 +8851,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52874",
-  "image": "https://www.themealdb.com/images/media/meals/sytuqu1511553755.jpg",
+  "image": "/catalog-images/themealdb-52874.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -8965,7 +8965,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52875",
-  "image": "https://www.themealdb.com/images/media/meals/xrrtss1511555269.jpg",
+  "image": "/catalog-images/themealdb-52875.webp",
   "ingredients": [
    {
     "name": "Caldo de pollo",
@@ -9087,7 +9087,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52876",
-  "image": "https://www.themealdb.com/images/media/meals/xwutvy1511555540.jpg",
+  "image": "/catalog-images/themealdb-52876.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -9168,7 +9168,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52877",
-  "image": "https://www.themealdb.com/images/media/meals/sxrpws1511555907.jpg",
+  "image": "/catalog-images/themealdb-52877.webp",
   "ingredients": [
    {
     "name": "Paletilla de cordero",
@@ -9248,7 +9248,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52878",
-  "image": "https://www.themealdb.com/images/media/meals/wrssvt1511556563.jpg",
+  "image": "/catalog-images/themealdb-52878.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -9356,7 +9356,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52879",
-  "image": "https://www.themealdb.com/images/media/meals/uwvxpv1511557015.jpg",
+  "image": "/catalog-images/themealdb-52879.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -9470,7 +9470,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52880",
-  "image": "https://www.themealdb.com/images/media/meals/vssrtx1511557680.jpg",
+  "image": "/catalog-images/themealdb-52880.webp",
   "ingredients": [
    {
     "name": "Comino",
@@ -9585,7 +9585,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52881",
-  "image": "https://www.themealdb.com/images/media/meals/qysyss1511558054.jpg",
+  "image": "/catalog-images/themealdb-52881.webp",
   "ingredients": [
    {
     "name": "Hojaldre",
@@ -9680,7 +9680,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52882",
-  "image": "https://www.themealdb.com/images/media/meals/spswqs1511558697.jpg",
+  "image": "/catalog-images/themealdb-52882.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -9781,7 +9781,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52883",
-  "image": "https://www.themealdb.com/images/media/meals/xqqqtu1511637379.jpg",
+  "image": "/catalog-images/themealdb-52883.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -9879,7 +9879,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52884",
-  "image": "https://www.themealdb.com/images/media/meals/uttrxw1511637813.jpg",
+  "image": "/catalog-images/themealdb-52884.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -9958,7 +9958,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52885",
-  "image": "https://www.themealdb.com/images/media/meals/xusqvw1511638311.jpg",
+  "image": "/catalog-images/themealdb-52885.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -10015,7 +10015,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52886",
-  "image": "https://www.themealdb.com/images/media/meals/xqvyqr1511638875.jpg",
+  "image": "/catalog-images/themealdb-52886.webp",
   "ingredients": [
    {
     "name": "Harina con levadura",
@@ -10090,7 +10090,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52887",
-  "image": "https://www.themealdb.com/images/media/meals/utxqpt1511639216.jpg",
+  "image": "/catalog-images/themealdb-52887.webp",
   "ingredients": [
    {
     "name": "Eglefino ahumado",
@@ -10174,7 +10174,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52888",
-  "image": "https://www.themealdb.com/images/media/meals/wtqrqw1511639627.jpg",
+  "image": "/catalog-images/themealdb-52888.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -10271,7 +10271,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52889",
-  "image": "https://www.themealdb.com/images/media/meals/rsqwus1511640214.jpg",
+  "image": "/catalog-images/themealdb-52889.webp",
   "ingredients": [
    {
     "name": "Fresas",
@@ -10329,7 +10329,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52890",
-  "image": "https://www.themealdb.com/images/media/meals/ysqupp1511640538.jpg",
+  "image": "/catalog-images/themealdb-52890.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -10392,7 +10392,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52891",
-  "image": "https://www.themealdb.com/images/media/meals/rpvptu1511641092.jpg",
+  "image": "/catalog-images/themealdb-52891.webp",
   "ingredients": [
    {
     "name": "Hazlenuts",
@@ -10493,7 +10493,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52892",
-  "image": "https://www.themealdb.com/images/media/meals/wprvrw1511641295.jpg",
+  "image": "/catalog-images/themealdb-52892.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -10563,7 +10563,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52893",
-  "image": "https://www.themealdb.com/images/media/meals/xvsurr1511719182.jpg",
+  "image": "/catalog-images/themealdb-52893.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -10637,7 +10637,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52894",
-  "image": "https://www.themealdb.com/images/media/meals/ywwrsp1511720277.jpg",
+  "image": "/catalog-images/themealdb-52894.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -10767,7 +10767,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52895",
-  "image": "https://www.themealdb.com/images/media/meals/utxryw1511721587.jpg",
+  "image": "/catalog-images/themealdb-52895.webp",
   "ingredients": [
    {
     "name": "Salchichas",
@@ -10835,7 +10835,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52896",
-  "image": "https://www.themealdb.com/images/media/meals/sqrtwu1511721265.jpg",
+  "image": "/catalog-images/themealdb-52896.webp",
   "ingredients": [
    {
     "name": "Salchichas",
@@ -10910,7 +10910,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52897",
-  "image": "https://www.themealdb.com/images/media/meals/vrspxv1511722107.jpg",
+  "image": "/catalog-images/themealdb-52897.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -10998,7 +10998,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52898",
-  "image": "https://www.themealdb.com/images/media/meals/vqpwrv1511723001.jpg",
+  "image": "/catalog-images/themealdb-52898.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -11102,7 +11102,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52899",
-  "image": "https://www.themealdb.com/images/media/meals/wxyvqq1511723401.jpg",
+  "image": "/catalog-images/themealdb-52899.webp",
   "ingredients": [
    {
     "name": "Almendras",
@@ -11206,7 +11206,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52900",
-  "image": "https://www.themealdb.com/images/media/meals/urtqut1511723591.jpg",
+  "image": "/catalog-images/themealdb-52900.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -11273,7 +11273,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52901",
-  "image": "https://www.themealdb.com/images/media/meals/tqrrsq1511723764.jpg",
+  "image": "/catalog-images/themealdb-52901.webp",
   "ingredients": [
    {
     "name": "Harina con levadura",
@@ -11345,7 +11345,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52902",
-  "image": "https://www.themealdb.com/images/media/meals/qxuqtt1511724269.jpg",
+  "image": "/catalog-images/themealdb-52902.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -11416,7 +11416,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52903",
-  "image": "https://www.themealdb.com/images/media/meals/xvrrux1511783685.jpg",
+  "image": "/catalog-images/themealdb-52903.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -11496,7 +11496,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52904",
-  "image": "https://www.themealdb.com/images/media/meals/vtqxtu1511784197.jpg",
+  "image": "/catalog-images/themealdb-52904.webp",
   "ingredients": [
    {
     "name": "Grasa de oca",
@@ -11601,7 +11601,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52905",
-  "image": "https://www.themealdb.com/images/media/meals/twspvx1511784937.jpg",
+  "image": "/catalog-images/themealdb-52905.webp",
   "ingredients": [
    {
     "name": "Nata ligera",
@@ -11690,7 +11690,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52906",
-  "image": "https://www.themealdb.com/images/media/meals/wssvvs1511785879.jpg",
+  "image": "/catalog-images/themealdb-52906.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -11782,7 +11782,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52907",
-  "image": "https://www.themealdb.com/images/media/meals/wvpvsu1511786158.jpg",
+  "image": "/catalog-images/themealdb-52907.webp",
   "ingredients": [
    {
     "name": "Sal marina",
@@ -11842,7 +11842,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52908",
-  "image": "https://www.themealdb.com/images/media/meals/wrpwuu1511786491.jpg",
+  "image": "/catalog-images/themealdb-52908.webp",
   "ingredients": [
    {
     "name": "Berenjena",
@@ -11921,7 +11921,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52909",
-  "image": "https://www.themealdb.com/images/media/meals/ryspuw1511786688.jpg",
+  "image": "/catalog-images/themealdb-52909.webp",
   "ingredients": [
    {
     "name": "Hojaldre",
@@ -11982,7 +11982,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52910",
-  "image": "https://www.themealdb.com/images/media/meals/qtqwwu1511792650.jpg",
+  "image": "/catalog-images/themealdb-52910.webp",
   "ingredients": [
    {
     "name": "Hojaldre",
@@ -12048,7 +12048,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52911",
-  "image": "https://www.themealdb.com/images/media/meals/rqtxvr1511792990.jpg",
+  "image": "/catalog-images/themealdb-52911.webp",
   "ingredients": [
    {
     "name": "Aceite de colza",
@@ -12123,7 +12123,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52912",
-  "image": "https://www.themealdb.com/images/media/meals/sxwquu1511793428.jpg",
+  "image": "/catalog-images/themealdb-52912.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -12213,7 +12213,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52913",
-  "image": "https://www.themealdb.com/images/media/meals/qqpwsy1511796276.jpg",
+  "image": "/catalog-images/themealdb-52913.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -12285,7 +12285,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52914",
-  "image": "https://www.themealdb.com/images/media/meals/qywups1511796761.jpg",
+  "image": "/catalog-images/themealdb-52914.webp",
   "ingredients": [
    {
     "name": "Cebollas",
@@ -12337,7 +12337,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52915",
-  "image": "https://www.themealdb.com/images/media/meals/yvpuuy1511797244.jpg",
+  "image": "/catalog-images/themealdb-52915.webp",
   "ingredients": [
    {
     "name": "Huevos",
@@ -12400,7 +12400,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52916",
-  "image": "https://www.themealdb.com/images/media/meals/rxvxrr1511797671.jpg",
+  "image": "/catalog-images/themealdb-52916.webp",
   "ingredients": [
    {
     "name": "Peras",
@@ -12470,7 +12470,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52917",
-  "image": "https://www.themealdb.com/images/media/meals/uryqru1511798039.jpg",
+  "image": "/catalog-images/themealdb-52917.webp",
   "ingredients": [
    {
     "name": "Nata para montar",
@@ -12529,7 +12529,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52918",
-  "image": "https://www.themealdb.com/images/media/meals/vptqpw1511798500.jpg",
+  "image": "/catalog-images/themealdb-52918.webp",
   "ingredients": [
    {
     "name": "Gambas",
@@ -12649,7 +12649,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52919",
-  "image": "https://www.themealdb.com/images/media/meals/ytttsv1511798734.jpg",
+  "image": "/catalog-images/themealdb-52919.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -12712,7 +12712,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52920",
-  "image": "https://www.themealdb.com/images/media/meals/qpxvuq1511798906.jpg",
+  "image": "/catalog-images/themealdb-52920.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -12776,7 +12776,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52921",
-  "image": "https://www.themealdb.com/images/media/meals/qwtrtp1511799242.jpg",
+  "image": "/catalog-images/themealdb-52921.webp",
   "ingredients": [
    {
     "name": "Huevos",
@@ -12870,7 +12870,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52922",
-  "image": "https://www.themealdb.com/images/media/meals/rtwwvv1511799504.jpg",
+  "image": "/catalog-images/themealdb-52922.webp",
   "ingredients": [
    {
     "name": "Langostinos tigre",
@@ -12959,7 +12959,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52923",
-  "image": "https://www.themealdb.com/images/media/meals/wpputp1511812960.jpg",
+  "image": "/catalog-images/themealdb-52923.webp",
   "ingredients": [
    {
     "name": "Masa quebrada",
@@ -13027,7 +13027,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52924",
-  "image": "https://www.themealdb.com/images/media/meals/vwuprt1511813703.jpg",
+  "image": "/catalog-images/themealdb-52924.webp",
   "ingredients": [
    {
     "name": "Natillas",
@@ -13120,7 +13120,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52925",
-  "image": "https://www.themealdb.com/images/media/meals/xxtsvx1511814083.jpg",
+  "image": "/catalog-images/themealdb-52925.webp",
   "ingredients": [
    {
     "name": "Jamón",
@@ -13188,7 +13188,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52926",
-  "image": "https://www.themealdb.com/images/media/meals/ytpstt1511814614.jpg",
+  "image": "/catalog-images/themealdb-52926.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -13271,7 +13271,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52927",
-  "image": "https://www.themealdb.com/images/media/meals/uttupv1511815050.jpg",
+  "image": "/catalog-images/themealdb-52927.webp",
   "ingredients": [
    {
     "name": "Pecho de ternera",
@@ -13381,7 +13381,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52928",
-  "image": "https://www.themealdb.com/images/media/meals/ryppsv1511815505.jpg",
+  "image": "/catalog-images/themealdb-52928.webp",
   "ingredients": [
    {
     "name": "Agua",
@@ -13420,7 +13420,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Harina",
-    "amount": "2-½ tazas",
+    "amount": "2 ½ tazas",
     "aisle": "Despensa y pasta"
    },
    {
@@ -13472,7 +13472,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52929",
-  "image": "https://www.themealdb.com/images/media/meals/txsupu1511815755.jpg",
+  "image": "/catalog-images/themealdb-52929.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -13548,7 +13548,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52930",
-  "image": "https://www.themealdb.com/images/media/meals/yyrrxr1511816289.jpg",
+  "image": "/catalog-images/themealdb-52930.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -13629,7 +13629,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52931",
-  "image": "https://www.themealdb.com/images/media/meals/yrstur1511816601.jpg",
+  "image": "/catalog-images/themealdb-52931.webp",
   "ingredients": [
    {
     "name": "Azúcar moreno",
@@ -13691,7 +13691,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52932",
-  "image": "https://www.themealdb.com/images/media/meals/yqqqwu1511816912.jpg",
+  "image": "/catalog-images/themealdb-52932.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -13781,7 +13781,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52933",
-  "image": "https://www.themealdb.com/images/media/meals/ruwpww1511817242.jpg",
+  "image": "/catalog-images/themealdb-52933.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -13847,7 +13847,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52934",
-  "image": "https://www.themealdb.com/images/media/meals/wruvqv1511880994.jpg",
+  "image": "/catalog-images/themealdb-52934.webp",
   "ingredients": [
    {
     "name": "Pollo",
@@ -13972,7 +13972,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52935",
-  "image": "https://www.themealdb.com/images/media/meals/vussxq1511882648.jpg",
+  "image": "/catalog-images/themealdb-52935.webp",
   "ingredients": [
    {
     "name": "Aceite de colza",
@@ -14079,7 +14079,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52936",
-  "image": "https://www.themealdb.com/images/media/meals/vytypy1511883765.jpg",
+  "image": "/catalog-images/themealdb-52936.webp",
   "ingredients": [
    {
     "name": "Bacalo salado",
@@ -14195,7 +14195,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52937",
-  "image": "https://www.themealdb.com/images/media/meals/tytyxu1515363282.jpg",
+  "image": "/catalog-images/themealdb-52937.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -14326,7 +14326,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52938",
-  "image": "https://www.themealdb.com/images/media/meals/wsqqsw1515364068.jpg",
+  "image": "/catalog-images/themealdb-52938.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -14481,7 +14481,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52939",
-  "image": "https://www.themealdb.com/images/media/meals/ussyxw1515364536.jpg",
+  "image": "/catalog-images/themealdb-52939.webp",
   "ingredients": [
    {
     "name": "Col rizada",
@@ -14569,7 +14569,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52940",
-  "image": "https://www.themealdb.com/images/media/meals/sypxpx1515365095.jpg",
+  "image": "/catalog-images/themealdb-52940.webp",
   "ingredients": [
    {
     "name": "Pollo",
@@ -14665,7 +14665,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52941",
-  "image": "https://www.themealdb.com/images/media/meals/sqpqtp1515365614.jpg",
+  "image": "/catalog-images/themealdb-52941.webp",
   "ingredients": [
    {
     "name": "Alubias rojas",
@@ -14776,7 +14776,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52942",
-  "image": "https://www.themealdb.com/images/media/meals/1520081754.jpg",
+  "image": "/catalog-images/themealdb-52942.webp",
   "ingredients": [
    {
     "name": "Berenjena baby",
@@ -14882,7 +14882,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52943",
-  "image": "https://www.themealdb.com/images/media/meals/1520083578.jpg",
+  "image": "/catalog-images/themealdb-52943.webp",
   "ingredients": [
    {
     "name": "Rabo de toro",
@@ -14975,7 +14975,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52944",
-  "image": "https://www.themealdb.com/images/media/meals/1520084413.jpg",
+  "image": "/catalog-images/themealdb-52944.webp",
   "ingredients": [
    {
     "name": "Pargo rojo",
@@ -15092,7 +15092,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52945",
-  "image": "https://www.themealdb.com/images/media/meals/1525872624.jpg",
+  "image": "/catalog-images/themealdb-52945.webp",
   "ingredients": [
    {
     "name": "Sake",
@@ -15187,7 +15187,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52946",
-  "image": "https://www.themealdb.com/images/media/meals/1525873040.jpg",
+  "image": "/catalog-images/themealdb-52946.webp",
   "ingredients": [
    {
     "name": "Gambas",
@@ -15277,7 +15277,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52947",
-  "image": "https://www.themealdb.com/images/media/meals/1525874812.jpg",
+  "image": "/catalog-images/themealdb-52947.webp",
   "ingredients": [
    {
     "name": "Tofu",
@@ -15396,7 +15396,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52948",
-  "image": "https://www.themealdb.com/images/media/meals/1525876468.jpg",
+  "image": "/catalog-images/themealdb-52948.webp",
   "ingredients": [
    {
     "name": "Cerdo",
@@ -15484,7 +15484,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52949",
-  "image": "https://www.themealdb.com/images/media/meals/1529442316.jpg",
+  "image": "/catalog-images/themealdb-52949.webp",
   "ingredients": [
    {
     "name": "Cerdo",
@@ -15573,7 +15573,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52950",
-  "image": "https://www.themealdb.com/images/media/meals/1529443236.jpg",
+  "image": "/catalog-images/themealdb-52950.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -15708,7 +15708,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52951",
-  "image": "https://www.themealdb.com/images/media/meals/1529444113.jpg",
+  "image": "/catalog-images/themealdb-52951.webp",
   "ingredients": [
    {
     "name": "Pechuga de pollo",
@@ -15846,7 +15846,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52952",
-  "image": "https://www.themealdb.com/images/media/meals/1529444830.jpg",
+  "image": "/catalog-images/themealdb-52952.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -15968,7 +15968,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52953",
-  "image": "https://www.themealdb.com/images/media/meals/1529445434.jpg",
+  "image": "/catalog-images/themealdb-52953.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz planos",
@@ -16096,7 +16096,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52954",
-  "image": "https://www.themealdb.com/images/media/meals/1529445893.jpg",
+  "image": "/catalog-images/themealdb-52954.webp",
   "ingredients": [
    {
     "name": "Mushrooms",
@@ -16120,7 +16120,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Caldo de pollo",
-    "amount": "2-½ tazas",
+    "amount": "2 ½ tazas",
     "aisle": "Carne y pescado"
    },
    {
@@ -16150,7 +16150,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Vinagre",
-    "amount": "1 -½ tazas",
+    "amount": "1 ½ tazas",
     "aisle": "Especias y salsas"
    },
    {
@@ -16206,7 +16206,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52955",
-  "image": "https://www.themealdb.com/images/media/meals/1529446137.jpg",
+  "image": "/catalog-images/themealdb-52955.webp",
   "ingredients": [
    {
     "name": "Caldo de pollo",
@@ -16288,7 +16288,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52956",
-  "image": "https://www.themealdb.com/images/media/meals/1529446352.jpg",
+  "image": "/catalog-images/themealdb-52956.webp",
   "ingredients": [
    {
     "name": "Pollo",
@@ -16368,7 +16368,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52957",
-  "image": "https://www.themealdb.com/images/media/meals/1543774956.jpg",
+  "image": "/catalog-images/themealdb-52957.webp",
   "ingredients": [
    {
     "name": "Queso crema",
@@ -16440,7 +16440,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52958",
-  "image": "https://www.themealdb.com/images/media/meals/1544384070.jpg",
+  "image": "/catalog-images/themealdb-52958.webp",
   "ingredients": [
    {
     "name": "Mantequilla de cacahuete",
@@ -16489,7 +16489,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52959",
-  "image": "https://www.themealdb.com/images/media/meals/1548772327.jpg",
+  "image": "/catalog-images/themealdb-52959.webp",
   "ingredients": [
    {
     "name": "Hinojo",
@@ -16552,7 +16552,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52960",
-  "image": "https://www.themealdb.com/images/media/meals/1549542994.jpg",
+  "image": "/catalog-images/themealdb-52960.webp",
   "ingredients": [
    {
     "name": "Salmón",
@@ -16618,7 +16618,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52961",
-  "image": "https://www.themealdb.com/images/media/meals/1549542877.jpg",
+  "image": "/catalog-images/themealdb-52961.webp",
   "ingredients": [
    {
     "name": "Ricotta",
@@ -16683,7 +16683,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52962",
-  "image": "https://www.themealdb.com/images/media/meals/1550440197.jpg",
+  "image": "/catalog-images/themealdb-52962.webp",
   "ingredients": [
    {
     "name": "Huevos",
@@ -16757,7 +16757,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52963",
-  "image": "https://www.themealdb.com/images/media/meals/g373701551450225.jpg",
+  "image": "/catalog-images/themealdb-52963.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -16826,7 +16826,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52964",
-  "image": "https://www.themealdb.com/images/media/meals/1550441275.jpg",
+  "image": "/catalog-images/themealdb-52964.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -16918,7 +16918,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52965",
-  "image": "https://www.themealdb.com/images/media/meals/1550441882.jpg",
+  "image": "/catalog-images/themealdb-52965.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -16998,7 +16998,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52966",
-  "image": "https://www.themealdb.com/images/media/meals/1550442508.jpg",
+  "image": "/catalog-images/themealdb-52966.webp",
   "ingredients": [
    {
     "name": "Mars Bar",
@@ -17045,7 +17045,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52967",
-  "image": "https://www.themealdb.com/images/media/meals/thazgm1555350962.jpg",
+  "image": "/catalog-images/themealdb-52967.webp",
   "ingredients": [
    {
     "name": "Harina con levadura",
@@ -17101,7 +17101,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52968",
-  "image": "https://www.themealdb.com/images/media/meals/cuio7s1555492979.jpg",
+  "image": "/catalog-images/themealdb-52968.webp",
   "ingredients": [
    {
     "name": "Carne de cabra",
@@ -17172,7 +17172,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52969",
-  "image": "https://www.themealdb.com/images/media/meals/gpz67p1560458984.jpg",
+  "image": "/catalog-images/themealdb-52969.webp",
   "ingredients": [
    {
     "name": "Tomates",
@@ -17255,7 +17255,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52970",
-  "image": "https://www.themealdb.com/images/media/meals/y4jpgq1560459207.jpg",
+  "image": "/catalog-images/themealdb-52970.webp",
   "ingredients": [
    {
     "name": "Naranja",
@@ -17321,7 +17321,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52971",
-  "image": "https://www.themealdb.com/images/media/meals/1bsv1q1560459826.jpg",
+  "image": "/catalog-images/themealdb-52971.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -17399,7 +17399,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52972",
-  "image": "https://www.themealdb.com/images/media/meals/t8mn9g1560460231.jpg",
+  "image": "/catalog-images/themealdb-52972.webp",
   "ingredients": [
    {
     "name": "Cordero picado",
@@ -17497,7 +17497,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52973",
-  "image": "https://www.themealdb.com/images/media/meals/x2fw9e1560460636.jpg",
+  "image": "/catalog-images/themealdb-52973.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -17578,7 +17578,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52974",
-  "image": "https://www.themealdb.com/images/media/meals/8x09hy1560460923.jpg",
+  "image": "/catalog-images/themealdb-52974.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -17648,7 +17648,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52975",
-  "image": "https://www.themealdb.com/images/media/meals/2dsltq1560461468.jpg",
+  "image": "/catalog-images/themealdb-52975.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -17737,7 +17737,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52976",
-  "image": "https://www.themealdb.com/images/media/meals/t3r3ka1560461972.jpg",
+  "image": "/catalog-images/themealdb-52976.webp",
   "ingredients": [
    {
     "name": "Anacardos",
@@ -17798,7 +17798,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52977",
-  "image": "https://www.themealdb.com/images/media/meals/58oia61564916529.jpg",
+  "image": "/catalog-images/themealdb-52977.webp",
   "ingredients": [
    {
     "name": "Lentejas",
@@ -17895,7 +17895,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52978",
-  "image": "https://www.themealdb.com/images/media/meals/mlchx21564916997.jpg",
+  "image": "/catalog-images/themealdb-52978.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -17952,7 +17952,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52979",
-  "image": "https://www.themealdb.com/images/media/meals/lhqev81565090111.jpg",
+  "image": "/catalog-images/themealdb-52979.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -18041,7 +18041,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52980",
-  "image": "https://www.themealdb.com/images/media/meals/hyarod1565090529.jpg",
+  "image": "/catalog-images/themealdb-52980.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -18127,7 +18127,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52981",
-  "image": "https://www.themealdb.com/images/media/meals/9ptx0a1565090843.jpg",
+  "image": "/catalog-images/themealdb-52981.webp",
   "ingredients": [
    {
     "name": "Agua",
@@ -18215,7 +18215,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52982",
-  "image": "https://www.themealdb.com/images/media/meals/llcbn01574260722.jpg",
+  "image": "/catalog-images/themealdb-52982.webp",
   "ingredients": [
    {
     "name": "Espaguetis",
@@ -18293,7 +18293,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52987",
-  "image": "https://www.themealdb.com/images/media/meals/xr0n4r1576788363.jpg",
+  "image": "/catalog-images/themealdb-52987.webp",
   "ingredients": [
    {
     "name": "Nata agria",
@@ -18368,7 +18368,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52988",
-  "image": "https://www.themealdb.com/images/media/meals/1d85821576790598.jpg",
+  "image": "/catalog-images/themealdb-52988.webp",
   "ingredients": [
    {
     "name": "Almendras",
@@ -18458,7 +18458,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52989",
-  "image": "https://www.themealdb.com/images/media/meals/r33cud1576791081.jpg",
+  "image": "/catalog-images/themealdb-52989.webp",
   "ingredients": [
    {
     "name": "Naranja",
@@ -18533,7 +18533,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52990",
-  "image": "https://www.themealdb.com/images/media/meals/ldnrm91576791881.jpg",
+  "image": "/catalog-images/themealdb-52990.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -18640,7 +18640,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52991",
-  "image": "https://www.themealdb.com/images/media/meals/qe8pf51576795532.jpg",
+  "image": "/catalog-images/themealdb-52991.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -18701,7 +18701,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52992",
-  "image": "https://www.themealdb.com/images/media/meals/o2wb6p1581005243.jpg",
+  "image": "/catalog-images/themealdb-52992.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -18789,7 +18789,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52993",
-  "image": "https://www.themealdb.com/images/media/meals/kvbotn1581012881.jpg",
+  "image": "/catalog-images/themealdb-52993.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -18872,7 +18872,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52994",
-  "image": "https://www.themealdb.com/images/media/meals/h3ijwo1581013377.jpg",
+  "image": "/catalog-images/themealdb-52994.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -18953,7 +18953,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52995",
-  "image": "https://www.themealdb.com/images/media/meals/atd5sh1583188467.jpg",
+  "image": "/catalog-images/themealdb-52995.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -19054,7 +19054,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52996",
-  "image": "https://www.themealdb.com/images/media/meals/b5ft861583188991.jpg",
+  "image": "/catalog-images/themealdb-52996.webp",
   "ingredients": [
    {
     "name": "Pechugas de pollo",
@@ -19150,7 +19150,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52997",
-  "image": "https://www.themealdb.com/images/media/meals/z0ageb1583189517.jpg",
+  "image": "/catalog-images/themealdb-52997.webp",
   "ingredients": [
    {
     "name": "Arroz",
@@ -19228,7 +19228,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52998",
-  "image": "https://www.themealdb.com/images/media/meals/xb97a81583266727.jpg",
+  "image": "/catalog-images/themealdb-52998.webp",
   "ingredients": [
    {
     "name": "Pecho de ternera",
@@ -19281,7 +19281,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:52999",
-  "image": "https://www.themealdb.com/images/media/meals/st1ifa1583267248.jpg",
+  "image": "/catalog-images/themealdb-52999.webp",
   "ingredients": [
    {
     "name": "Col rizada",
@@ -19355,7 +19355,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53000",
-  "image": "https://www.themealdb.com/images/media/meals/w8umt11583268117.jpg",
+  "image": "/catalog-images/themealdb-53000.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -19491,7 +19491,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53005",
-  "image": "https://www.themealdb.com/images/media/meals/178z5o1585514569.jpg",
+  "image": "/catalog-images/themealdb-53005.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -19598,7 +19598,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53006",
-  "image": "https://www.themealdb.com/images/media/meals/ctg8jd1585563097.jpg",
+  "image": "/catalog-images/themealdb-53006.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -19668,7 +19668,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53007",
-  "image": "https://www.themealdb.com/images/media/meals/y2irzl1585563479.jpg",
+  "image": "/catalog-images/themealdb-53007.webp",
   "ingredients": [
    {
     "name": "Galletas digestivas",
@@ -19747,7 +19747,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53008",
-  "image": "https://www.themealdb.com/images/media/meals/u55lbp1585564013.jpg",
+  "image": "/catalog-images/themealdb-53008.webp",
   "ingredients": [
    {
     "name": "Tomates",
@@ -19839,7 +19839,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53009",
-  "image": "https://www.themealdb.com/images/media/meals/rjhf741585564676.jpg",
+  "image": "/catalog-images/themealdb-53009.webp",
   "ingredients": [
    {
     "name": "Ajo",
@@ -19901,7 +19901,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53010",
-  "image": "https://www.themealdb.com/images/media/meals/k420tj1585565244.jpg",
+  "image": "/catalog-images/themealdb-53010.webp",
   "ingredients": [
    {
     "name": "Bulgur",
@@ -19985,7 +19985,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53011",
-  "image": "https://www.themealdb.com/images/media/meals/k29viq1585565980.jpg",
+  "image": "/catalog-images/themealdb-53011.webp",
   "ingredients": [
    {
     "name": "Quinoa",
@@ -20069,7 +20069,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53012",
-  "image": "https://www.themealdb.com/images/media/meals/b79r6f1585566277.jpg",
+  "image": "/catalog-images/themealdb-53012.webp",
   "ingredients": [
    {
     "name": "Alubias blancas grandes",
@@ -20146,7 +20146,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53013",
-  "image": "https://www.themealdb.com/images/media/meals/urzj1d1587670726.jpg",
+  "image": "/catalog-images/themealdb-53013.webp",
   "ingredients": [
    {
     "name": "Ternera picada",
@@ -20246,7 +20246,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53014",
-  "image": "https://www.themealdb.com/images/media/meals/x0lk931587671540.jpg",
+  "image": "/catalog-images/themealdb-53014.webp",
   "ingredients": [
    {
     "name": "Agua",
@@ -20336,7 +20336,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53015",
-  "image": "https://www.themealdb.com/images/media/meals/4i5cnx1587672171.jpg",
+  "image": "/catalog-images/themealdb-53015.webp",
   "ingredients": [
    {
     "name": "Levadura",
@@ -20433,7 +20433,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53016",
-  "image": "https://www.themealdb.com/images/media/meals/sbx7n71587673021.jpg",
+  "image": "/catalog-images/themealdb-53016.webp",
   "ingredients": [
    {
     "name": "Pechuga de pollo",
@@ -20537,7 +20537,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53017",
-  "image": "https://www.themealdb.com/images/media/meals/c9a3l31593261890.jpg",
+  "image": "/catalog-images/themealdb-53017.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -20644,7 +20644,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53018",
-  "image": "https://www.themealdb.com/images/media/meals/md8w601593348504.jpg",
+  "image": "/catalog-images/themealdb-53018.webp",
   "ingredients": [
    {
     "name": "Beicon",
@@ -20774,7 +20774,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53019",
-  "image": "https://www.themealdb.com/images/media/meals/45xxr21593348847.jpg",
+  "image": "/catalog-images/themealdb-53019.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -20861,7 +20861,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53020",
-  "image": "https://www.themealdb.com/images/media/meals/lx1kkj1593349302.jpg",
+  "image": "/catalog-images/themealdb-53020.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -20964,7 +20964,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53021",
-  "image": "https://www.themealdb.com/images/media/meals/q8sp3j1593349686.jpg",
+  "image": "/catalog-images/themealdb-53021.webp",
   "ingredients": [
    {
     "name": "Repollo",
@@ -21048,7 +21048,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53022",
-  "image": "https://www.themealdb.com/images/media/meals/58bkyo1593350017.jpg",
+  "image": "/catalog-images/themealdb-53022.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -21117,7 +21117,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53023",
-  "image": "https://www.themealdb.com/images/media/meals/7ttta31593350374.jpg",
+  "image": "/catalog-images/themealdb-53023.webp",
   "ingredients": [
    {
     "name": "Arenque",
@@ -21177,7 +21177,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53024",
-  "image": "https://www.themealdb.com/images/media/meals/7mxnzz1593350801.jpg",
+  "image": "/catalog-images/themealdb-53024.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -21243,7 +21243,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53025",
-  "image": "https://www.themealdb.com/images/media/meals/lvn2d51598732465.jpg",
+  "image": "/catalog-images/themealdb-53025.webp",
   "ingredients": [
    {
     "name": "Habas",
@@ -21312,7 +21312,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53026",
-  "image": "https://www.themealdb.com/images/media/meals/n3xxd91598732796.jpg",
+  "image": "/catalog-images/themealdb-53026.webp",
   "ingredients": [
    {
     "name": "Habas",
@@ -21388,7 +21388,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53027",
-  "image": "https://www.themealdb.com/images/media/meals/4er7mj1598733193.jpg",
+  "image": "/catalog-images/themealdb-53027.webp",
   "ingredients": [
    {
     "name": "Lentejas pardinas",
@@ -21460,7 +21460,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53028",
-  "image": "https://www.themealdb.com/images/media/meals/kcv6hj1598733479.jpg",
+  "image": "/catalog-images/themealdb-53028.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -21571,7 +21571,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53029",
-  "image": "https://www.themealdb.com/images/media/meals/x372ug1598733932.jpg",
+  "image": "/catalog-images/themealdb-53029.webp",
   "ingredients": [
    {
     "name": "Mulukhiyah",
@@ -21641,7 +21641,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53030",
-  "image": "https://www.themealdb.com/images/media/meals/9f4z6v1598734293.jpg",
+  "image": "/catalog-images/themealdb-53030.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -21706,7 +21706,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53031",
-  "image": "https://www.themealdb.com/images/media/meals/rlwcc51598734603.jpg",
+  "image": "/catalog-images/themealdb-53031.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -21814,7 +21814,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53032",
-  "image": "https://www.themealdb.com/images/media/meals/lwsnkl1604181187.jpg",
+  "image": "/catalog-images/themealdb-53032.webp",
   "ingredients": [
    {
     "name": "Chuletas de cerdo",
@@ -21894,7 +21894,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53033",
-  "image": "https://www.themealdb.com/images/media/meals/kw92t41604181871.jpg",
+  "image": "/catalog-images/themealdb-53033.webp",
   "ingredients": [
    {
     "name": "Arroz para sushi",
@@ -21942,7 +21942,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53034",
-  "image": "https://www.themealdb.com/images/media/meals/d8f6qx1604182128.jpg",
+  "image": "/catalog-images/themealdb-53034.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -22022,7 +22022,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53035",
-  "image": "https://www.themealdb.com/images/media/meals/n41ny81608588066.jpg",
+  "image": "/catalog-images/themealdb-53035.webp",
   "ingredients": [
    {
     "name": "Patatas harinosas",
@@ -22101,7 +22101,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53036",
-  "image": "https://www.themealdb.com/images/media/meals/naqyel1608588563.jpg",
+  "image": "/catalog-images/themealdb-53036.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -22190,7 +22190,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53037",
-  "image": "https://www.themealdb.com/images/media/meals/7vpsfp1608588991.jpg",
+  "image": "/catalog-images/themealdb-53037.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -22272,7 +22272,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53038",
-  "image": "https://www.themealdb.com/images/media/meals/o7p9581608589317.jpg",
+  "image": "/catalog-images/themealdb-53038.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -22335,7 +22335,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53039",
-  "image": "https://www.themealdb.com/images/media/meals/hglsbl1614346998.jpg",
+  "image": "/catalog-images/themealdb-53039.webp",
   "ingredients": [
    {
     "name": "Pollo",
@@ -22450,7 +22450,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53040",
-  "image": "https://www.themealdb.com/images/media/meals/1c5oso1614347493.jpg",
+  "image": "/catalog-images/themealdb-53040.webp",
   "ingredients": [
    {
     "name": "Cebollino",
@@ -22534,7 +22534,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53041",
-  "image": "https://www.themealdb.com/images/media/meals/lpd4wy1614347943.jpg",
+  "image": "/catalog-images/themealdb-53041.webp",
   "ingredients": [
    {
     "name": "Sardinas",
@@ -22600,7 +22600,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53042",
-  "image": "https://www.themealdb.com/images/media/meals/ewcikl1614348364.jpg",
+  "image": "/catalog-images/themealdb-53042.webp",
   "ingredients": [
    {
     "name": "Ajo",
@@ -22702,7 +22702,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53043",
-  "image": "https://www.themealdb.com/images/media/meals/a15wsa1614349126.jpg",
+  "image": "/catalog-images/themealdb-53043.webp",
   "ingredients": [
    {
     "name": "Eglefino",
@@ -22795,7 +22795,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53044",
-  "image": "https://www.themealdb.com/images/media/meals/cybyue1614349443.jpg",
+  "image": "/catalog-images/themealdb-53044.webp",
   "ingredients": [
    {
     "name": "Cerdo",
@@ -22879,7 +22879,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53045",
-  "image": "https://www.themealdb.com/images/media/meals/do7zps1614349775.jpg",
+  "image": "/catalog-images/themealdb-53045.webp",
   "ingredients": [
    {
     "name": "Cebollas",
@@ -22991,7 +22991,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53046",
-  "image": "https://www.themealdb.com/images/media/meals/vmz7gl1614350221.jpg",
+  "image": "/catalog-images/themealdb-53046.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -23106,7 +23106,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53047",
-  "image": "https://www.themealdb.com/images/media/meals/jcr46d1614763831.jpg",
+  "image": "/catalog-images/themealdb-53047.webp",
   "ingredients": [
    {
     "name": "Zanahorias",
@@ -23185,7 +23185,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53048",
-  "image": "https://www.themealdb.com/images/media/meals/xquakq1619787532.jpg",
+  "image": "/catalog-images/themealdb-53048.webp",
   "ingredients": [
    {
     "name": "Cacahuetes",
@@ -23291,7 +23291,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53049",
-  "image": "https://www.themealdb.com/images/media/meals/adxcbq1619787919.jpg",
+  "image": "/catalog-images/themealdb-53049.webp",
   "ingredients": [
    {
     "name": "Leche",
@@ -23365,7 +23365,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53050",
-  "image": "https://www.themealdb.com/images/media/meals/020z181619788503.jpg",
+  "image": "/catalog-images/themealdb-53050.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -23462,7 +23462,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53051",
-  "image": "https://www.themealdb.com/images/media/meals/wai9bw1619788844.jpg",
+  "image": "/catalog-images/themealdb-53051.webp",
   "ingredients": [
    {
     "name": "Leche de coco",
@@ -23587,7 +23587,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53052",
-  "image": "https://www.themealdb.com/images/media/meals/hx335q1619789561.jpg",
+  "image": "/catalog-images/themealdb-53052.webp",
   "ingredients": [
    {
     "name": "Ternera picada",
@@ -23659,7 +23659,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53053",
-  "image": "https://www.themealdb.com/images/media/meals/bc8v651619789840.jpg",
+  "image": "/catalog-images/themealdb-53053.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -23747,7 +23747,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53054",
-  "image": "https://www.themealdb.com/images/media/meals/6ut2og1619790195.jpg",
+  "image": "/catalog-images/themealdb-53054.webp",
   "ingredients": [
    {
     "name": "Arroz",
@@ -23828,7 +23828,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53055",
-  "image": "https://www.themealdb.com/images/media/meals/vc08jn1628769553.jpg",
+  "image": "/catalog-images/themealdb-53055.webp",
   "ingredients": [
    {
     "name": "Ternera picada",
@@ -23919,7 +23919,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53056",
-  "image": "https://www.themealdb.com/images/media/meals/pn59o51628769837.jpg",
+  "image": "/catalog-images/themealdb-53056.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -24030,7 +24030,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53057",
-  "image": "https://www.themealdb.com/images/media/meals/n1hcou1628770088.jpg",
+  "image": "/catalog-images/themealdb-53057.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -24126,7 +24126,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53058",
-  "image": "https://www.themealdb.com/images/media/meals/tnwy8m1628770384.jpg",
+  "image": "/catalog-images/themealdb-53058.webp",
   "ingredients": [
    {
     "name": "Alubias blancas",
@@ -24189,7 +24189,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53059",
-  "image": "https://www.themealdb.com/images/media/meals/1ngcbf1628770793.jpg",
+  "image": "/catalog-images/themealdb-53059.webp",
   "ingredients": [
    {
     "name": "Mushrooms",
@@ -24264,7 +24264,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53060",
-  "image": "https://www.themealdb.com/images/media/meals/tkxquw1628771028.jpg",
+  "image": "/catalog-images/themealdb-53060.webp",
   "ingredients": [
    {
     "name": "Pasta filo",
@@ -24318,7 +24318,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53061",
-  "image": "https://www.themealdb.com/images/media/meals/nv5lf31628771380.jpg",
+  "image": "/catalog-images/themealdb-53061.webp",
   "ingredients": [
    {
     "name": "Sardinas",
@@ -24363,7 +24363,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53062",
-  "image": "https://www.themealdb.com/images/media/meals/u9l7k81628771647.jpg",
+  "image": "/catalog-images/themealdb-53062.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -24455,7 +24455,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53063",
-  "image": "https://www.themealdb.com/images/media/meals/n7qnkb1630444129.jpg",
+  "image": "/catalog-images/themealdb-53063.webp",
   "ingredients": [
    {
     "name": "Pecho de ternera",
@@ -24534,7 +24534,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53064",
-  "image": "https://www.themealdb.com/images/media/meals/0jv5gx1661040802.jpg",
+  "image": "/catalog-images/themealdb-53064.webp",
   "ingredients": [
    {
     "name": "Fettuccine",
@@ -24590,7 +24590,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53065",
-  "image": "https://www.themealdb.com/images/media/meals/g046bb1663960946.jpg",
+  "image": "/catalog-images/themealdb-53065.webp",
   "ingredients": [
    {
     "name": "Arroz para sushi",
@@ -24673,7 +24673,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53067",
-  "image": "https://www.themealdb.com/images/media/meals/b66myb1683207208.jpg",
+  "image": "/catalog-images/themealdb-53067.webp",
   "ingredients": [
    {
     "name": "Pimiento verde",
@@ -24780,7 +24780,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53068",
-  "image": "https://www.themealdb.com/images/media/meals/cgl60b1683206581.jpg",
+  "image": "/catalog-images/themealdb-53068.webp",
   "ingredients": [
    {
     "name": "Ajo",
@@ -24871,7 +24871,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53069",
-  "image": "https://www.themealdb.com/images/media/meals/4pqimk1683207418.jpg",
+  "image": "/catalog-images/themealdb-53069.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -24944,7 +24944,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53070",
-  "image": "https://www.themealdb.com/images/media/meals/41cxjh1683207682.jpg",
+  "image": "/catalog-images/themealdb-53070.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -25048,7 +25048,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53071",
-  "image": "https://www.themealdb.com/images/media/meals/pkopc31683207947.jpg",
+  "image": "/catalog-images/themealdb-53071.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -25150,7 +25150,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53072",
-  "image": "https://www.themealdb.com/images/media/meals/c7lzrl1683208757.jpg",
+  "image": "/catalog-images/themealdb-53072.webp",
   "ingredients": [
    {
     "name": "Berenjenas",
@@ -25213,7 +25213,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53073",
-  "image": "https://www.themealdb.com/images/media/meals/y7h0lq1683208991.jpg",
+  "image": "/catalog-images/themealdb-53073.webp",
   "ingredients": [
    {
     "name": "Berenjenas",
@@ -25296,7 +25296,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53074",
-  "image": "https://www.themealdb.com/images/media/meals/bopa2i1683209167.jpg",
+  "image": "/catalog-images/themealdb-53074.webp",
   "ingredients": [
    {
     "name": "Berenjenas",
@@ -25356,7 +25356,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53075",
-  "image": "https://www.themealdb.com/images/media/meals/va668f1683209318.jpg",
+  "image": "/catalog-images/themealdb-53075.webp",
   "ingredients": [
    {
     "name": "Berenjenas",
@@ -25406,7 +25406,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53076",
-  "image": "https://www.themealdb.com/images/media/meals/hqaejl1695738653.jpg",
+  "image": "/catalog-images/themealdb-53076.webp",
   "ingredients": [
    {
     "name": "Pan",
@@ -25450,7 +25450,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53077",
-  "image": "https://www.themealdb.com/images/media/meals/60oc3k1699009846.jpg",
+  "image": "/catalog-images/themealdb-53077.webp",
   "ingredients": [
    {
     "name": "Mantequilla sin sal",
@@ -25537,7 +25537,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53078",
-  "image": "https://www.themealdb.com/images/media/meals/zadvgb1699012544.jpg",
+  "image": "/catalog-images/themealdb-53078.webp",
   "ingredients": [
    {
     "name": "Remolacha",
@@ -25599,7 +25599,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53079",
-  "image": "https://www.themealdb.com/images/media/meals/7n8su21699013057.jpg",
+  "image": "/catalog-images/themealdb-53079.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -25673,7 +25673,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53080",
-  "image": "https://www.themealdb.com/images/media/meals/0206h11699013358.jpg",
+  "image": "/catalog-images/themealdb-53080.webp",
   "ingredients": [
    {
     "name": "Buckwheat",
@@ -25747,7 +25747,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53081",
-  "image": "https://www.themealdb.com/images/media/meals/ebvuir1699013665.jpg",
+  "image": "/catalog-images/themealdb-53081.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -25832,7 +25832,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53082",
-  "image": "https://www.themealdb.com/images/media/meals/oe8rg51699014028.jpg",
+  "image": "/catalog-images/themealdb-53082.webp",
   "ingredients": [
    {
     "name": "Fresas",
@@ -25886,7 +25886,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53083",
-  "image": "https://www.themealdb.com/images/media/meals/kos9av1699014767.jpg",
+  "image": "/catalog-images/themealdb-53083.webp",
   "ingredients": [
    {
     "name": "Cordero",
@@ -25972,7 +25972,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53085",
-  "image": "https://www.themealdb.com/images/media/meals/vdwloy1713225718.jpg",
+  "image": "/catalog-images/themealdb-53085.webp",
   "ingredients": [
    {
     "name": "Pechugas de pollo",
@@ -26060,7 +26060,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53086",
-  "image": "https://www.themealdb.com/images/media/meals/xd9aj21740432378.jpg",
+  "image": "/catalog-images/themealdb-53086.webp",
   "ingredients": [
    {
     "name": "Pan",
@@ -26108,7 +26108,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53089",
-  "image": "https://www.themealdb.com/images/media/meals/54xzk31760524666.jpg",
+  "image": "/catalog-images/themealdb-53089.webp",
   "ingredients": [
    {
     "name": "Agua",
@@ -26167,7 +26167,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53091",
-  "image": "https://www.themealdb.com/images/media/meals/ae6clc1760524712.jpg",
+  "image": "/catalog-images/themealdb-53091.webp",
   "ingredients": [
    {
     "name": "Falafel",
@@ -26262,7 +26262,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53092",
-  "image": "https://www.themealdb.com/images/media/meals/21yc5s1760524759.jpg",
+  "image": "/catalog-images/themealdb-53092.webp",
   "ingredients": [
    {
     "name": "Judías verdes",
@@ -26315,7 +26315,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53093",
-  "image": "https://www.themealdb.com/images/media/meals/5fu4ew1760524857.jpg",
+  "image": "/catalog-images/themealdb-53093.webp",
   "ingredients": [
    {
     "name": "Espaguetis",
@@ -26378,7 +26378,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53094",
-  "image": "https://www.themealdb.com/images/media/meals/dlmh401760524897.jpg",
+  "image": "/catalog-images/themealdb-53094.webp",
   "ingredients": [
    {
     "name": "Berenjenas",
@@ -26456,7 +26456,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53095",
-  "image": "https://www.themealdb.com/images/media/meals/zg2b9l1760524940.jpg",
+  "image": "/catalog-images/themealdb-53095.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -26536,7 +26536,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53096",
-  "image": "https://www.themealdb.com/images/media/meals/vz94r81760534692.jpg",
+  "image": "/catalog-images/themealdb-53096.webp",
   "ingredients": [
    {
     "name": "Mantequilla sin sal",
@@ -26606,7 +26606,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53097",
-  "image": "https://www.themealdb.com/images/media/meals/x5qz5k1761595900.jpg",
+  "image": "/catalog-images/themealdb-53097.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -26665,7 +26665,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53098",
-  "image": "https://www.themealdb.com/images/media/meals/pvfkz61761595976.jpg",
+  "image": "/catalog-images/themealdb-53098.webp",
   "ingredients": [
    {
     "name": "Apio",
@@ -26774,7 +26774,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53099",
-  "image": "https://www.themealdb.com/images/media/meals/44bzep1761848278.jpg",
+  "image": "/catalog-images/themealdb-53099.webp",
   "ingredients": [
    {
     "name": "Filete picado magro de ternera",
@@ -26830,7 +26830,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53100",
-  "image": "https://www.themealdb.com/images/media/meals/e756bf1761848342.jpg",
+  "image": "/catalog-images/themealdb-53100.webp",
   "ingredients": [
    {
     "name": "Mantequilla sin sal",
@@ -26898,7 +26898,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53101",
-  "image": "https://www.themealdb.com/images/media/meals/8oupz51761848432.jpg",
+  "image": "/catalog-images/themealdb-53101.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -26988,7 +26988,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53102",
-  "image": "https://www.themealdb.com/images/media/meals/wsu0rc1761848482.jpg",
+  "image": "/catalog-images/themealdb-53102.webp",
   "ingredients": [
    {
     "name": "Pimiento rojo",
@@ -27064,7 +27064,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53103",
-  "image": "https://www.themealdb.com/images/media/meals/4o4wh11761848573.jpg",
+  "image": "/catalog-images/themealdb-53103.webp",
   "ingredients": [
    {
     "name": "barramundi",
@@ -27138,7 +27138,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53104",
-  "image": "https://www.themealdb.com/images/media/meals/j2n7vg1761848636.jpg",
+  "image": "/catalog-images/themealdb-53104.webp",
   "ingredients": [
    {
     "name": "Mantequilla salada",
@@ -27245,7 +27245,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53105",
-  "image": "https://www.themealdb.com/images/media/meals/a08uqk1761848682.jpg",
+  "image": "/catalog-images/themealdb-53105.webp",
   "ingredients": [
    {
     "name": "Ajo",
@@ -27331,7 +27331,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53106",
-  "image": "https://www.themealdb.com/images/media/meals/ktsws11761998344.jpg",
+  "image": "/catalog-images/themealdb-53106.webp",
   "ingredients": [
    {
     "name": "Espárragos",
@@ -27411,7 +27411,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53107",
-  "image": "https://www.themealdb.com/images/media/meals/flrajf1762341295.jpg",
+  "image": "/catalog-images/themealdb-53107.webp",
   "ingredients": [
    {
     "name": "Aguacate",
@@ -27486,7 +27486,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53108",
-  "image": "https://www.themealdb.com/images/media/meals/cp74zo1762341241.jpg",
+  "image": "/catalog-images/themealdb-53108.webp",
   "ingredients": [
    {
     "name": "Calamar",
@@ -27547,7 +27547,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53109",
-  "image": "https://www.themealdb.com/images/media/meals/6sarfo1762340107.jpg",
+  "image": "/catalog-images/themealdb-53109.webp",
   "ingredients": [
    {
     "name": "Masa quebrada lista para usar",
@@ -27642,7 +27642,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53110",
-  "image": "https://www.themealdb.com/images/media/meals/cj56fs1762340001.jpg",
+  "image": "/catalog-images/themealdb-53110.webp",
   "ingredients": [
    {
     "name": "Contramuslos de pollo",
@@ -27700,7 +27700,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53111",
-  "image": "https://www.themealdb.com/images/media/meals/q47rkb1762324620.jpg",
+  "image": "/catalog-images/themealdb-53111.webp",
   "ingredients": [
    {
     "name": "Copos de avena para papillas",
@@ -27769,7 +27769,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53112",
-  "image": "https://www.themealdb.com/images/media/meals/lqampv1762325397.jpg",
+  "image": "/catalog-images/themealdb-53112.webp",
   "ingredients": [
    {
     "name": "Agua",
@@ -27873,7 +27873,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53113",
-  "image": "https://www.themealdb.com/images/media/meals/60o82j1762341177.jpg",
+  "image": "/catalog-images/themealdb-53113.webp",
   "ingredients": [
    {
     "name": "Aceite",
@@ -27927,7 +27927,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53114",
-  "image": "https://www.themealdb.com/images/media/meals/smoa3h1762341142.jpg",
+  "image": "/catalog-images/themealdb-53114.webp",
   "ingredients": [
    {
     "name": "Agua",
@@ -27966,7 +27966,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53115",
-  "image": "https://www.themealdb.com/images/media/meals/ppodrp1762325183.jpg",
+  "image": "/catalog-images/themealdb-53115.webp",
   "ingredients": [
    {
     "name": "Cebolla roja",
@@ -28022,7 +28022,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53116",
-  "image": "https://www.themealdb.com/images/media/meals/as88dq1762772486.jpg",
+  "image": "/catalog-images/themealdb-53116.webp",
   "ingredients": [
    {
     "name": "Mantequilla sin sal",
@@ -28129,7 +28129,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53117",
-  "image": "https://www.themealdb.com/images/media/meals/8a8fu01762772651.jpg",
+  "image": "/catalog-images/themealdb-53117.webp",
   "ingredients": [
    {
     "name": "Crema fresca",
@@ -28238,7 +28238,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53118",
-  "image": "https://www.themealdb.com/images/media/meals/hyk47c1762772689.jpg",
+  "image": "/catalog-images/themealdb-53118.webp",
   "ingredients": [
    {
     "name": "Nata agria entera",
@@ -28305,7 +28305,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53119",
-  "image": "https://www.themealdb.com/images/media/meals/xihiu41762773169.jpg",
+  "image": "/catalog-images/themealdb-53119.webp",
   "ingredients": [
    {
     "name": "Leche",
@@ -28319,7 +28319,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Azúcar granulado",
-    "amount": "1 -⅓ tazas",
+    "amount": "⅓ taza",
     "aisle": "Despensa y pasta"
    },
    {
@@ -28349,7 +28349,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Azúcar granulado",
-    "amount": "1 -⅓ tazas",
+    "amount": "⅓ taza",
     "aisle": "Despensa y pasta"
    },
    {
@@ -28411,7 +28411,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53120",
-  "image": "https://www.themealdb.com/images/media/meals/wkhg581762773124.jpg",
+  "image": "/catalog-images/themealdb-53120.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -28495,7 +28495,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53121",
-  "image": "https://www.themealdb.com/images/media/meals/hxcuj01762772827.jpg",
+  "image": "/catalog-images/themealdb-53121.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -28587,7 +28587,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53122",
-  "image": "https://www.themealdb.com/images/media/meals/raqjbj1762773035.jpg",
+  "image": "/catalog-images/themealdb-53122.webp",
   "ingredients": [
    {
     "name": "Filete de pescado",
@@ -28684,7 +28684,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53123",
-  "image": "https://www.themealdb.com/images/media/meals/ttfxxn1762773067.jpg",
+  "image": "/catalog-images/themealdb-53123.webp",
   "ingredients": [
    {
     "name": "Cordero",
@@ -28749,7 +28749,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53124",
-  "image": "https://www.themealdb.com/images/media/meals/hhm7xy1763075871.jpg",
+  "image": "/catalog-images/themealdb-53124.webp",
   "ingredients": [
    {
     "name": "Codillo de cerdo",
@@ -28863,7 +28863,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53125",
-  "image": "https://www.themealdb.com/images/media/meals/0bpjb11763075817.jpg",
+  "image": "/catalog-images/themealdb-53125.webp",
   "ingredients": [
    {
     "name": "Cebolla",
@@ -28943,7 +28943,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53126",
-  "image": "https://www.themealdb.com/images/media/meals/6vi2cv1763075785.jpg",
+  "image": "/catalog-images/themealdb-53126.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -29032,7 +29032,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53127",
-  "image": "https://www.themealdb.com/images/media/meals/yk78uc1763075719.jpg",
+  "image": "/catalog-images/themealdb-53127.webp",
   "ingredients": [
    {
     "name": "Almendras",
@@ -29099,7 +29099,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53128",
-  "image": "https://www.themealdb.com/images/media/meals/gdn1ot1763075684.jpg",
+  "image": "/catalog-images/themealdb-53128.webp",
   "ingredients": [
    {
     "name": "Yemas de huevo",
@@ -29233,7 +29233,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53129",
-  "image": "https://www.themealdb.com/images/media/meals/z9g8011763075640.jpg",
+  "image": "/catalog-images/themealdb-53129.webp",
   "ingredients": [
    {
     "name": "Huevo",
@@ -29312,7 +29312,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53130",
-  "image": "https://www.themealdb.com/images/media/meals/de83k51763075604.jpg",
+  "image": "/catalog-images/themealdb-53130.webp",
   "ingredients": [
    {
     "name": "Almendras",
@@ -29404,7 +29404,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53131",
-  "image": "https://www.themealdb.com/images/media/meals/9zqrod1763075574.jpg",
+  "image": "/catalog-images/themealdb-53131.webp",
   "ingredients": [
    {
     "name": "Azúcar granulado",
@@ -29518,7 +29518,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53132",
-  "image": "https://www.themealdb.com/images/media/meals/uh1n5u1763075545.jpg",
+  "image": "/catalog-images/themealdb-53132.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -29629,7 +29629,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53133",
-  "image": "https://www.themealdb.com/images/media/meals/kgfh3q1763075438.jpg",
+  "image": "/catalog-images/themealdb-53133.webp",
   "ingredients": [
    {
     "name": "Cortes variados de ternera",
@@ -29683,7 +29683,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53134",
-  "image": "https://www.themealdb.com/images/media/meals/q99te31763075494.jpg",
+  "image": "/catalog-images/themealdb-53134.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -29773,7 +29773,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53135",
-  "image": "https://www.themealdb.com/images/media/meals/wdfa171763065079.jpg",
+  "image": "/catalog-images/themealdb-53135.webp",
   "ingredients": [
    {
     "name": "Chuleta de ternera",
@@ -29840,7 +29840,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53136",
-  "image": "https://www.themealdb.com/images/media/meals/5i25sg1763075353.jpg",
+  "image": "/catalog-images/themealdb-53136.webp",
   "ingredients": [
    {
     "name": "Chorizo",
@@ -29886,7 +29886,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53137",
-  "image": "https://www.themealdb.com/images/media/meals/jyjlhj1763075323.jpg",
+  "image": "/catalog-images/themealdb-53137.webp",
   "ingredients": [
    {
     "name": "Leche",
@@ -29937,7 +29937,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53138",
-  "image": "https://www.themealdb.com/images/media/meals/a4kgf21763075288.jpg",
+  "image": "/catalog-images/themealdb-53138.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -30008,7 +30008,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53139",
-  "image": "https://www.themealdb.com/images/media/meals/849jd81763075251.jpg",
+  "image": "/catalog-images/themealdb-53139.webp",
   "ingredients": [
    {
     "name": "Harina de garbanzo",
@@ -30065,7 +30065,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53140",
-  "image": "https://www.themealdb.com/images/media/meals/wf49qs1763075222.jpg",
+  "image": "/catalog-images/themealdb-53140.webp",
   "ingredients": [
    {
     "name": "Falda de ternera",
@@ -30132,7 +30132,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53141",
-  "image": "https://www.themealdb.com/images/media/meals/8b2msz1763074897.jpg",
+  "image": "/catalog-images/themealdb-53141.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -30210,7 +30210,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53142",
-  "image": "https://www.themealdb.com/images/media/meals/7b862e1763194846.jpg",
+  "image": "/catalog-images/themealdb-53142.webp",
   "ingredients": [
    {
     "name": "Aceite de girasol",
@@ -30281,7 +30281,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53143",
-  "image": "https://www.themealdb.com/images/media/meals/kzxflc1763194887.jpg",
+  "image": "/catalog-images/themealdb-53143.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva virgen extra",
@@ -30373,7 +30373,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53144",
-  "image": "https://www.themealdb.com/images/media/meals/ze8uwg1763196123.jpg",
+  "image": "/catalog-images/themealdb-53144.webp",
   "ingredients": [
    {
     "name": "Langostinos",
@@ -30427,7 +30427,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53145",
-  "image": "https://www.themealdb.com/images/media/meals/zc9cwz1763196177.jpg",
+  "image": "/catalog-images/themealdb-53145.webp",
   "ingredients": [
    {
     "name": "Hojas de ajo silvestre",
@@ -30507,7 +30507,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53146",
-  "image": "https://www.themealdb.com/images/media/meals/5sgsob1763196284.jpg",
+  "image": "/catalog-images/themealdb-53146.webp",
   "ingredients": [
    {
     "name": "Maíz blanco seco",
@@ -30595,7 +30595,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53147",
-  "image": "https://www.themealdb.com/images/media/meals/jc6oub1763196663.jpg",
+  "image": "/catalog-images/themealdb-53147.webp",
   "ingredients": [
    {
     "name": "Langostinos",
@@ -30678,7 +30678,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53148",
-  "image": "https://www.themealdb.com/images/media/meals/x73ll91763247842.jpg",
+  "image": "/catalog-images/themealdb-53148.webp",
   "ingredients": [
    {
     "name": "Leche",
@@ -30757,7 +30757,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53149",
-  "image": "https://www.themealdb.com/images/media/meals/1ugsho1763248007.jpg",
+  "image": "/catalog-images/themealdb-53149.webp",
   "ingredients": [
    {
     "name": "Levadura",
@@ -30824,7 +30824,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53150",
-  "image": "https://www.themealdb.com/images/media/meals/0ljvc51763248075.jpg",
+  "image": "/catalog-images/themealdb-53150.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -30864,7 +30864,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53151",
-  "image": "https://www.themealdb.com/images/media/meals/9bl20p1763248192.jpg",
+  "image": "/catalog-images/themealdb-53151.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -30968,7 +30968,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53152",
-  "image": "https://www.themealdb.com/images/media/meals/4yjart1763248459.jpg",
+  "image": "/catalog-images/themealdb-53152.webp",
   "ingredients": [
    {
     "name": "Alubias blancas",
@@ -31060,7 +31060,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53153",
-  "image": "https://www.themealdb.com/images/media/meals/nxnny61763250596.jpg",
+  "image": "/catalog-images/themealdb-53153.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -31162,7 +31162,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53154",
-  "image": "https://www.themealdb.com/images/media/meals/92wbmf1763252334.jpg",
+  "image": "/catalog-images/themealdb-53154.webp",
   "ingredients": [
    {
     "name": "Chorizo",
@@ -31244,7 +31244,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53155",
-  "image": "https://www.themealdb.com/images/media/meals/8ovxf41763253962.jpg",
+  "image": "/catalog-images/themealdb-53155.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -31321,7 +31321,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53156",
-  "image": "https://www.themealdb.com/images/media/meals/qt4i0n1763256454.jpg",
+  "image": "/catalog-images/themealdb-53156.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva virgen extra",
@@ -31429,7 +31429,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53157",
-  "image": "https://www.themealdb.com/images/media/meals/v8eaed1763257313.jpg",
+  "image": "/catalog-images/themealdb-53157.webp",
   "ingredients": [
    {
     "name": "Patatas nuevas pequeñas",
@@ -31497,7 +31497,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53158",
-  "image": "https://www.themealdb.com/images/media/meals/3m8yae1763257951.jpg",
+  "image": "/catalog-images/themealdb-53158.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -31569,7 +31569,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53159",
-  "image": "https://www.themealdb.com/images/media/meals/0y6uvc1763258983.jpg",
+  "image": "/catalog-images/themealdb-53159.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -31628,7 +31628,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53160",
-  "image": "https://www.themealdb.com/images/media/meals/0nswfe1763279040.jpg",
+  "image": "/catalog-images/themealdb-53160.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -31722,7 +31722,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53161",
-  "image": "https://www.themealdb.com/images/media/meals/fk80jp1763280767.jpg",
+  "image": "/catalog-images/themealdb-53161.webp",
   "ingredients": [
    {
     "name": "Aceite",
@@ -31814,7 +31814,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53162",
-  "image": "https://www.themealdb.com/images/media/meals/li30ck1763281992.jpg",
+  "image": "/catalog-images/themealdb-53162.webp",
   "ingredients": [
    {
     "name": "Azafrán",
@@ -31935,7 +31935,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53163",
-  "image": "https://www.themealdb.com/images/media/meals/si2rty1763282314.jpg",
+  "image": "/catalog-images/themealdb-53163.webp",
   "ingredients": [
    {
     "name": "Almendras",
@@ -32005,7 +32005,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53164",
-  "image": "https://www.themealdb.com/images/media/meals/pqulvm1763282839.jpg",
+  "image": "/catalog-images/themealdb-53164.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -32067,7 +32067,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53165",
-  "image": "https://www.themealdb.com/images/media/meals/f3ee3y1763309332.jpg",
+  "image": "/catalog-images/themealdb-53165.webp",
   "ingredients": [
    {
     "name": "Huevo",
@@ -32148,7 +32148,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53166",
-  "image": "https://www.themealdb.com/images/media/meals/xvnx8j1763287209.jpg",
+  "image": "/catalog-images/themealdb-53166.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva virgen extra",
@@ -32244,7 +32244,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53167",
-  "image": "https://www.themealdb.com/images/media/meals/5r5rvx1763287943.jpg",
+  "image": "/catalog-images/themealdb-53167.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -32316,7 +32316,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53168",
-  "image": "https://www.themealdb.com/images/media/meals/kggfo91763288633.jpg",
+  "image": "/catalog-images/themealdb-53168.webp",
   "ingredients": [
    {
     "name": "Tomate en conserva",
@@ -32380,7 +32380,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53169",
-  "image": "https://www.themealdb.com/images/media/meals/5jdtie1763289302.jpg",
+  "image": "/catalog-images/themealdb-53169.webp",
   "ingredients": [
    {
     "name": "Pan blanco",
@@ -32435,7 +32435,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53170",
-  "image": "https://www.themealdb.com/images/media/meals/erzs951763296201.jpg",
+  "image": "/catalog-images/themealdb-53170.webp",
   "ingredients": [
    {
     "name": "Aceite de girasol",
@@ -32531,7 +32531,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53171",
-  "image": "https://www.themealdb.com/images/media/meals/njj1681763297231.jpg",
+  "image": "/catalog-images/themealdb-53171.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -32599,7 +32599,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53172",
-  "image": "https://www.themealdb.com/images/media/meals/bvg8sn1763298713.jpg",
+  "image": "/catalog-images/themealdb-53172.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -32684,7 +32684,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53173",
-  "image": "https://www.themealdb.com/images/media/meals/h5qmn31763304965.jpg",
+  "image": "/catalog-images/themealdb-53173.webp",
   "ingredients": [
    {
     "name": "Tomate triturado",
@@ -32741,7 +32741,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53174",
-  "image": "https://www.themealdb.com/images/media/meals/u03xhi1763308917.jpg",
+  "image": "/catalog-images/themealdb-53174.webp",
   "ingredients": [
    {
     "name": "Pimiento rojo",
@@ -32832,7 +32832,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53175",
-  "image": "https://www.themealdb.com/images/media/meals/9kwatm1763327074.jpg",
+  "image": "/catalog-images/themealdb-53175.webp",
   "ingredients": [
    {
     "name": "Paletilla de cordero",
@@ -32935,7 +32935,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53176",
-  "image": "https://www.themealdb.com/images/media/meals/hsp1fo1763327867.jpg",
+  "image": "/catalog-images/themealdb-53176.webp",
   "ingredients": [
    {
     "name": "Tomate",
@@ -33000,7 +33000,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53177",
-  "image": "https://www.themealdb.com/images/media/meals/vpcqn01763335688.jpg",
+  "image": "/catalog-images/themealdb-53177.webp",
   "ingredients": [
    {
     "name": "Chorizo",
@@ -33063,7 +33063,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53178",
-  "image": "https://www.themealdb.com/images/media/meals/yhi46r1763330279.jpg",
+  "image": "/catalog-images/themealdb-53178.webp",
   "ingredients": [
    {
     "name": "Calamar",
@@ -33130,7 +33130,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53179",
-  "image": "https://www.themealdb.com/images/media/meals/6dpa7m1763331105.jpg",
+  "image": "/catalog-images/themealdb-53179.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -33229,7 +33229,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53180",
-  "image": "https://www.themealdb.com/images/media/meals/u2lhqb1763331899.jpg",
+  "image": "/catalog-images/themealdb-53180.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -33283,7 +33283,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53181",
-  "image": "https://www.themealdb.com/images/media/meals/bpkxtw1763332446.jpg",
+  "image": "/catalog-images/themealdb-53181.webp",
   "ingredients": [
    {
     "name": "Pinto Beans",
@@ -33366,7 +33366,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53182",
-  "image": "https://www.themealdb.com/images/media/meals/c6ghxm1763335584.jpg",
+  "image": "/catalog-images/themealdb-53182.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -33451,7 +33451,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53183",
-  "image": "https://www.themealdb.com/images/media/meals/2wt8721763334199.jpg",
+  "image": "/catalog-images/themealdb-53183.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -33566,7 +33566,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53184",
-  "image": "https://www.themealdb.com/images/media/meals/sl6vqv1763335988.jpg",
+  "image": "/catalog-images/themealdb-53184.webp",
   "ingredients": [
    {
     "name": "Cebolla",
@@ -33643,7 +33643,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53185",
-  "image": "https://www.themealdb.com/images/media/meals/6cskio1763338156.jpg",
+  "image": "/catalog-images/themealdb-53185.webp",
   "ingredients": [
    {
     "name": "Tomates grandes para ensalada",
@@ -33703,7 +33703,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53186",
-  "image": "https://www.themealdb.com/images/media/meals/4mhr3u1763481087.jpg",
+  "image": "/catalog-images/themealdb-53186.webp",
   "ingredients": [
    {
     "name": "Pollo",
@@ -33784,7 +33784,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53187",
-  "image": "https://www.themealdb.com/images/media/meals/d6o4nu1763362422.jpg",
+  "image": "/catalog-images/themealdb-53187.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -33863,7 +33863,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53188",
-  "image": "https://www.themealdb.com/images/media/meals/gtpvwp1763363947.jpg",
+  "image": "/catalog-images/themealdb-53188.webp",
   "ingredients": [
    {
     "name": "Cerdo picado",
@@ -33980,7 +33980,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53189",
-  "image": "https://www.themealdb.com/images/media/meals/0umm891763364625.jpg",
+  "image": "/catalog-images/themealdb-53189.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -34058,7 +34058,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53190",
-  "image": "https://www.themealdb.com/images/media/meals/g33c901763365484.jpg",
+  "image": "/catalog-images/themealdb-53190.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -34127,7 +34127,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53191",
-  "image": "https://www.themealdb.com/images/media/meals/rg9ze01763479093.jpg",
+  "image": "/catalog-images/themealdb-53191.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz",
@@ -34227,7 +34227,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53192",
-  "image": "https://www.themealdb.com/images/media/meals/0dhtwr1763371444.jpg",
+  "image": "/catalog-images/themealdb-53192.webp",
   "ingredients": [
    {
     "name": "Leche de coco",
@@ -34360,7 +34360,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53193",
-  "image": "https://www.themealdb.com/images/media/meals/2wx8cm1763373419.jpg",
+  "image": "/catalog-images/themealdb-53193.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz planos",
@@ -34450,7 +34450,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53194",
-  "image": "https://www.themealdb.com/images/media/meals/l50vz41763422681.jpg",
+  "image": "/catalog-images/themealdb-53194.webp",
   "ingredients": [
    {
     "name": "Cebolla",
@@ -34555,7 +34555,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53195",
-  "image": "https://www.themealdb.com/images/media/meals/118oj61763423896.jpg",
+  "image": "/catalog-images/themealdb-53195.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -34640,7 +34640,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53196",
-  "image": "https://www.themealdb.com/images/media/meals/9c5nlx1763424766.jpg",
+  "image": "/catalog-images/themealdb-53196.webp",
   "ingredients": [
    {
     "name": "Caldo de pollo",
@@ -34716,7 +34716,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53197",
-  "image": "https://www.themealdb.com/images/media/meals/snmtd61763426568.jpg",
+  "image": "/catalog-images/themealdb-53197.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -34807,7 +34807,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53198",
-  "image": "https://www.themealdb.com/images/media/meals/hblwvg1763478203.jpg",
+  "image": "/catalog-images/themealdb-53198.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -34897,7 +34897,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53199",
-  "image": "https://www.themealdb.com/images/media/meals/kyuxew1763479470.jpg",
+  "image": "/catalog-images/themealdb-53199.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -34950,7 +34950,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53200",
-  "image": "https://www.themealdb.com/images/media/meals/96lt871763480970.jpg",
+  "image": "/catalog-images/themealdb-53200.webp",
   "ingredients": [
    {
     "name": "Langostinos tigre",
@@ -35061,7 +35061,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53201",
-  "image": "https://www.themealdb.com/images/media/meals/el64dy1763483009.jpg",
+  "image": "/catalog-images/themealdb-53201.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -35137,7 +35137,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53202",
-  "image": "https://www.themealdb.com/images/media/meals/yx8j1i1763484612.jpg",
+  "image": "/catalog-images/themealdb-53202.webp",
   "ingredients": [
    {
     "name": "Trucha",
@@ -35200,7 +35200,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53203",
-  "image": "https://www.themealdb.com/images/media/meals/6g3rso1763486069.jpg",
+  "image": "/catalog-images/themealdb-53203.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz",
@@ -35311,7 +35311,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53204",
-  "image": "https://www.themealdb.com/images/media/meals/prjve31763486864.jpg",
+  "image": "/catalog-images/themealdb-53204.webp",
   "ingredients": [
    {
     "name": "Pechugas de pollo",
@@ -35376,7 +35376,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53205",
-  "image": "https://www.themealdb.com/images/media/meals/qqlwv91763501559.jpg",
+  "image": "/catalog-images/themealdb-53205.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -35447,7 +35447,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53206",
-  "image": "https://www.themealdb.com/images/media/meals/6s3i3p1763488540.jpg",
+  "image": "/catalog-images/themealdb-53206.webp",
   "ingredients": [
    {
     "name": "Pechuga de pollo",
@@ -35532,7 +35532,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53207",
-  "image": "https://www.themealdb.com/images/media/meals/ol2xxt1763582263.jpg",
+  "image": "/catalog-images/themealdb-53207.webp",
   "ingredients": [
    {
     "name": "Caldo de pollo",
@@ -35629,7 +35629,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53208",
-  "image": "https://www.themealdb.com/images/media/meals/4k8nzy1763583384.jpg",
+  "image": "/catalog-images/themealdb-53208.webp",
   "ingredients": [
    {
     "name": "Pasta de curry rojo tailandés",
@@ -35722,7 +35722,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53209",
-  "image": "https://www.themealdb.com/images/media/meals/568t931763584227.jpg",
+  "image": "/catalog-images/themealdb-53209.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz",
@@ -35808,7 +35808,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53210",
-  "image": "https://www.themealdb.com/images/media/meals/1brbso1763585098.jpg",
+  "image": "/catalog-images/themealdb-53210.webp",
   "ingredients": [
    {
     "name": "Calabaza",
@@ -35892,7 +35892,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53211",
-  "image": "https://www.themealdb.com/images/media/meals/ntafxw1763586291.jpg",
+  "image": "/catalog-images/themealdb-53211.webp",
   "ingredients": [
    {
     "name": "Jengibre",
@@ -35987,7 +35987,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53212",
-  "image": "https://www.themealdb.com/images/media/meals/ittake1763586925.jpg",
+  "image": "/catalog-images/themealdb-53212.webp",
   "ingredients": [
    {
     "name": "Salsa de chile dulce",
@@ -36045,7 +36045,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53213",
-  "image": "https://www.themealdb.com/images/media/meals/a2ec961763587756.jpg",
+  "image": "/catalog-images/themealdb-53213.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz integral",
@@ -36127,7 +36127,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53214",
-  "image": "https://www.themealdb.com/images/media/meals/7kb44y1763589084.jpg",
+  "image": "/catalog-images/themealdb-53214.webp",
   "ingredients": [
    {
     "name": "Aceite de girasol",
@@ -36229,7 +36229,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53215",
-  "image": "https://www.themealdb.com/images/media/meals/crd1jz1763592990.jpg",
+  "image": "/catalog-images/themealdb-53215.webp",
   "ingredients": [
    {
     "name": "Tomate",
@@ -36299,7 +36299,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53216",
-  "image": "https://www.themealdb.com/images/media/meals/76nffj1763593933.jpg",
+  "image": "/catalog-images/themealdb-53216.webp",
   "ingredients": [
    {
     "name": "Knafeh",
@@ -36399,7 +36399,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53217",
-  "image": "https://www.themealdb.com/images/media/meals/swo87v1763595282.jpg",
+  "image": "/catalog-images/themealdb-53217.webp",
   "ingredients": [
    {
     "name": "Chuck Roast",
@@ -36502,7 +36502,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53218",
-  "image": "https://www.themealdb.com/images/media/meals/hcg6l91763596970.jpg",
+  "image": "/catalog-images/themealdb-53218.webp",
   "ingredients": [
    {
     "name": "Pechuga de pollo",
@@ -36610,7 +36610,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53219",
-  "image": "https://www.themealdb.com/images/media/meals/wpkfin1763597958.jpg",
+  "image": "/catalog-images/themealdb-53219.webp",
   "ingredients": [
    {
     "name": "Huevo",
@@ -36706,7 +36706,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53220",
-  "image": "https://www.themealdb.com/images/media/meals/utqnjv1763598650.jpg",
+  "image": "/catalog-images/themealdb-53220.webp",
   "ingredients": [
    {
     "name": "Pollo",
@@ -36798,7 +36798,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53221",
-  "image": "https://www.themealdb.com/images/media/meals/35kejr1763599712.jpg",
+  "image": "/catalog-images/themealdb-53221.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -36875,7 +36875,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53222",
-  "image": "https://www.themealdb.com/images/media/meals/eo0yfb1763600916.jpg",
+  "image": "/catalog-images/themealdb-53222.webp",
   "ingredients": [
    {
     "name": "Cebolla roja",
@@ -36967,7 +36967,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53223",
-  "image": "https://www.themealdb.com/images/media/meals/i5o2b61763739053.jpg",
+  "image": "/catalog-images/themealdb-53223.webp",
   "ingredients": [
    {
     "name": "Relleno de frutas especiadas",
@@ -37079,7 +37079,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53224",
-  "image": "https://www.themealdb.com/images/media/meals/yh3sg71763741307.jpg",
+  "image": "/catalog-images/themealdb-53224.webp",
   "ingredients": [
    {
     "name": "Chocolate blanco",
@@ -37193,7 +37193,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53225",
-  "image": "https://www.themealdb.com/images/media/meals/30s7vf1763741844.jpg",
+  "image": "/catalog-images/themealdb-53225.webp",
   "ingredients": [
    {
     "name": "Huevo",
@@ -37258,7 +37258,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53226",
-  "image": "https://www.themealdb.com/images/media/meals/i8l2fu1763742525.jpg",
+  "image": "/catalog-images/themealdb-53226.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -37329,7 +37329,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53227",
-  "image": "https://www.themealdb.com/images/media/meals/sfahy01763752319.jpg",
+  "image": "/catalog-images/themealdb-53227.webp",
   "ingredients": [
    {
     "name": "Repollo blanco",
@@ -37437,7 +37437,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53228",
-  "image": "https://www.themealdb.com/images/media/meals/p02vq41763754350.jpg",
+  "image": "/catalog-images/themealdb-53228.webp",
   "ingredients": [
    {
     "name": "Azúcar refinado dorado",
@@ -37513,7 +37513,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53229",
-  "image": "https://www.themealdb.com/images/media/meals/st9shl1763755808.jpg",
+  "image": "/catalog-images/themealdb-53229.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz integral",
@@ -37608,7 +37608,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53230",
-  "image": "https://www.themealdb.com/images/media/meals/xnv4wf1763756529.jpg",
+  "image": "/catalog-images/themealdb-53230.webp",
   "ingredients": [
    {
     "name": "Harina de maíz",
@@ -37691,7 +37691,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53231",
-  "image": "https://www.themealdb.com/images/media/meals/7xte3u1763757761.jpg",
+  "image": "/catalog-images/themealdb-53231.webp",
   "ingredients": [
    {
     "name": "Aceite de cacahuete",
@@ -37810,7 +37810,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53232",
-  "image": "https://www.themealdb.com/images/media/meals/pk8wtn1763758591.jpg",
+  "image": "/catalog-images/themealdb-53232.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz",
@@ -37905,7 +37905,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53233",
-  "image": "https://www.themealdb.com/images/media/meals/yxiilf1763759428.jpg",
+  "image": "/catalog-images/themealdb-53233.webp",
   "ingredients": [
    {
     "name": "Harina de maíz",
@@ -38006,7 +38006,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53234",
-  "image": "https://www.themealdb.com/images/media/meals/ikizdm1763760862.jpg",
+  "image": "/catalog-images/themealdb-53234.webp",
   "ingredients": [
    {
     "name": "Caldo de pollo",
@@ -38086,7 +38086,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53235",
-  "image": "https://www.themealdb.com/images/media/meals/4mzt101763761546.jpg",
+  "image": "/catalog-images/themealdb-53235.webp",
   "ingredients": [
    {
     "name": "Aceite de cacahuete",
@@ -38171,7 +38171,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53236",
-  "image": "https://www.themealdb.com/images/media/meals/4uje7l1763762276.jpg",
+  "image": "/catalog-images/themealdb-53236.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -38255,7 +38255,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53237",
-  "image": "https://www.themealdb.com/images/media/meals/g7jomp1763763994.jpg",
+  "image": "/catalog-images/themealdb-53237.webp",
   "ingredients": [
    {
     "name": "Azúcar refinado dorado",
@@ -38377,7 +38377,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53238",
-  "image": "https://www.themealdb.com/images/media/meals/pbzcrx1763765096.jpg",
+  "image": "/catalog-images/themealdb-53238.webp",
   "ingredients": [
    {
     "name": "Caldo de ternera",
@@ -38494,7 +38494,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53239",
-  "image": "https://www.themealdb.com/images/media/meals/4xcfai1763765676.jpg",
+  "image": "/catalog-images/themealdb-53239.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz",
@@ -38565,7 +38565,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53240",
-  "image": "https://www.themealdb.com/images/media/meals/minfsc1763766806.jpg",
+  "image": "/catalog-images/themealdb-53240.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -38645,7 +38645,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53241",
-  "image": "https://www.themealdb.com/images/media/meals/f698g91763768731.jpg",
+  "image": "/catalog-images/themealdb-53241.webp",
   "ingredients": [
    {
     "name": "Tortitas de harina de arroz",
@@ -38741,7 +38741,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53242",
-  "image": "https://www.themealdb.com/images/media/meals/tzsy461763769901.jpg",
+  "image": "/catalog-images/themealdb-53242.webp",
   "ingredients": [
    {
     "name": "Azúcar",
@@ -38823,7 +38823,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53243",
-  "image": "https://www.themealdb.com/images/media/meals/9r2xrg1763771238.jpg",
+  "image": "/catalog-images/themealdb-53243.webp",
   "ingredients": [
    {
     "name": "Lima",
@@ -38911,7 +38911,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53244",
-  "image": "https://www.themealdb.com/images/media/meals/0iryz91763778419.jpg",
+  "image": "/catalog-images/themealdb-53244.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz",
@@ -39016,7 +39016,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53245",
-  "image": "https://www.themealdb.com/images/media/meals/zry07j1763779321.jpg",
+  "image": "/catalog-images/themealdb-53245.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz",
@@ -39113,7 +39113,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53246",
-  "image": "https://www.themealdb.com/images/media/meals/dbazbg1763779999.jpg",
+  "image": "/catalog-images/themealdb-53246.webp",
   "ingredients": [
    {
     "name": "Zanahorias",
@@ -39192,7 +39192,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53247",
-  "image": "https://www.themealdb.com/images/media/meals/tqd7s21763780609.jpg",
+  "image": "/catalog-images/themealdb-53247.webp",
   "ingredients": [
    {
     "name": "Filetes de lubina",
@@ -39264,7 +39264,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53248",
-  "image": "https://www.themealdb.com/images/media/meals/prrirc1763781360.jpg",
+  "image": "/catalog-images/themealdb-53248.webp",
   "ingredients": [
    {
     "name": "Fideos de arroz",
@@ -39328,7 +39328,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53249",
-  "image": "https://www.themealdb.com/images/media/meals/1wj8w31763781990.jpg",
+  "image": "/catalog-images/themealdb-53249.webp",
   "ingredients": [
    {
     "name": "Baguette",
@@ -39418,7 +39418,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53250",
-  "image": "https://www.themealdb.com/images/media/meals/sonirb1763782831.jpg",
+  "image": "/catalog-images/themealdb-53250.webp",
   "ingredients": [
    {
     "name": "Raw Vegetables",
@@ -39493,7 +39493,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53251",
-  "image": "https://www.themealdb.com/images/media/meals/tqd3ac1763786065.jpg",
+  "image": "/catalog-images/themealdb-53251.webp",
   "ingredients": [
    {
     "name": "Harina de fuerza",
@@ -39602,7 +39602,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53252",
-  "image": "https://www.themealdb.com/images/media/meals/xw1ruy1763786501.jpg",
+  "image": "/catalog-images/themealdb-53252.webp",
   "ingredients": [
    {
     "name": "Arroz",
@@ -39660,7 +39660,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53253",
-  "image": "https://www.themealdb.com/images/media/meals/ampz9v1763787134.jpg",
+  "image": "/catalog-images/themealdb-53253.webp",
   "ingredients": [
    {
     "name": "Berenjena",
@@ -39763,7 +39763,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53254",
-  "image": "https://www.themealdb.com/images/media/meals/pb6mj11763788331.jpg",
+  "image": "/catalog-images/themealdb-53254.webp",
   "ingredients": [
    {
     "name": "Tomate",
@@ -39860,7 +39860,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53255",
-  "image": "https://www.themealdb.com/images/media/meals/ctw3ba1763788978.jpg",
+  "image": "/catalog-images/themealdb-53255.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -39957,7 +39957,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53256",
-  "image": "https://www.themealdb.com/images/media/meals/16zbeu1763789342.jpg",
+  "image": "/catalog-images/themealdb-53256.webp",
   "ingredients": [
    {
     "name": "Yogur natural",
@@ -40021,7 +40021,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53257",
-  "image": "https://www.themealdb.com/images/media/meals/lgmnff1763789847.jpg",
+  "image": "/catalog-images/themealdb-53257.webp",
   "ingredients": [
    {
     "name": "Cordero",
@@ -40106,7 +40106,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53258",
-  "image": "https://www.themealdb.com/images/media/meals/jyylmo1763790808.jpg",
+  "image": "/catalog-images/themealdb-53258.webp",
   "ingredients": [
    {
     "name": "Pierna de cordero",
@@ -40193,7 +40193,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53259",
-  "image": "https://www.themealdb.com/images/media/meals/8c8m4q1763791156.jpg",
+  "image": "/catalog-images/themealdb-53259.webp",
   "ingredients": [
    {
     "name": "Berenjena",
@@ -40247,7 +40247,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53260",
-  "image": "https://www.themealdb.com/images/media/meals/gr4lo51763791826.jpg",
+  "image": "/catalog-images/themealdb-53260.webp",
   "ingredients": [
    {
     "name": "Pierna de cordero",
@@ -40320,7 +40320,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53261",
-  "image": "https://www.themealdb.com/images/media/meals/4hzyvq1763792564.jpg",
+  "image": "/catalog-images/themealdb-53261.webp",
   "ingredients": [
    {
     "name": "Alitas de pollo",
@@ -40379,7 +40379,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53262",
-  "image": "https://www.themealdb.com/images/media/meals/04axct1763793018.jpg",
+  "image": "/catalog-images/themealdb-53262.webp",
   "ingredients": [
    {
     "name": "Pimiento romano",
@@ -40435,7 +40435,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53263",
-  "image": "https://www.themealdb.com/images/media/meals/cr2kyr1763793839.jpg",
+  "image": "/catalog-images/themealdb-53263.webp",
   "ingredients": [
    {
     "name": "Piñones",
@@ -40510,7 +40510,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53264",
-  "image": "https://www.themealdb.com/images/media/meals/3um6il1763794322.jpg",
+  "image": "/catalog-images/themealdb-53264.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -40580,7 +40580,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53265",
-  "image": "https://www.themealdb.com/images/media/meals/8xuvhj1763794991.jpg",
+  "image": "/catalog-images/themealdb-53265.webp",
   "ingredients": [
    {
     "name": "Ajo",
@@ -40646,7 +40646,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53266",
-  "image": "https://www.themealdb.com/images/media/meals/u5e9qq1763795441.jpg",
+  "image": "/catalog-images/themealdb-53266.webp",
   "ingredients": [
    {
     "name": "Aceite de girasol",
@@ -40716,7 +40716,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53267",
-  "image": "https://www.themealdb.com/images/media/meals/02s6gc1763799560.jpg",
+  "image": "/catalog-images/themealdb-53267.webp",
   "ingredients": [
    {
     "name": "Berenjena",
@@ -40784,7 +40784,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53268",
-  "image": "https://www.themealdb.com/images/media/meals/ro8mzj1763800655.jpg",
+  "image": "/catalog-images/themealdb-53268.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -40877,7 +40877,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53269",
-  "image": "https://www.themealdb.com/images/media/meals/gpon5u1763801180.jpg",
+  "image": "/catalog-images/themealdb-53269.webp",
   "ingredients": [
    {
     "name": "Garbanzos",
@@ -40932,7 +40932,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53270",
-  "image": "https://www.themealdb.com/images/media/meals/0p7l6b1763813981.jpg",
+  "image": "/catalog-images/themealdb-53270.webp",
   "ingredients": [
    {
     "name": "Pierna de cordero",
@@ -41007,7 +41007,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53271",
-  "image": "https://www.themealdb.com/images/media/meals/towo9c1763814590.jpg",
+  "image": "/catalog-images/themealdb-53271.webp",
   "ingredients": [
    {
     "name": "Harina con levadura",
@@ -41085,7 +41085,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53272",
-  "image": "https://www.themealdb.com/images/media/meals/8825lo1763815264.jpg",
+  "image": "/catalog-images/themealdb-53272.webp",
   "ingredients": [
    {
     "name": "Harina integral de fuerza",
@@ -41141,7 +41141,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53273",
-  "image": "https://www.themealdb.com/images/media/meals/iydbwy1763816111.jpg",
+  "image": "/catalog-images/themealdb-53273.webp",
   "ingredients": [
    {
     "name": "Berenjena",
@@ -41228,7 +41228,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53274",
-  "image": "https://www.themealdb.com/images/media/meals/yoj48r1763817100.jpg",
+  "image": "/catalog-images/themealdb-53274.webp",
   "ingredients": [
    {
     "name": "Berenjena",
@@ -41306,7 +41306,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53275",
-  "image": "https://www.themealdb.com/images/media/meals/z458v91763817681.jpg",
+  "image": "/catalog-images/themealdb-53275.webp",
   "ingredients": [
    {
     "name": "Boniatos",
@@ -41376,7 +41376,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53276",
-  "image": "https://www.themealdb.com/images/media/meals/p277uc1764109195.jpg",
+  "image": "/catalog-images/themealdb-53276.webp",
   "ingredients": [
    {
     "name": "Mascarpone",
@@ -41448,7 +41448,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53277",
-  "image": "https://www.themealdb.com/images/media/meals/72fgzj1764109947.jpg",
+  "image": "/catalog-images/themealdb-53277.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -41540,7 +41540,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53278",
-  "image": "https://www.themealdb.com/images/media/meals/zub3s91764110535.jpg",
+  "image": "/catalog-images/themealdb-53278.webp",
   "ingredients": [
    {
     "name": "Berenjena",
@@ -41617,7 +41617,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53279",
-  "image": "https://www.themealdb.com/images/media/meals/ytme8t1764111401.jpg",
+  "image": "/catalog-images/themealdb-53279.webp",
   "ingredients": [
    {
     "name": "Azúcar",
@@ -41723,7 +41723,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53280",
-  "image": "https://www.themealdb.com/images/media/meals/nlxald1764112200.jpg",
+  "image": "/catalog-images/themealdb-53280.webp",
   "ingredients": [
    {
     "name": "Agua",
@@ -41802,7 +41802,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53281",
-  "image": "https://www.themealdb.com/images/media/meals/8rfd4q1764112993.jpg",
+  "image": "/catalog-images/themealdb-53281.webp",
   "ingredients": [
    {
     "name": "Ternera picada",
@@ -41873,7 +41873,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53282",
-  "image": "https://www.themealdb.com/images/media/meals/o2cd4r1764113576.jpg",
+  "image": "/catalog-images/themealdb-53282.webp",
   "ingredients": [
    {
     "name": "Agua",
@@ -41959,7 +41959,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53283",
-  "image": "https://www.themealdb.com/images/media/meals/q8pu1k1764114334.jpg",
+  "image": "/catalog-images/themealdb-53283.webp",
   "ingredients": [
    {
     "name": "Ajo",
@@ -42050,7 +42050,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53284",
-  "image": "https://www.themealdb.com/images/media/meals/se5vhk1764114880.jpg",
+  "image": "/catalog-images/themealdb-53284.webp",
   "ingredients": [
    {
     "name": "Pimiento rojo",
@@ -42137,7 +42137,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53285",
-  "image": "https://www.themealdb.com/images/media/meals/ne5wzp1764115568.jpg",
+  "image": "/catalog-images/themealdb-53285.webp",
   "ingredients": [
    {
     "name": "Azúcar",
@@ -42262,7 +42262,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53286",
-  "image": "https://www.themealdb.com/images/media/meals/5u37fy1764116774.jpg",
+  "image": "/catalog-images/themealdb-53286.webp",
   "ingredients": [
    {
     "name": "Harina de sémola",
@@ -42361,7 +42361,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53287",
-  "image": "https://www.themealdb.com/images/media/meals/d8bfyg1764117503.jpg",
+  "image": "/catalog-images/themealdb-53287.webp",
   "ingredients": [
    {
     "name": "Cebolla",
@@ -42485,7 +42485,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53288",
-  "image": "https://www.themealdb.com/images/media/meals/tbj1bs1764118062.jpg",
+  "image": "/catalog-images/themealdb-53288.webp",
   "ingredients": [
    {
     "name": "Pimiento verde",
@@ -42551,7 +42551,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53289",
-  "image": "https://www.themealdb.com/images/media/meals/p9tebp1764118792.jpg",
+  "image": "/catalog-images/themealdb-53289.webp",
   "ingredients": [
    {
     "name": "Freekeh",
@@ -42672,7 +42672,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53290",
-  "image": "https://www.themealdb.com/images/media/meals/oal8x31764119345.jpg",
+  "image": "/catalog-images/themealdb-53290.webp",
   "ingredients": [
    {
     "name": "Huevo",
@@ -42742,7 +42742,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53291",
-  "image": "https://www.themealdb.com/images/media/meals/0h1b7m1764120235.jpg",
+  "image": "/catalog-images/themealdb-53291.webp",
   "ingredients": [
    {
     "name": "Almendras",
@@ -42842,7 +42842,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53292",
-  "image": "https://www.themealdb.com/images/media/meals/kwmdk41764120884.jpg",
+  "image": "/catalog-images/themealdb-53292.webp",
   "ingredients": [
    {
     "name": "Mantequilla sin sal",
@@ -42943,7 +42943,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53293",
-  "image": "https://www.themealdb.com/images/media/meals/xvgpng1764121726.jpg",
+  "image": "/catalog-images/themealdb-53293.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -43041,7 +43041,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53294",
-  "image": "https://www.themealdb.com/images/media/meals/72lmpt1764122511.jpg",
+  "image": "/catalog-images/themealdb-53294.webp",
   "ingredients": [
    {
     "name": "Baguette",
@@ -43145,7 +43145,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53295",
-  "image": "https://www.themealdb.com/images/media/meals/e8ihjp1764123021.jpg",
+  "image": "/catalog-images/themealdb-53295.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -43233,7 +43233,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53296",
-  "image": "https://www.themealdb.com/images/media/meals/ckbx1h1764123606.jpg",
+  "image": "/catalog-images/themealdb-53296.webp",
   "ingredients": [
    {
     "name": "Aceite de girasol",
@@ -43340,7 +43340,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53297",
-  "image": "https://www.themealdb.com/images/media/meals/fqpqml1764359125.jpg",
+  "image": "/catalog-images/themealdb-53297.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -43418,7 +43418,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53298",
-  "image": "https://www.themealdb.com/images/media/meals/x6jqog1764359857.jpg",
+  "image": "/catalog-images/themealdb-53298.webp",
   "ingredients": [
    {
     "name": "Levadura",
@@ -43543,7 +43543,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53299",
-  "image": "https://www.themealdb.com/images/media/meals/vvn5f71764360273.jpg",
+  "image": "/catalog-images/themealdb-53299.webp",
   "ingredients": [
    {
     "name": "Panecillos",
@@ -43622,7 +43622,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53300",
-  "image": "https://www.themealdb.com/images/media/meals/fl4brj1764361323.jpg",
+  "image": "/catalog-images/themealdb-53300.webp",
   "ingredients": [
    {
     "name": "Repollo blanco",
@@ -43734,7 +43734,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53301",
-  "image": "https://www.themealdb.com/images/media/meals/cyuhwp1764362103.jpg",
+  "image": "/catalog-images/themealdb-53301.webp",
   "ingredients": [
    {
     "name": "Manteca de cerdo",
@@ -43826,7 +43826,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53302",
-  "image": "https://www.themealdb.com/images/media/meals/w36ets1764362474.jpg",
+  "image": "/catalog-images/themealdb-53302.webp",
   "ingredients": [
    {
     "name": "Ajo",
@@ -43894,7 +43894,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53303",
-  "image": "https://www.themealdb.com/images/media/meals/v5jrnn1764362830.jpg",
+  "image": "/catalog-images/themealdb-53303.webp",
   "ingredients": [
    {
     "name": "Hojas de gelatina",
@@ -43951,7 +43951,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53304",
-  "image": "https://www.themealdb.com/images/media/meals/tzt3it1764363293.jpg",
+  "image": "/catalog-images/themealdb-53304.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -44027,7 +44027,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53305",
-  "image": "https://www.themealdb.com/images/media/meals/z267f71764364072.jpg",
+  "image": "/catalog-images/themealdb-53305.webp",
   "ingredients": [
    {
     "name": "Hojas de repollo",
@@ -44115,7 +44115,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53306",
-  "image": "https://www.themealdb.com/images/media/meals/om5hsl1764364721.jpg",
+  "image": "/catalog-images/themealdb-53306.webp",
   "ingredients": [
    {
     "name": "Costillas de cerdo",
@@ -44223,7 +44223,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53307",
-  "image": "https://www.themealdb.com/images/media/meals/ra2k8a1764365055.jpg",
+  "image": "/catalog-images/themealdb-53307.webp",
   "ingredients": [
    {
     "name": "Remolacha",
@@ -44281,7 +44281,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53308",
-  "image": "https://www.themealdb.com/images/media/meals/lmc6r51764365554.jpg",
+  "image": "/catalog-images/themealdb-53308.webp",
   "ingredients": [
    {
     "name": "Centeno",
@@ -44345,7 +44345,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53309",
-  "image": "https://www.themealdb.com/images/media/meals/ei21r61764365935.jpg",
+  "image": "/catalog-images/themealdb-53309.webp",
   "ingredients": [
    {
     "name": "Pepino",
@@ -44408,7 +44408,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53310",
-  "image": "https://www.themealdb.com/images/media/meals/fm01ky1764366365.jpg",
+  "image": "/catalog-images/themealdb-53310.webp",
   "ingredients": [
    {
     "name": "Harina de fuerza",
@@ -44474,7 +44474,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53311",
-  "image": "https://www.themealdb.com/images/media/meals/804v1j1764367088.jpg",
+  "image": "/catalog-images/themealdb-53311.webp",
   "ingredients": [
    {
     "name": "Morcillo de ternera",
@@ -44589,7 +44589,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53312",
-  "image": "https://www.themealdb.com/images/media/meals/e2g2r21764367568.jpg",
+  "image": "/catalog-images/themealdb-53312.webp",
   "ingredients": [
    {
     "name": "Mayonesa",
@@ -44669,7 +44669,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53313",
-  "image": "https://www.themealdb.com/images/media/meals/qwicc91764368097.jpg",
+  "image": "/catalog-images/themealdb-53313.webp",
   "ingredients": [
    {
     "name": "Aceite de colza",
@@ -44761,7 +44761,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53314",
-  "image": "https://www.themealdb.com/images/media/meals/gqlxgc1764368767.jpg",
+  "image": "/catalog-images/themealdb-53314.webp",
   "ingredients": [
    {
     "name": "Aceite de girasol",
@@ -44866,7 +44866,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53315",
-  "image": "https://www.themealdb.com/images/media/meals/s1jxzl1764369317.jpg",
+  "image": "/catalog-images/themealdb-53315.webp",
   "ingredients": [
    {
     "name": "Lombarda",
@@ -44948,7 +44948,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53316",
-  "image": "https://www.themealdb.com/images/media/meals/xlqqhw1764369924.jpg",
+  "image": "/catalog-images/themealdb-53316.webp",
   "ingredients": [
    {
     "name": "Remolacha",
@@ -45036,7 +45036,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53317",
-  "image": "https://www.themealdb.com/images/media/meals/dxpc7j1764370714.jpg",
+  "image": "/catalog-images/themealdb-53317.webp",
   "ingredients": [
    {
     "name": "Manteca de cerdo",
@@ -45157,7 +45157,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53318",
-  "image": "https://www.themealdb.com/images/media/meals/okl9cm1764371087.jpg",
+  "image": "/catalog-images/themealdb-53318.webp",
   "ingredients": [
    {
     "name": "Queso cheddar",
@@ -45235,7 +45235,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53319",
-  "image": "https://www.themealdb.com/images/media/meals/j80gmw1764372176.jpg",
+  "image": "/catalog-images/themealdb-53319.webp",
   "ingredients": [
    {
     "name": "Leche",
@@ -45369,7 +45369,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53320",
-  "image": "https://www.themealdb.com/images/media/meals/k9o0xr1764373018.jpg",
+  "image": "/catalog-images/themealdb-53320.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -45467,7 +45467,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53321",
-  "image": "https://www.themealdb.com/images/media/meals/3wnyvh1764373818.jpg",
+  "image": "/catalog-images/themealdb-53321.webp",
   "ingredients": [
    {
     "name": "Dulce de leche",
@@ -45558,7 +45558,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53322",
-  "image": "https://www.themealdb.com/images/media/meals/0s80wo1764374393.jpg",
+  "image": "/catalog-images/themealdb-53322.webp",
   "ingredients": [
    {
     "name": "Azúcar",
@@ -45624,7 +45624,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53323",
-  "image": "https://www.themealdb.com/images/media/meals/wii0591764375062.jpg",
+  "image": "/catalog-images/themealdb-53323.webp",
   "ingredients": [
    {
     "name": "Huevo",
@@ -45724,7 +45724,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53324",
-  "image": "https://www.themealdb.com/images/media/meals/u9ezi21764375474.jpg",
+  "image": "/catalog-images/themealdb-53324.webp",
   "ingredients": [
    {
     "name": "Leche condensada",
@@ -45811,7 +45811,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53325",
-  "image": "https://www.themealdb.com/images/media/meals/3hcy191764376285.jpg",
+  "image": "/catalog-images/themealdb-53325.webp",
   "ingredients": [
    {
     "name": "Harina de maíz",
@@ -45875,7 +45875,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53326",
-  "image": "https://www.themealdb.com/images/media/meals/8859m71764377470.jpg",
+  "image": "/catalog-images/themealdb-53326.webp",
   "ingredients": [
    {
     "name": "Hind Shank",
@@ -45991,7 +45991,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53327",
-  "image": "https://www.themealdb.com/images/media/meals/z2sw3o1764378271.jpg",
+  "image": "/catalog-images/themealdb-53327.webp",
   "ingredients": [
    {
     "name": "Pechugas de pollo",
@@ -46095,7 +46095,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53328",
-  "image": "https://www.themealdb.com/images/media/meals/mq27gf1764436795.jpg",
+  "image": "/catalog-images/themealdb-53328.webp",
   "ingredients": [
    {
     "name": "Skirty Steak",
@@ -46204,7 +46204,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53329",
-  "image": "https://www.themealdb.com/images/media/meals/jgl9qq1764437635.jpg",
+  "image": "/catalog-images/themealdb-53329.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -46297,7 +46297,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53330",
-  "image": "https://www.themealdb.com/images/media/meals/lrfdwz1764438393.jpg",
+  "image": "/catalog-images/themealdb-53330.webp",
   "ingredients": [
    {
     "name": "Casabe",
@@ -46367,7 +46367,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53331",
-  "image": "https://www.themealdb.com/images/media/meals/c400ok1764439058.jpg",
+  "image": "/catalog-images/themealdb-53331.webp",
   "ingredients": [
    {
     "name": "Huevo",
@@ -46446,7 +46446,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53332",
-  "image": "https://www.themealdb.com/images/media/meals/zjtfp31764440795.jpg",
+  "image": "/catalog-images/themealdb-53332.webp",
   "ingredients": [
    {
     "name": "Ternera picada",
@@ -46538,7 +46538,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53333",
-  "image": "https://www.themealdb.com/images/media/meals/gkcdpl1764441325.jpg",
+  "image": "/catalog-images/themealdb-53333.webp",
   "ingredients": [
    {
     "name": "Unflavoured Gelatin",
@@ -46598,7 +46598,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53334",
-  "image": "https://www.themealdb.com/images/media/meals/13fg4j1764441982.jpg",
+  "image": "/catalog-images/themealdb-53334.webp",
   "ingredients": [
    {
     "name": "Arepas de maíz con queso mozzarella",
@@ -46669,7 +46669,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53335",
-  "image": "https://www.themealdb.com/images/media/meals/z1tfnw1764443171.jpg",
+  "image": "/catalog-images/themealdb-53335.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -46740,7 +46740,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53336",
-  "image": "https://www.themealdb.com/images/media/meals/9tddhg1764443699.jpg",
+  "image": "/catalog-images/themealdb-53336.webp",
   "ingredients": [
    {
     "name": "Alubias blancas secas",
@@ -46817,7 +46817,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53337",
-  "image": "https://www.themealdb.com/images/media/meals/5xdrkw1764444472.jpg",
+  "image": "/catalog-images/themealdb-53337.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -46918,7 +46918,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53338",
-  "image": "https://www.themealdb.com/images/media/meals/u4scbo1764446514.jpg",
+  "image": "/catalog-images/themealdb-53338.webp",
   "ingredients": [
    {
     "name": "Dátiles deshuesados",
@@ -46993,7 +46993,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53339",
-  "image": "https://www.themealdb.com/images/media/meals/sktequ1764447186.jpg",
+  "image": "/catalog-images/themealdb-53339.webp",
   "ingredients": [
    {
     "name": "Huevo",
@@ -47086,7 +47086,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53340",
-  "image": "https://www.themealdb.com/images/media/meals/xihv0c1764447887.jpg",
+  "image": "/catalog-images/themealdb-53340.webp",
   "ingredients": [
    {
     "name": "Patatas nuevas",
@@ -47171,7 +47171,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53341",
-  "image": "https://www.themealdb.com/images/media/meals/6ht8141764786479.jpg",
+  "image": "/catalog-images/themealdb-53341.webp",
   "ingredients": [
    {
     "name": "Migas de galleta graham",
@@ -47267,7 +47267,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53342",
-  "image": "https://www.themealdb.com/images/media/meals/kzi6p51764787198.jpg",
+  "image": "/catalog-images/themealdb-53342.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -47348,7 +47348,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53343",
-  "image": "https://www.themealdb.com/images/media/meals/0sd7ac1764787957.jpg",
+  "image": "/catalog-images/themealdb-53343.webp",
   "ingredients": [
    {
     "name": "Aceite de colza",
@@ -47453,7 +47453,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53344",
-  "image": "https://www.themealdb.com/images/media/meals/xj9sa81764788866.jpg",
+  "image": "/catalog-images/themealdb-53344.webp",
   "ingredients": [
    {
     "name": "Boniatos",
@@ -47558,7 +47558,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53345",
-  "image": "https://www.themealdb.com/images/media/meals/o5fuq51764789643.jpg",
+  "image": "/catalog-images/themealdb-53345.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -47662,7 +47662,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53346",
-  "image": "https://www.themealdb.com/images/media/meals/1xscby1764790242.jpg",
+  "image": "/catalog-images/themealdb-53346.webp",
   "ingredients": [
    {
     "name": "Nata para montar",
@@ -47711,7 +47711,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53347",
-  "image": "https://www.themealdb.com/images/media/meals/s9qyzd1764790772.jpg",
+  "image": "/catalog-images/themealdb-53347.webp",
   "ingredients": [
    {
     "name": "Ron oscuro",
@@ -47785,7 +47785,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53348",
-  "image": "https://www.themealdb.com/images/media/meals/08c5f41764791918.jpg",
+  "image": "/catalog-images/themealdb-53348.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -47897,7 +47897,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53349",
-  "image": "https://www.themealdb.com/images/media/meals/bx07m71764792853.jpg",
+  "image": "/catalog-images/themealdb-53349.webp",
   "ingredients": [
    {
     "name": "Gambas",
@@ -47983,7 +47983,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53350",
-  "image": "https://www.themealdb.com/images/media/meals/kdz63q1764793442.jpg",
+  "image": "/catalog-images/themealdb-53350.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -48067,7 +48067,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53351",
-  "image": "https://www.themealdb.com/images/media/meals/ul2uy31764794321.jpg",
+  "image": "/catalog-images/themealdb-53351.webp",
   "ingredients": [
    {
     "name": "Plátano",
@@ -48136,7 +48136,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53352",
-  "image": "https://www.themealdb.com/images/media/meals/11bvtm1764795135.jpg",
+  "image": "/catalog-images/themealdb-53352.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -48232,7 +48232,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53353",
-  "image": "https://www.themealdb.com/images/media/meals/tsdbcq1764795636.jpg",
+  "image": "/catalog-images/themealdb-53353.webp",
   "ingredients": [
    {
     "name": "Agua",
@@ -48290,7 +48290,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53354",
-  "image": "https://www.themealdb.com/images/media/meals/uc9qp11764796575.jpg",
+  "image": "/catalog-images/themealdb-53354.webp",
   "ingredients": [
    {
     "name": "Carne de cabra",
@@ -48393,7 +48393,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53355",
-  "image": "https://www.themealdb.com/images/media/meals/g6xb8m1764875029.jpg",
+  "image": "/catalog-images/themealdb-53355.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -48463,7 +48463,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53356",
-  "image": "https://www.themealdb.com/images/media/meals/dd7t4d1764877271.jpg",
+  "image": "/catalog-images/themealdb-53356.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -48519,7 +48519,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53357",
-  "image": "https://www.themealdb.com/images/media/meals/pkyvrn1764878267.jpg",
+  "image": "/catalog-images/themealdb-53357.webp",
   "ingredients": [
    {
     "name": "Arroz",
@@ -48598,7 +48598,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53358",
-  "image": "https://www.themealdb.com/images/media/meals/er4d081765186828.jpg",
+  "image": "/catalog-images/themealdb-53358.webp",
   "ingredients": [
    {
     "name": "Pollo",
@@ -48707,7 +48707,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53359",
-  "image": "https://www.themealdb.com/images/media/meals/1nalo51765188375.jpg",
+  "image": "/catalog-images/themealdb-53359.webp",
   "ingredients": [
    {
     "name": "Arroz basmati",
@@ -48804,7 +48804,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53360",
-  "image": "https://www.themealdb.com/images/media/meals/z1hz7z1765316430.jpg",
+  "image": "/catalog-images/themealdb-53360.webp",
   "ingredients": [
    {
     "name": "Tamarind Pulp",
@@ -48843,7 +48843,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53361",
-  "image": "https://www.themealdb.com/images/media/meals/73o3vq1765317873.jpg",
+  "image": "/catalog-images/themealdb-53361.webp",
   "ingredients": [
    {
     "name": "Bacalo salado",
@@ -48925,7 +48925,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53362",
-  "image": "https://www.themealdb.com/images/media/meals/n7h5zs1765318909.jpg",
+  "image": "/catalog-images/themealdb-53362.webp",
   "ingredients": [
    {
     "name": "Gambones",
@@ -49025,7 +49025,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53363",
-  "image": "https://www.themealdb.com/images/media/meals/sng9bm1765320170.jpg",
+  "image": "/catalog-images/themealdb-53363.webp",
   "ingredients": [
    {
     "name": "Agua",
@@ -49098,7 +49098,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53364",
-  "image": "https://www.themealdb.com/images/media/meals/paejva1765321314.jpg",
+  "image": "/catalog-images/themealdb-53364.webp",
   "ingredients": [
    {
     "name": "Repollo",
@@ -49192,7 +49192,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53365",
-  "image": "https://www.themealdb.com/images/media/meals/s73ytv1765567838.jpg",
+  "image": "/catalog-images/themealdb-53365.webp",
   "ingredients": [
    {
     "name": "Naranja",
@@ -49331,7 +49331,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53366",
-  "image": "https://www.themealdb.com/images/media/meals/m0p0j81765568742.jpg",
+  "image": "/catalog-images/themealdb-53366.webp",
   "ingredients": [
    {
     "name": "Salsa de soja",
@@ -49440,7 +49440,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53367",
-  "image": "https://www.themealdb.com/images/media/meals/wuyd2h1765655837.jpg",
+  "image": "/catalog-images/themealdb-53367.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -49552,7 +49552,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53368",
-  "image": "https://www.themealdb.com/images/media/meals/f3cxnc1765656994.jpg",
+  "image": "/catalog-images/themealdb-53368.webp",
   "ingredients": [
    {
     "name": "Aceite de sésamo",
@@ -49685,7 +49685,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53369",
-  "image": "https://www.themealdb.com/images/media/meals/j9nray1765657692.jpg",
+  "image": "/catalog-images/themealdb-53369.webp",
   "ingredients": [
    {
     "name": "Silken Tofu",
@@ -49741,7 +49741,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53370",
-  "image": "https://www.themealdb.com/images/media/meals/47y6ii1765658818.jpg",
+  "image": "/catalog-images/themealdb-53370.webp",
   "ingredients": [
    {
     "name": "Caldo de ternera sin sal",
@@ -49865,7 +49865,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53371",
-  "image": "https://www.themealdb.com/images/media/meals/i0610h1765659464.jpg",
+  "image": "/catalog-images/themealdb-53371.webp",
   "ingredients": [
    {
     "name": "Chinese Long Beans",
@@ -49933,7 +49933,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53372",
-  "image": "https://www.themealdb.com/images/media/meals/rwvw8q1765660071.jpg",
+  "image": "/catalog-images/themealdb-53372.webp",
   "ingredients": [
    {
     "name": "Tomates pera",
@@ -50017,7 +50017,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53373",
-  "image": "https://www.themealdb.com/images/media/meals/grhn401765687086.jpg",
+  "image": "/catalog-images/themealdb-53373.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -50123,7 +50123,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53374",
-  "image": "https://www.themealdb.com/images/media/meals/1oz4nb1765687990.jpg",
+  "image": "/catalog-images/themealdb-53374.webp",
   "ingredients": [
    {
     "name": "Berenjenas",
@@ -50234,7 +50234,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53375",
-  "image": "https://www.themealdb.com/images/media/meals/fpl3mv1766433431.jpg",
+  "image": "/catalog-images/themealdb-53375.webp",
   "ingredients": [
    {
     "name": "Maicena",
@@ -50330,7 +50330,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53376",
-  "image": "https://www.themealdb.com/images/media/meals/arzs741766434335.jpg",
+  "image": "/catalog-images/themealdb-53376.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -50437,7 +50437,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53377",
-  "image": "https://www.themealdb.com/images/media/meals/9nh4dl1766435484.jpg",
+  "image": "/catalog-images/themealdb-53377.webp",
   "ingredients": [
    {
     "name": "Gambas",
@@ -50537,7 +50537,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53378",
-  "image": "https://www.themealdb.com/images/media/meals/93iok31766436070.jpg",
+  "image": "/catalog-images/themealdb-53378.webp",
   "ingredients": [
    {
     "name": "Pepino",
@@ -50598,7 +50598,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53379",
-  "image": "https://www.themealdb.com/images/media/meals/oaqz9f1766593912.jpg",
+  "image": "/catalog-images/themealdb-53379.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -50674,7 +50674,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53380",
-  "image": "https://www.themealdb.com/images/media/meals/c0gmo31766594751.jpg",
+  "image": "/catalog-images/themealdb-53380.webp",
   "ingredients": [
    {
     "name": "Huevos",
@@ -50752,7 +50752,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53381",
-  "image": "https://www.themealdb.com/images/media/meals/rw64di1766595573.jpg",
+  "image": "/catalog-images/themealdb-53381.webp",
   "ingredients": [
    {
     "name": "Harina con levadura",
@@ -50831,7 +50831,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53382",
-  "image": "https://www.themealdb.com/images/media/meals/8cvkcz1766596315.jpg",
+  "image": "/catalog-images/themealdb-53382.webp",
   "ingredients": [
    {
     "name": "Leche",
@@ -50920,7 +50920,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53383",
-  "image": "https://www.themealdb.com/images/media/meals/ip5xtp1769779958.jpg",
+  "image": "/catalog-images/themealdb-53383.webp",
   "ingredients": [
    {
     "name": "Fideos",
@@ -50989,7 +50989,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53385",
-  "image": "https://www.themealdb.com/images/media/meals/tkwxmv1777540463.jpg",
+  "image": "/catalog-images/themealdb-53385.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -51059,7 +51059,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53386",
-  "image": "https://www.themealdb.com/images/media/meals/zy4fs51777540384.jpg",
+  "image": "/catalog-images/themealdb-53386.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -51139,7 +51139,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53387",
-  "image": "https://www.themealdb.com/images/media/meals/uwq8001777540502.jpg",
+  "image": "/catalog-images/themealdb-53387.webp",
   "ingredients": [
    {
     "name": "Harina con levadura",
@@ -51206,7 +51206,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53388",
-  "image": "https://www.themealdb.com/images/media/meals/urq5w21777540535.jpg",
+  "image": "/catalog-images/themealdb-53388.webp",
   "ingredients": [
    {
     "name": "Runner Beans",
@@ -51286,7 +51286,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53389",
-  "image": "https://www.themealdb.com/images/media/meals/pa03n41777540582.jpg",
+  "image": "/catalog-images/themealdb-53389.webp",
   "ingredients": [
    {
     "name": "Manzanas",
@@ -51368,7 +51368,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53391",
-  "image": "https://www.themealdb.com/images/media/meals/x8opo81777582259.jpg",
+  "image": "/catalog-images/themealdb-53391.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -51465,7 +51465,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53392",
-  "image": "https://www.themealdb.com/images/media/meals/y4t9zg1777628842.jpg",
+  "image": "/catalog-images/themealdb-53392.webp",
   "ingredients": [
    {
     "name": "Hojaldre",
@@ -51524,7 +51524,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53393",
-  "image": "https://www.themealdb.com/images/media/meals/cz1d6v1777627421.jpg",
+  "image": "/catalog-images/themealdb-53393.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -51577,7 +51577,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53394",
-  "image": "https://www.themealdb.com/images/media/meals/qawvoy1777627952.jpg",
+  "image": "/catalog-images/themealdb-53394.webp",
   "ingredients": [
    {
     "name": "Levadura",
@@ -51667,7 +51667,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53395",
-  "image": "https://www.themealdb.com/images/media/meals/wxfmk41777628643.jpg",
+  "image": "/catalog-images/themealdb-53395.webp",
   "ingredients": [
    {
     "name": "Huevos",
@@ -51745,7 +51745,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53396",
-  "image": "https://www.themealdb.com/images/media/meals/bjtjyl1779552068.jpg",
+  "image": "/catalog-images/themealdb-53396.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -51824,7 +51824,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53397",
-  "image": "https://www.themealdb.com/images/media/meals/io2u3z1779551885.jpg",
+  "image": "/catalog-images/themealdb-53397.webp",
   "ingredients": [
    {
     "name": "Orejones de albaricoque",
@@ -51893,7 +51893,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53398",
-  "image": "https://www.themealdb.com/images/media/meals/walmi81779552709.jpg",
+  "image": "/catalog-images/themealdb-53398.webp",
   "ingredients": [
    {
     "name": "Calabaza",
@@ -51973,7 +51973,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53399",
-  "image": "https://www.themealdb.com/images/media/meals/dm8kee1779553541.jpg",
+  "image": "/catalog-images/themealdb-53399.webp",
   "ingredients": [
    {
     "name": "Leche entera",
@@ -52039,7 +52039,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53400",
-  "image": "https://www.themealdb.com/images/media/meals/4kzx4d1779554755.jpg",
+  "image": "/catalog-images/themealdb-53400.webp",
   "ingredients": [
    {
     "name": "Cordero",
@@ -52131,7 +52131,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53401",
-  "image": "https://www.themealdb.com/images/media/meals/de0sns1779555283.jpg",
+  "image": "/catalog-images/themealdb-53401.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -52197,7 +52197,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53402",
-  "image": "https://www.themealdb.com/images/media/meals/oemdp11779556068.jpg",
+  "image": "/catalog-images/themealdb-53402.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -52281,7 +52281,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53403",
-  "image": "https://www.themealdb.com/images/media/meals/ug6bwk1779556566.jpg",
+  "image": "/catalog-images/themealdb-53403.webp",
   "ingredients": [
    {
     "name": "Calabaza",
@@ -52331,7 +52331,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53404",
-  "image": "https://www.themealdb.com/images/media/meals/a1mi7t1779643816.jpg",
+  "image": "/catalog-images/themealdb-53404.webp",
   "ingredients": [
    {
     "name": "Cordero",
@@ -52455,7 +52455,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53405",
-  "image": "https://www.themealdb.com/images/media/meals/p5m3w21779644533.jpg",
+  "image": "/catalog-images/themealdb-53405.webp",
   "ingredients": [
    {
     "name": "Puerro",
@@ -52556,7 +52556,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53406",
-  "image": "https://www.themealdb.com/images/media/meals/dokbyt1779645030.jpg",
+  "image": "/catalog-images/themealdb-53406.webp",
   "ingredients": [
    {
     "name": "Higos",
@@ -52617,7 +52617,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53407",
-  "image": "https://www.themealdb.com/images/media/meals/ae4rwb1779645576.jpg",
+  "image": "/catalog-images/themealdb-53407.webp",
   "ingredients": [
    {
     "name": "Calabaza",
@@ -52679,7 +52679,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53408",
-  "image": "https://www.themealdb.com/images/media/meals/9aia021779646058.jpg",
+  "image": "/catalog-images/themealdb-53408.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -52751,7 +52751,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53409",
-  "image": "https://www.themealdb.com/images/media/meals/fx0exq1779646651.jpg",
+  "image": "/catalog-images/themealdb-53409.webp",
   "ingredients": [
    {
     "name": "Azúcar",
@@ -52840,7 +52840,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53410",
-  "image": "https://www.themealdb.com/images/media/meals/sjfgbc1779647169.jpg",
+  "image": "/catalog-images/themealdb-53410.webp",
   "ingredients": [
    {
     "name": "Puerro",
@@ -52919,7 +52919,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53411",
-  "image": "https://www.themealdb.com/images/media/meals/lqshrh1779648160.jpg",
+  "image": "/catalog-images/themealdb-53411.webp",
   "ingredients": [
    {
     "name": "Hojas de parra en vinagre",
@@ -53026,7 +53026,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53412",
-  "image": "https://www.themealdb.com/images/media/meals/mobh1l1779648766.jpg",
+  "image": "/catalog-images/themealdb-53412.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -53118,7 +53118,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53413",
-  "image": "https://www.themealdb.com/images/media/meals/eqnf3p1779649407.jpg",
+  "image": "/catalog-images/themealdb-53413.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -53218,7 +53218,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53414",
-  "image": "https://www.themealdb.com/images/media/meals/qidask1779650423.jpg",
+  "image": "/catalog-images/themealdb-53414.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -53297,7 +53297,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53415",
-  "image": "https://www.themealdb.com/images/media/meals/927vvp1779732018.jpg",
+  "image": "/catalog-images/themealdb-53415.webp",
   "ingredients": [
    {
     "name": "Naranja",
@@ -53377,7 +53377,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53416",
-  "image": "https://www.themealdb.com/images/media/meals/khpso71779732715.jpg",
+  "image": "/catalog-images/themealdb-53416.webp",
   "ingredients": [
    {
     "name": "Repollo",
@@ -53449,7 +53449,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53417",
-  "image": "https://www.themealdb.com/images/media/meals/lz9rw91779733434.jpg",
+  "image": "/catalog-images/themealdb-53417.webp",
   "ingredients": [
    {
     "name": "Pan",
@@ -53503,7 +53503,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53418",
-  "image": "https://www.themealdb.com/images/media/meals/wympxc1779734808.jpg",
+  "image": "/catalog-images/themealdb-53418.webp",
   "ingredients": [
    {
     "name": "Morning Glory",
@@ -53572,7 +53572,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53419",
-  "image": "https://www.themealdb.com/images/media/meals/9q1ci41779735714.jpg",
+  "image": "/catalog-images/themealdb-53419.webp",
   "ingredients": [
    {
     "name": "Jengibre",
@@ -53649,7 +53649,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53420",
-  "image": "https://www.themealdb.com/images/media/meals/h7zrys1779736460.jpg",
+  "image": "/catalog-images/themealdb-53420.webp",
   "ingredients": [
    {
     "name": "Harina de arroz",
@@ -53704,7 +53704,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53421",
-  "image": "https://www.themealdb.com/images/media/meals/t2b8bn1779737789.jpg",
+  "image": "/catalog-images/themealdb-53421.webp",
   "ingredients": [
    {
     "name": "Solomillo de ternera",
@@ -53815,7 +53815,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53422",
-  "image": "https://www.themealdb.com/images/media/meals/5572yt1779739329.jpg",
+  "image": "/catalog-images/themealdb-53422.webp",
   "ingredients": [
    {
     "name": "Harina de arroz glutinoso",
@@ -53906,7 +53906,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53423",
-  "image": "https://www.themealdb.com/images/media/meals/5rk8vc1779740302.jpg",
+  "image": "/catalog-images/themealdb-53423.webp",
   "ingredients": [
    {
     "name": "Gambas",
@@ -54009,7 +54009,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53424",
-  "image": "https://www.themealdb.com/images/media/meals/x7cbsp1779811798.jpg",
+  "image": "/catalog-images/themealdb-53424.webp",
   "ingredients": [
    {
     "name": "Crema de coco",
@@ -54055,7 +54055,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53425",
-  "image": "https://www.themealdb.com/images/media/meals/5pmn0g1779813285.jpg",
+  "image": "/catalog-images/themealdb-53425.webp",
   "ingredients": [
    {
     "name": "Agua templada",
@@ -54129,7 +54129,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53426",
-  "image": "https://www.themealdb.com/images/media/meals/44pjrn1779814409.jpg",
+  "image": "/catalog-images/themealdb-53426.webp",
   "ingredients": [
    {
     "name": "Repollo",
@@ -54180,7 +54180,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53427",
-  "image": "https://www.themealdb.com/images/media/meals/0dypw51779817467.jpg",
+  "image": "/catalog-images/themealdb-53427.webp",
   "ingredients": [
    {
     "name": "Arroz jazmín",
@@ -54307,7 +54307,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53428",
-  "image": "https://www.themealdb.com/images/media/meals/jg4r991779916649.jpg",
+  "image": "/catalog-images/themealdb-53428.webp",
   "ingredients": [
    {
     "name": "Gambas",
@@ -54371,7 +54371,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53429",
-  "image": "https://www.themealdb.com/images/media/meals/vgsipt1779917593.jpg",
+  "image": "/catalog-images/themealdb-53429.webp",
   "ingredients": [
    {
     "name": "Cacahuetes sin sal",
@@ -54422,7 +54422,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53430",
-  "image": "https://www.themealdb.com/images/media/meals/jvjnoh1780086318.jpg",
+  "image": "/catalog-images/themealdb-53430.webp",
   "ingredients": [
    {
     "name": "Berenjenas",
@@ -54496,7 +54496,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53431",
-  "image": "https://www.themealdb.com/images/media/meals/brhaoj1780086661.jpg",
+  "image": "/catalog-images/themealdb-53431.webp",
   "ingredients": [
    {
     "name": "Caldo de verduras",
@@ -54588,7 +54588,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53432",
-  "image": "https://www.themealdb.com/images/media/meals/t1hg8s1780087329.jpg",
+  "image": "/catalog-images/themealdb-53432.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -54694,7 +54694,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53433",
-  "image": "https://www.themealdb.com/images/media/meals/8hx4fi1780087744.jpg",
+  "image": "/catalog-images/themealdb-53433.webp",
   "ingredients": [
    {
     "name": "Mango",
@@ -54753,7 +54753,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53434",
-  "image": "https://www.themealdb.com/images/media/meals/xajyjk1780091885.jpg",
+  "image": "/catalog-images/themealdb-53434.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -54827,7 +54827,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53435",
-  "image": "https://www.themealdb.com/images/media/meals/oga0ax1780089591.jpg",
+  "image": "/catalog-images/themealdb-53435.webp",
   "ingredients": [
    {
     "name": "Arroz",
@@ -54923,7 +54923,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53436",
-  "image": "https://www.themealdb.com/images/media/meals/8x0vgs1780090328.jpg",
+  "image": "/catalog-images/themealdb-53436.webp",
   "ingredients": [
    {
     "name": "Yogur",
@@ -54980,7 +54980,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53437",
-  "image": "https://www.themealdb.com/images/media/meals/vy6k391780090969.jpg",
+  "image": "/catalog-images/themealdb-53437.webp",
   "ingredients": [
    {
     "name": "Pierna de cordero",
@@ -55058,7 +55058,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53438",
-  "image": "https://www.themealdb.com/images/media/meals/skzd0x1780091674.jpg",
+  "image": "/catalog-images/themealdb-53438.webp",
   "ingredients": [
    {
     "name": "Queso cheddar",
@@ -55110,7 +55110,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53439",
-  "image": "https://www.themealdb.com/images/media/meals/ejht7k1780092390.jpg",
+  "image": "/catalog-images/themealdb-53439.webp",
   "ingredients": [
    {
     "name": "Sal",
@@ -55152,7 +55152,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53440",
-  "image": "https://www.themealdb.com/images/media/meals/qqwhw51780093126.jpg",
+  "image": "/catalog-images/themealdb-53440.webp",
   "ingredients": [
    {
     "name": "Bacalo salado",
@@ -55245,7 +55245,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53441",
-  "image": "https://www.themealdb.com/images/media/meals/6v583k1780093743.jpg",
+  "image": "/catalog-images/themealdb-53441.webp",
   "ingredients": [
    {
     "name": "Plátano",
@@ -55294,7 +55294,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53442",
-  "image": "https://www.themealdb.com/images/media/meals/7i6csk1780094394.jpg",
+  "image": "/catalog-images/themealdb-53442.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -55364,7 +55364,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53443",
-  "image": "https://www.themealdb.com/images/media/meals/dqxtlh1780153831.jpg",
+  "image": "/catalog-images/themealdb-53443.webp",
   "ingredients": [
    {
     "name": "Cebolla",
@@ -55458,7 +55458,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53444",
-  "image": "https://www.themealdb.com/images/media/meals/jbw8m11780155348.jpg",
+  "image": "/catalog-images/themealdb-53444.webp",
   "ingredients": [
    {
     "name": "Pan",
@@ -55556,7 +55556,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53445",
-  "image": "https://www.themealdb.com/images/media/meals/x26z3y1780155760.jpg",
+  "image": "/catalog-images/themealdb-53445.webp",
   "ingredients": [
    {
     "name": "Pan",
@@ -55641,7 +55641,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53446",
-  "image": "https://www.themealdb.com/images/media/meals/qserum1780156275.jpg",
+  "image": "/catalog-images/themealdb-53446.webp",
   "ingredients": [
    {
     "name": "Sémola",
@@ -55719,7 +55719,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53447",
-  "image": "https://www.themealdb.com/images/media/meals/svf3d01780298321.jpg",
+  "image": "/catalog-images/themealdb-53447.webp",
   "ingredients": [
    {
     "name": "Pecho de ternera",
@@ -55803,7 +55803,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53448",
-  "image": "https://www.themealdb.com/images/media/meals/5mfmh01780158856.jpg",
+  "image": "/catalog-images/themealdb-53448.webp",
   "ingredients": [
    {
     "name": "Levadura",
@@ -55873,7 +55873,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53449",
-  "image": "https://www.themealdb.com/images/media/meals/7vdtqi1780160088.jpg",
+  "image": "/catalog-images/themealdb-53449.webp",
   "ingredients": [
    {
     "name": "Cordero picado",
@@ -55993,7 +55993,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53450",
-  "image": "https://www.themealdb.com/images/media/meals/bfok4w1780242078.jpg",
+  "image": "/catalog-images/themealdb-53450.webp",
   "ingredients": [
    {
     "name": "Grits",
@@ -56034,7 +56034,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53451",
-  "image": "https://www.themealdb.com/images/media/meals/r7mcjm1780261264.jpg",
+  "image": "/catalog-images/themealdb-53451.webp",
   "ingredients": [
    {
     "name": "Pescado blanco",
@@ -56137,7 +56137,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53452",
-  "image": "https://www.themealdb.com/images/media/meals/vfybi01780261706.jpg",
+  "image": "/catalog-images/themealdb-53452.webp",
   "ingredients": [
    {
     "name": "Melaza de dátil",
@@ -56208,7 +56208,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53453",
-  "image": "https://www.themealdb.com/images/media/meals/9ya6o71780262651.jpg",
+  "image": "/catalog-images/themealdb-53453.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -56294,7 +56294,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53454",
-  "image": "https://www.themealdb.com/images/media/meals/z672jx1780263633.jpg",
+  "image": "/catalog-images/themealdb-53454.webp",
   "ingredients": [
    {
     "name": "Fruta del pan",
@@ -56413,7 +56413,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53455",
-  "image": "https://www.themealdb.com/images/media/meals/hob03q1780264260.jpg",
+  "image": "/catalog-images/themealdb-53455.webp",
   "ingredients": [
    {
     "name": "Hígados de pollo",
@@ -56490,7 +56490,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53456",
-  "image": "https://www.themealdb.com/images/media/meals/sr7chd1780264758.jpg",
+  "image": "/catalog-images/themealdb-53456.webp",
   "ingredients": [
    {
     "name": "Levadura",
@@ -56550,7 +56550,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53457",
-  "image": "https://www.themealdb.com/images/media/meals/5tf8j11782236249.jpg",
+  "image": "/catalog-images/themealdb-53457.webp",
   "ingredients": [
    {
     "name": "Pigs Trotters",
@@ -56650,7 +56650,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53458",
-  "image": "https://www.themealdb.com/images/media/meals/6utn1w1782237402.jpg",
+  "image": "/catalog-images/themealdb-53458.webp",
   "ingredients": [
    {
     "name": "Fruta del pan",
@@ -56748,7 +56748,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53459",
-  "image": "https://www.themealdb.com/images/media/meals/mp9z0i1782238092.jpg",
+  "image": "/catalog-images/themealdb-53459.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -56862,7 +56862,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53460",
-  "image": "https://www.themealdb.com/images/media/meals/5vhbzt1782239221.jpg",
+  "image": "/catalog-images/themealdb-53460.webp",
   "ingredients": [
    {
     "name": "Coco",
@@ -56951,7 +56951,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53461",
-  "image": "https://www.themealdb.com/images/media/meals/kpiu4t1782242131.jpg",
+  "image": "/catalog-images/themealdb-53461.webp",
   "ingredients": [
    {
     "name": "Macarrones",
@@ -57046,7 +57046,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53462",
-  "image": "https://www.themealdb.com/images/media/meals/txce0y1782494894.jpg",
+  "image": "/catalog-images/themealdb-53462.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -57113,7 +57113,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53463",
-  "image": "https://www.themealdb.com/images/media/meals/gjjlzc1782496055.jpg",
+  "image": "/catalog-images/themealdb-53463.webp",
   "ingredients": [
    {
     "name": "Ternera picada",
@@ -57260,7 +57260,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53464",
-  "image": "https://www.themealdb.com/images/media/meals/2lywl71782496853.jpg",
+  "image": "/catalog-images/themealdb-53464.webp",
   "ingredients": [
    {
     "name": "Patatas harinosas",
@@ -57361,7 +57361,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53465",
-  "image": "https://www.themealdb.com/images/media/meals/qcprt21782497529.jpg",
+  "image": "/catalog-images/themealdb-53465.webp",
   "ingredients": [
    {
     "name": "Ancas de rana",
@@ -57432,7 +57432,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53466",
-  "image": "https://www.themealdb.com/images/media/meals/nmxec11782498644.jpg",
+  "image": "/catalog-images/themealdb-53466.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -57539,7 +57539,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53467",
-  "image": "https://www.themealdb.com/images/media/meals/ji3mho1782499823.jpg",
+  "image": "/catalog-images/themealdb-53467.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -57623,7 +57623,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53468",
-  "image": "https://www.themealdb.com/images/media/meals/byolko1782500400.jpg",
+  "image": "/catalog-images/themealdb-53468.webp",
   "ingredients": [
    {
     "name": "Salchichas",
@@ -57716,7 +57716,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53469",
-  "image": "https://www.themealdb.com/images/media/meals/k07k271782502861.jpg",
+  "image": "/catalog-images/themealdb-53469.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -57809,7 +57809,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53470",
-  "image": "https://www.themealdb.com/images/media/meals/p7eid81782503889.jpg",
+  "image": "/catalog-images/themealdb-53470.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -57866,7 +57866,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53471",
-  "image": "https://www.themealdb.com/images/media/meals/um1phx1782504510.jpg",
+  "image": "/catalog-images/themealdb-53471.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -57922,7 +57922,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53472",
-  "image": "https://www.themealdb.com/images/media/meals/bjeq6g1782505296.jpg",
+  "image": "/catalog-images/themealdb-53472.webp",
   "ingredients": [
    {
     "name": "Agua templada",
@@ -57985,7 +57985,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53473",
-  "image": "https://www.themealdb.com/images/media/meals/lyr07q1782505714.jpg",
+  "image": "/catalog-images/themealdb-53473.webp",
   "ingredients": [
    {
     "name": "Espinacas",
@@ -58048,7 +58048,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53474",
-  "image": "https://www.themealdb.com/images/media/meals/4ae5tp1782506270.jpg",
+  "image": "/catalog-images/themealdb-53474.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -58123,7 +58123,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53475",
-  "image": "https://www.themealdb.com/images/media/meals/dg7tad1782588053.jpg",
+  "image": "/catalog-images/themealdb-53475.webp",
   "ingredients": [
    {
     "name": "Mantequilla sin sal",
@@ -58189,7 +58189,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53476",
-  "image": "https://www.themealdb.com/images/media/meals/sl7cr91782588539.jpg",
+  "image": "/catalog-images/themealdb-53476.webp",
   "ingredients": [
    {
     "name": "Aceite",
@@ -58256,7 +58256,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53477",
-  "image": "https://www.themealdb.com/images/media/meals/46uazv1782588877.jpg",
+  "image": "/catalog-images/themealdb-53477.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -58320,7 +58320,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53478",
-  "image": "https://www.themealdb.com/images/media/meals/k1if4d1782589892.jpg",
+  "image": "/catalog-images/themealdb-53478.webp",
   "ingredients": [
    {
     "name": "Mazorca de maíz",
@@ -58380,7 +58380,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53479",
-  "image": "https://www.themealdb.com/images/media/meals/hkz4k71782590338.jpg",
+  "image": "/catalog-images/themealdb-53479.webp",
   "ingredients": [
    {
     "name": "Cebolla roja",
@@ -58448,7 +58448,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53480",
-  "image": "https://www.themealdb.com/images/media/meals/81j8iu1782590903.jpg",
+  "image": "/catalog-images/themealdb-53480.webp",
   "ingredients": [
    {
     "name": "Cilantro",
@@ -58517,7 +58517,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53481",
-  "image": "https://www.themealdb.com/images/media/meals/e2kcut1782591669.jpg",
+  "image": "/catalog-images/themealdb-53481.webp",
   "ingredients": [
    {
     "name": "Langostinos",
@@ -58614,7 +58614,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53482",
-  "image": "https://www.themealdb.com/images/media/meals/xrxz7h1782592711.jpg",
+  "image": "/catalog-images/themealdb-53482.webp",
   "ingredients": [
    {
     "name": "Alubias negras",
@@ -58697,7 +58697,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53483",
-  "image": "https://www.themealdb.com/images/media/meals/dxs5t71782678369.jpg",
+  "image": "/catalog-images/themealdb-53483.webp",
   "ingredients": [
    {
     "name": "Alubias de ojo negro",
@@ -58822,7 +58822,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53484",
-  "image": "https://www.themealdb.com/images/media/meals/7whfgi1782678933.jpg",
+  "image": "/catalog-images/themealdb-53484.webp",
   "ingredients": [
    {
     "name": "Palm Hearts",
@@ -58879,7 +58879,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53485",
-  "image": "https://www.themealdb.com/images/media/meals/h68o161782679437.jpg",
+  "image": "/catalog-images/themealdb-53485.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -58959,7 +58959,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53486",
-  "image": "https://www.themealdb.com/images/media/meals/p5nzbk1782680889.jpg",
+  "image": "/catalog-images/themealdb-53486.webp",
   "ingredients": [
    {
     "name": "Alubias blancas",
@@ -59054,7 +59054,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53487",
-  "image": "https://www.themealdb.com/images/media/meals/0r7y5n1782681336.jpg",
+  "image": "/catalog-images/themealdb-53487.webp",
   "ingredients": [
    {
     "name": "Setas ostra",
@@ -59134,7 +59134,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53488",
-  "image": "https://www.themealdb.com/images/media/meals/brmxra1782681940.jpg",
+  "image": "/catalog-images/themealdb-53488.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -59248,7 +59248,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53489",
-  "image": "https://www.themealdb.com/images/media/meals/08ez421782683409.jpg",
+  "image": "/catalog-images/themealdb-53489.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -59388,7 +59388,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53490",
-  "image": "https://www.themealdb.com/images/media/meals/w0rsga1782683912.jpg",
+  "image": "/catalog-images/themealdb-53490.webp",
   "ingredients": [
    {
     "name": "Pimiento rojo",
@@ -59455,7 +59455,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53491",
-  "image": "https://www.themealdb.com/images/media/meals/bqx8mc1782684286.jpg",
+  "image": "/catalog-images/themealdb-53491.webp",
   "ingredients": [
    {
     "name": "Pepino",
@@ -59524,7 +59524,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53492",
-  "image": "https://www.themealdb.com/images/media/meals/6awyvm1782685205.jpg",
+  "image": "/catalog-images/themealdb-53492.webp",
   "ingredients": [
    {
     "name": "Lechuga",
@@ -59598,7 +59598,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53493",
-  "image": "https://www.themealdb.com/images/media/meals/y75q5j1782685779.jpg",
+  "image": "/catalog-images/themealdb-53493.webp",
   "ingredients": [
    {
     "name": "Huevos",
@@ -59685,7 +59685,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53494",
-  "image": "https://www.themealdb.com/images/media/meals/8wynv41782686271.jpg",
+  "image": "/catalog-images/themealdb-53494.webp",
   "ingredients": [
    {
     "name": "Huevos",
@@ -59753,7 +59753,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53495",
-  "image": "https://www.themealdb.com/images/media/meals/diuub11782687570.jpg",
+  "image": "/catalog-images/themealdb-53495.webp",
   "ingredients": [
    {
     "name": "Filete de pescado",
@@ -59846,7 +59846,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53496",
-  "image": "https://www.themealdb.com/images/media/meals/f0cdwk1782688162.jpg",
+  "image": "/catalog-images/themealdb-53496.webp",
   "ingredients": [
    {
     "name": "Aguja de cerdo",
@@ -59942,7 +59942,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53497",
-  "image": "https://www.themealdb.com/images/media/meals/6g9gif1782688663.jpg",
+  "image": "/catalog-images/themealdb-53497.webp",
   "ingredients": [
    {
     "name": "Agua",
@@ -60038,7 +60038,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53498",
-  "image": "https://www.themealdb.com/images/media/meals/k5qzdl1782689660.jpg",
+  "image": "/catalog-images/themealdb-53498.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -60144,7 +60144,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53499",
-  "image": "https://www.themealdb.com/images/media/meals/g80f4t1782690273.jpg",
+  "image": "/catalog-images/themealdb-53499.webp",
   "ingredients": [
    {
     "name": "Cerdo picado",
@@ -60235,7 +60235,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53500",
-  "image": "https://www.themealdb.com/images/media/meals/fycrai1782690897.jpg",
+  "image": "/catalog-images/themealdb-53500.webp",
   "ingredients": [
    {
     "name": "Arroz glutinoso",
@@ -60301,7 +60301,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53501",
-  "image": "https://www.themealdb.com/images/media/meals/o93jur1782769321.jpg",
+  "image": "/catalog-images/themealdb-53501.webp",
   "ingredients": [
    {
     "name": "Baguette",
@@ -60403,7 +60403,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53502",
-  "image": "https://www.themealdb.com/images/media/meals/xrv78g1782769859.jpg",
+  "image": "/catalog-images/themealdb-53502.webp",
   "ingredients": [
    {
     "name": "Harina de arroz",
@@ -60490,7 +60490,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53503",
-  "image": "https://www.themealdb.com/images/media/meals/bmbvjk1782770310.jpg",
+  "image": "/catalog-images/themealdb-53503.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -60587,7 +60587,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53504",
-  "image": "https://www.themealdb.com/images/media/meals/hbte551782770868.jpg",
+  "image": "/catalog-images/themealdb-53504.webp",
   "ingredients": [
    {
     "name": "Macarrones",
@@ -60665,7 +60665,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53505",
-  "image": "https://www.themealdb.com/images/media/meals/nmtq3n1782772031.jpg",
+  "image": "/catalog-images/themealdb-53505.webp",
   "ingredients": [
    {
     "name": "Conchs",
@@ -60764,7 +60764,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53506",
-  "image": "https://www.themealdb.com/images/media/meals/j8c1d51782772399.jpg",
+  "image": "/catalog-images/themealdb-53506.webp",
   "ingredients": [
    {
     "name": "Alubias rojas",
@@ -60821,7 +60821,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53507",
-  "image": "https://www.themealdb.com/images/media/meals/q21suk1782772956.jpg",
+  "image": "/catalog-images/themealdb-53507.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -60903,7 +60903,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53508",
-  "image": "https://www.themealdb.com/images/media/meals/2mrghf1782773422.jpg",
+  "image": "/catalog-images/themealdb-53508.webp",
   "ingredients": [
    {
     "name": "Cassava",
@@ -60958,7 +60958,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53509",
-  "image": "https://www.themealdb.com/images/media/meals/rprcc51782774240.jpg",
+  "image": "/catalog-images/themealdb-53509.webp",
   "ingredients": [
    {
     "name": "Carne de cangrejo",
@@ -61018,7 +61018,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53510",
-  "image": "https://www.themealdb.com/images/media/meals/wkhwqr1782774765.jpg",
+  "image": "/catalog-images/themealdb-53510.webp",
   "ingredients": [
    {
     "name": "Bogavante",
@@ -61108,7 +61108,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53511",
-  "image": "https://www.themealdb.com/images/media/meals/dnd87q1782775269.jpg",
+  "image": "/catalog-images/themealdb-53511.webp",
   "ingredients": [
    {
     "name": "Carne en conserva",
@@ -61190,7 +61190,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53512",
-  "image": "https://www.themealdb.com/images/media/meals/mlkjeu1782775816.jpg",
+  "image": "/catalog-images/themealdb-53512.webp",
   "ingredients": [
    {
     "name": "Conchs",
@@ -61295,7 +61295,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53513",
-  "image": "https://www.themealdb.com/images/media/meals/45noa31782850540.jpg",
+  "image": "/catalog-images/themealdb-53513.webp",
   "ingredients": [
    {
     "name": "Zapallo Squash",
@@ -61353,7 +61353,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53514",
-  "image": "https://www.themealdb.com/images/media/meals/q4xgij1782851193.jpg",
+  "image": "/catalog-images/themealdb-53514.webp",
   "ingredients": [
    {
     "name": "Mantequilla",
@@ -61463,7 +61463,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53515",
-  "image": "https://www.themealdb.com/images/media/meals/tmc6ai1782851531.jpg",
+  "image": "/catalog-images/themealdb-53515.webp",
   "ingredients": [
    {
     "name": "Leche",
@@ -61509,7 +61509,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53516",
-  "image": "https://www.themealdb.com/images/media/meals/p6hgrj1782851874.jpg",
+  "image": "/catalog-images/themealdb-53516.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -61568,7 +61568,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53517",
-  "image": "https://www.themealdb.com/images/media/meals/h031jy1782853081.jpg",
+  "image": "/catalog-images/themealdb-53517.webp",
   "ingredients": [
    {
     "name": "Patatas",
@@ -61674,7 +61674,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53518",
-  "image": "https://www.themealdb.com/images/media/meals/9tllzd1782853513.jpg",
+  "image": "/catalog-images/themealdb-53518.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -61738,7 +61738,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53519",
-  "image": "https://www.themealdb.com/images/media/meals/fnh40v1782853788.jpg",
+  "image": "/catalog-images/themealdb-53519.webp",
   "ingredients": [
    {
     "name": "Leche",
@@ -61792,7 +61792,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53520",
-  "image": "https://www.themealdb.com/images/media/meals/47abic1782854326.jpg",
+  "image": "/catalog-images/themealdb-53520.webp",
   "ingredients": [
    {
     "name": "Huevos",
@@ -61906,7 +61906,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53521",
-  "image": "https://www.themealdb.com/images/media/meals/nimml81782855200.jpg",
+  "image": "/catalog-images/themealdb-53521.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva",
@@ -61977,7 +61977,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53522",
-  "image": "https://www.themealdb.com/images/media/meals/jp09191782856005.jpg",
+  "image": "/catalog-images/themealdb-53522.webp",
   "ingredients": [
    {
     "name": "Arroz",
@@ -62052,7 +62052,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53523",
-  "image": "https://www.themealdb.com/images/media/meals/bza0g51782856541.jpg",
+  "image": "/catalog-images/themealdb-53523.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -62132,7 +62132,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53524",
-  "image": "https://www.themealdb.com/images/media/meals/gp1sj51783799928.jpg",
+  "image": "/catalog-images/themealdb-53524.webp",
   "ingredients": [
    {
     "name": "Leche",
@@ -62222,7 +62222,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53525",
-  "image": "https://www.themealdb.com/images/media/meals/jyvy8u1783800448.jpg",
+  "image": "/catalog-images/themealdb-53525.webp",
   "ingredients": [
    {
     "name": "Aguacate",
@@ -62292,7 +62292,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53526",
-  "image": "https://www.themealdb.com/images/media/meals/zdyurx1783801146.jpg",
+  "image": "/catalog-images/themealdb-53526.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -62420,7 +62420,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53527",
-  "image": "https://www.themealdb.com/images/media/meals/iuws3q1783801530.jpg",
+  "image": "/catalog-images/themealdb-53527.webp",
   "ingredients": [
    {
     "name": "Aceite vegetal",
@@ -62457,7 +62457,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53528",
-  "image": "https://www.themealdb.com/images/media/meals/087fu71783802698.jpg",
+  "image": "/catalog-images/themealdb-53528.webp",
   "ingredients": [
    {
     "name": "Chuletas de cerdo",
@@ -62537,7 +62537,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53529",
-  "image": "https://www.themealdb.com/images/media/meals/ymk7gt1783803106.jpg",
+  "image": "/catalog-images/themealdb-53529.webp",
   "ingredients": [
    {
     "name": "Harina de maíz",
@@ -62606,7 +62606,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53530",
-  "image": "https://www.themealdb.com/images/media/meals/4htbtm1783803558.jpg",
+  "image": "/catalog-images/themealdb-53530.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -62696,7 +62696,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53531",
-  "image": "https://www.themealdb.com/images/media/meals/uuns781783804024.jpg",
+  "image": "/catalog-images/themealdb-53531.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -62785,7 +62785,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53532",
-  "image": "https://www.themealdb.com/images/media/meals/yf5eyw1783804464.jpg",
+  "image": "/catalog-images/themealdb-53532.webp",
   "ingredients": [
    {
     "name": "Mazorca de maíz",
@@ -62864,7 +62864,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53533",
-  "image": "https://www.themealdb.com/images/media/meals/lmwaf61783805434.jpg",
+  "image": "/catalog-images/themealdb-53533.webp",
   "ingredients": [
    {
     "name": "Ternera",
@@ -62943,7 +62943,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53534",
-  "image": "https://www.themealdb.com/images/media/meals/v1n3cj1783805938.jpg",
+  "image": "/catalog-images/themealdb-53534.webp",
   "ingredients": [
    {
     "name": "Patatas rojas",
@@ -63042,7 +63042,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53535",
-  "image": "https://www.themealdb.com/images/media/meals/mjgl9z1784393681.jpg",
+  "image": "/catalog-images/themealdb-53535.webp",
   "ingredients": [
    {
     "name": "Leche",
@@ -63105,7 +63105,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53536",
-  "image": "https://www.themealdb.com/images/media/meals/81ahfr1784394567.jpg",
+  "image": "/catalog-images/themealdb-53536.webp",
   "ingredients": [
    {
     "name": "Alubias negras",
@@ -63185,7 +63185,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53537",
-  "image": "https://www.themealdb.com/images/media/meals/sumomx1784395153.jpg",
+  "image": "/catalog-images/themealdb-53537.webp",
   "ingredients": [
    {
     "name": "Raw Yucca",
@@ -63266,7 +63266,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53538",
-  "image": "https://www.themealdb.com/images/media/meals/ukeksq1784395551.jpg",
+  "image": "/catalog-images/themealdb-53538.webp",
   "ingredients": [
    {
     "name": "Cebolla roja",
@@ -63339,7 +63339,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53539",
-  "image": "https://www.themealdb.com/images/media/meals/2ncui81784396094.jpg",
+  "image": "/catalog-images/themealdb-53539.webp",
   "ingredients": [
    {
     "name": "Judías verdes",
@@ -63412,7 +63412,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53540",
-  "image": "https://www.themealdb.com/images/media/meals/4o13oe1784396585.jpg",
+  "image": "/catalog-images/themealdb-53540.webp",
   "ingredients": [
    {
     "name": "Muslos de pollo",
@@ -63495,7 +63495,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53541",
-  "image": "https://www.themealdb.com/images/media/meals/ytogg31784397116.jpg",
+  "image": "/catalog-images/themealdb-53541.webp",
   "ingredients": [
    {
     "name": "Alubias negras",
@@ -63568,7 +63568,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53542",
-  "image": "https://www.themealdb.com/images/media/meals/f9u0lk1784397769.jpg",
+  "image": "/catalog-images/themealdb-53542.webp",
   "ingredients": [
    {
     "name": "Maíz dulce",
@@ -63644,7 +63644,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53543",
-  "image": "https://www.themealdb.com/images/media/meals/f9qog11784574376.jpg",
+  "image": "/catalog-images/themealdb-53543.webp",
   "ingredients": [
    {
     "name": "Galletas María",
@@ -63724,7 +63724,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53544",
-  "image": "https://www.themealdb.com/images/media/meals/9kecho1784575366.jpg",
+  "image": "/catalog-images/themealdb-53544.webp",
   "ingredients": [
    {
     "name": "Nata para montar",
@@ -63796,7 +63796,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53545",
-  "image": "https://www.themealdb.com/images/media/meals/thvft91784576451.jpg",
+  "image": "/catalog-images/themealdb-53545.webp",
   "ingredients": [
    {
     "name": "Flank Steak",
@@ -63924,7 +63924,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53546",
-  "image": "https://www.themealdb.com/images/media/meals/x0mreq1784577446.jpg",
+  "image": "/catalog-images/themealdb-53546.webp",
   "ingredients": [
    {
     "name": "Aceite de oliva virgen extra",
@@ -64036,7 +64036,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53547",
-  "image": "https://www.themealdb.com/images/media/meals/djdg8l1784578885.jpg",
+  "image": "/catalog-images/themealdb-53547.webp",
   "ingredients": [
    {
     "name": "Chuletas de cerdo",
@@ -64150,7 +64150,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53548",
-  "image": "https://www.themealdb.com/images/media/meals/j223gc1784579841.jpg",
+  "image": "/catalog-images/themealdb-53548.webp",
   "ingredients": [
    {
     "name": "Yuca",
@@ -64234,7 +64234,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53549",
-  "image": "https://www.themealdb.com/images/media/meals/t5rgav1784659936.jpg",
+  "image": "/catalog-images/themealdb-53549.webp",
   "ingredients": [
    {
     "name": "Pechuga de pollo",
@@ -64321,7 +64321,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53550",
-  "image": "https://www.themealdb.com/images/media/meals/9kmyly1784660555.jpg",
+  "image": "/catalog-images/themealdb-53550.webp",
   "ingredients": [
    {
     "name": "Mazapán",
@@ -64426,7 +64426,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53551",
-  "image": "https://www.themealdb.com/images/media/meals/6aj3wy1784661564.jpg",
+  "image": "/catalog-images/themealdb-53551.webp",
   "ingredients": [
    {
     "name": "Manzanas para cocinar",
@@ -64506,7 +64506,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53552",
-  "image": "https://www.themealdb.com/images/media/meals/xceagx1784662211.jpg",
+  "image": "/catalog-images/themealdb-53552.webp",
   "ingredients": [
    {
     "name": "Leche",
@@ -64581,7 +64581,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53553",
-  "image": "https://www.themealdb.com/images/media/meals/bnhfa71784662834.jpg",
+  "image": "/catalog-images/themealdb-53553.webp",
   "ingredients": [
    {
     "name": "Cebolla",
@@ -64659,7 +64659,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53554",
-  "image": "https://www.themealdb.com/images/media/meals/wooxjq1784663522.jpg",
+  "image": "/catalog-images/themealdb-53554.webp",
   "ingredients": [
    {
     "name": "Patatas nuevas",
@@ -64739,7 +64739,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53555",
-  "image": "https://www.themealdb.com/images/media/meals/5q88l31784664151.jpg",
+  "image": "/catalog-images/themealdb-53555.webp",
   "ingredients": [
    {
     "name": "Patatas nuevas",
@@ -64831,7 +64831,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53556",
-  "image": "https://www.themealdb.com/images/media/meals/hem6gk1784664868.jpg",
+  "image": "/catalog-images/themealdb-53556.webp",
   "ingredients": [
    {
     "name": "Grano de centeno",
@@ -64910,7 +64910,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53557",
-  "image": "https://www.themealdb.com/images/media/meals/feh9k21784665694.jpg",
+  "image": "/catalog-images/themealdb-53557.webp",
   "ingredients": [
    {
     "name": "Alitas de pollo",
@@ -64980,7 +64980,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53558",
-  "image": "https://www.themealdb.com/images/media/meals/s5d8ha1784666032.jpg",
+  "image": "/catalog-images/themealdb-53558.webp",
   "ingredients": [
    {
     "name": "Plátano macho",
@@ -65027,7 +65027,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53559",
-  "image": "https://www.themealdb.com/images/media/meals/fg7d641784666908.jpg",
+  "image": "/catalog-images/themealdb-53559.webp",
   "ingredients": [
    {
     "name": "Acedera seca",
@@ -65131,7 +65131,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53560",
-  "image": "https://www.themealdb.com/images/media/meals/l6hj9a1784668199.jpg",
+  "image": "/catalog-images/themealdb-53560.webp",
   "ingredients": [
    {
     "name": "Harina de fuerza",
@@ -65203,7 +65203,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53561",
-  "image": "https://www.themealdb.com/images/media/meals/vayi021784668764.jpg",
+  "image": "/catalog-images/themealdb-53561.webp",
   "ingredients": [
    {
     "name": "Huevos",
@@ -65281,7 +65281,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53562",
-  "image": "https://www.themealdb.com/images/media/meals/dk70uv1784670127.jpg",
+  "image": "/catalog-images/themealdb-53562.webp",
   "ingredients": [
    {
     "name": "Fruta del pan",
@@ -65344,7 +65344,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53563",
-  "image": "https://www.themealdb.com/images/media/meals/u1996p1784670686.jpg",
+  "image": "/catalog-images/themealdb-53563.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -65433,7 +65433,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53564",
-  "image": "https://www.themealdb.com/images/media/meals/fnfnhi1784671116.jpg",
+  "image": "/catalog-images/themealdb-53564.webp",
   "ingredients": [
    {
     "name": "Farine",
@@ -65485,7 +65485,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53565",
-  "image": "https://www.themealdb.com/images/media/meals/nz0lg71784671684.jpg",
+  "image": "/catalog-images/themealdb-53565.webp",
   "ingredients": [
    {
     "name": "Alitas de pollo",
@@ -65546,7 +65546,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53566",
-  "image": "https://www.themealdb.com/images/media/meals/6ebldy1784672108.jpg",
+  "image": "/catalog-images/themealdb-53566.webp",
   "ingredients": [
    {
     "name": "Plátano macho",
@@ -65598,7 +65598,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53567",
-  "image": "https://www.themealdb.com/images/media/meals/cbfy1c1784672521.jpg",
+  "image": "/catalog-images/themealdb-53567.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -65669,7 +65669,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53568",
-  "image": "https://www.themealdb.com/images/media/meals/ax643t1784731109.jpg",
+  "image": "/catalog-images/themealdb-53568.webp",
   "ingredients": [
    {
     "name": "Azúcar",
@@ -65795,7 +65795,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53569",
-  "image": "https://www.themealdb.com/images/media/meals/pjbaq11784731571.jpg",
+  "image": "/catalog-images/themealdb-53569.webp",
   "ingredients": [
    {
     "name": "Mango",
@@ -65849,7 +65849,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53570",
-  "image": "https://www.themealdb.com/images/media/meals/u1gisz1784732667.jpg",
+  "image": "/catalog-images/themealdb-53570.webp",
   "ingredients": [
    {
     "name": "Natillas",
@@ -65949,7 +65949,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53571",
-  "image": "https://www.themealdb.com/images/media/meals/sgqy9d1784832045.jpg",
+  "image": "/catalog-images/themealdb-53571.webp",
   "ingredients": [
    {
     "name": "Harina de trigo",
@@ -66038,7 +66038,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53572",
-  "image": "https://www.themealdb.com/images/media/meals/u6wbby1784832845.jpg",
+  "image": "/catalog-images/themealdb-53572.webp",
   "ingredients": [
    {
     "name": "Canela",
@@ -66098,7 +66098,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53573",
-  "image": "https://www.themealdb.com/images/media/meals/7ytdtz1784833420.jpg",
+  "image": "/catalog-images/themealdb-53573.webp",
   "ingredients": [
    {
     "name": "Papaya verde",
@@ -66169,7 +66169,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53574",
-  "image": "https://www.themealdb.com/images/media/meals/s5o6521784834958.jpg",
+  "image": "/catalog-images/themealdb-53574.webp",
   "ingredients": [
    {
     "name": "Leche",
@@ -66267,7 +66267,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53575",
-  "image": "https://www.themealdb.com/images/media/meals/stnxzp1784835840.jpg",
+  "image": "/catalog-images/themealdb-53575.webp",
   "ingredients": [
    {
     "name": "Manzanas",
@@ -66331,7 +66331,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53576",
-  "image": "https://www.themealdb.com/images/media/meals/xjii2g1784836867.jpg",
+  "image": "/catalog-images/themealdb-53576.webp",
   "ingredients": [
    {
     "name": "Zanahorias",
@@ -66414,7 +66414,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53577",
-  "image": "https://www.themealdb.com/images/media/meals/2i0plx1784837241.jpg",
+  "image": "/catalog-images/themealdb-53577.webp",
   "ingredients": [
    {
     "name": "Chucrut",
@@ -66475,7 +66475,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53578",
-  "image": "https://www.themealdb.com/images/media/meals/0wmns51784837949.jpg",
+  "image": "/catalog-images/themealdb-53578.webp",
   "ingredients": [
    {
     "name": "Harina",
@@ -66546,7 +66546,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53579",
-  "image": "https://www.themealdb.com/images/media/meals/yleo1y1784839077.jpg",
+  "image": "/catalog-images/themealdb-53579.webp",
   "ingredients": [
    {
     "name": "Miel",
@@ -66589,7 +66589,7 @@ export const catalogRecipes: Recipe[] = [
   ],
   "origin": "themealdb",
   "externalId": "themealdb:53580",
-  "image": "https://www.themealdb.com/images/media/meals/gl92ih1789802951.jpg",
+  "image": "/catalog-images/themealdb-53580.webp",
   "ingredients": [
    {
     "name": "Escamas de coco",

@@ -70,7 +70,7 @@ export function MyRecipesPage({
             ) : (
               <div className="results-list" id="own-recipes-list">
                 {mine.map((r) => (
-                  <RecipeRowCard key={r.id} recipe={r} onOpen={() => onOpenRecipe(r.id)}>
+                  <RecipeRowCard key={r.id} recipe={r} onOpen={onOpenRecipe}>
                     <div className="row-actions">
                       <button
                         type="button"
@@ -129,7 +129,7 @@ export function MyRecipesPage({
             ) : (
               <div className="results-list" id="favorites-list">
                 {favorites.map((r) => (
-                  <RecipeRowCard key={r.id} recipe={r} onOpen={() => onOpenRecipe(r.id)}>
+                  <RecipeRowCard key={r.id} recipe={r} onOpen={onOpenRecipe}>
                     <div className="row-actions">
                       <button
                         type="button"

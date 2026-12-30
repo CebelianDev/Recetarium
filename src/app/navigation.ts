@@ -9,7 +9,6 @@ export type Route =
   | { name: 'create'; editId?: string }
   | { name: 'myrecipes' }
   | { name: 'pantry' }
-  | { name: 'pantry-results' }
   | { name: 'shopping' };
 
 export const TAB_ROUTES: Record<TabId, Route> = {

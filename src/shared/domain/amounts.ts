@@ -1,25 +1,29 @@
 /**
  * Escala una cantidad textual de ingrediente ("400 g", "2 uds", "1 ½ cdas",
- * "½ cdta") por un factor de raciones. Las unidades contables (uds, cdas,
- * manojos...) se redondean hacia arriba a enteros para no comprar de menos;
- * el peso y el volumen mantienen decimales. Si no se reconoce un número,
- * devuelve el texto original para no romper cantidades libres ("al gusto").
- *
- * Las fracciones se muestran siempre con glifos («¼», «½», «1 ½»), igual que
- * vienen normalizadas del catálogo importado.
+ * "½ cdta") por un factor de raciones. Con las raciones originales (factor 1)
+ * devuelve el texto tal cual; al cambiar las raciones redondea a medidas de
+ * cocina razonables (ml/g a múltiplos de 5/10/25, tazas a fracciones de
+ * cocina, cdas/cdtas a medios y unidades contables a enteros).
  */
 export function scaleAmount(amount: string, factor: number): string {
   if (!Number.isFinite(factor) || factor <= 0) return amount;
+  if (factor === 1) return amount;
 
   const parsed = parseLeadingQuantity(amount);
   if (!parsed) return amount;
 
   const { value, rest } = parsed;
-  const rawUnit = rest.trim();
-  const unit = value * factor > 1 ? (UNIT_PLURALS[rawUnit] ?? rawUnit) : rawUnit;
-  const scaledValue = isCountUnit(rawUnit) ? Math.ceil(value * factor) : value * factor;
+  const trimmedRest = rest.trim();
+  const unitMatch = trimmedRest.match(/^([^\s]+)(?:\s+(.*))?$/);
+  const rawUnit = unitMatch?.[1] ?? '';
+  const tail = unitMatch?.[2] ?? '';
+  const unitKey = rawUnit.toLowerCase();
+
+  const scaledValue = roundScaledQuantity(value * factor, unitKey);
   const scaled = formatQuantity(scaledValue);
-  return unit ? `${scaled} ${unit}` : scaled;
+  const unit = unitKey ? pluralizeUnit(rawUnit, scaledValue) : '';
+  const suffix = [unit, tail].filter(Boolean).join(' ');
+  return suffix ? `${scaled} ${suffix}` : scaled;
 }
 
 /** Unidades que no se pueden partir: siempre se redondean hacia arriba a enteros. */
@@ -28,30 +32,82 @@ const COUNT_UNITS = new Set([
   'uds',
   'unidad',
   'unidades',
-  'cda',
-  'cdas',
-  'cdta',
-  'cdtas',
   'manojo',
   'manojos',
   'sobre',
   'sobres',
   'pizca',
   'pizcas',
+  'diente',
+  'dientes',
+  'lata',
+  'latas',
+  'loncha',
+  'lonchas',
+  'ramita',
+  'ramitas',
 ]);
 
-function isCountUnit(unit: string): boolean {
-  return COUNT_UNITS.has(unit.toLowerCase());
+/** Unidades que se pueden partir a la mitad (cucharadas y cucharaditas). */
+const HALF_UNITS = new Set(['cda', 'cdas', 'cdta', 'cdtas']);
+
+/** Fracciones de taza medibles en cocina. */
+const CUP_FRACTIONS = [0, 1 / 4, 1 / 3, 1 / 2, 2 / 3, 3 / 4, 1];
+
+function roundToStep(value: number, step: number): number {
+  const rounded = Math.round(value / step) * step;
+  return value > 0 ? Math.max(step, rounded) : 0;
 }
 
-/** Plurales sencillos para las unidades habituales al escalar hacia arriba. */
+/** Fracción de taza más cercana (¼, ⅓, ½, ⅔, ¾ o entera). */
+function roundCups(value: number): number {
+  const whole = Math.floor(value);
+  const frac = value - whole;
+  let best = CUP_FRACTIONS[0];
+  for (const candidate of CUP_FRACTIONS) {
+    if (Math.abs(frac - candidate) < Math.abs(frac - best)) best = candidate;
+  }
+  const result = whole + best;
+  return value > 0 ? Math.max(1 / 4, result) : 0;
+}
+
+/** Redondeo a medidas razonables según la unidad, solo al escalar raciones. */
+function roundScaledQuantity(value: number, unit: string): number {
+  if (!Number.isFinite(value) || value <= 0) return value;
+  if (COUNT_UNITS.has(unit)) return Math.ceil(value);
+  if (HALF_UNITS.has(unit)) return roundToStep(value, 0.5);
+  if (unit === 'taza' || unit === 'tazas') return roundCups(value);
+  if (unit === 'l' || unit === 'litro' || unit === 'litros') return roundToStep(value, 0.25);
+  if (unit === 'kg' || unit === 'kilo' || unit === 'kilos') return roundToStep(value, 0.25);
+  if (unit === 'ml' || unit === 'mililitro' || unit === 'mililitros') {
+    return roundToStep(value, value < 100 ? 5 : value <= 500 ? 10 : 25);
+  }
+  if (unit === 'g' || unit === 'gr' || unit === 'gramo' || unit === 'gramos') {
+    return roundToStep(value, value < 100 ? 5 : value <= 500 ? 10 : 25);
+  }
+  return value;
+}
+
+/** Plurales sencillos para las unidades habituales al escalar. */
 const UNIT_PLURALS: Record<string, string> = {
   ud: 'uds',
+  unidad: 'unidades',
+  taza: 'tazas',
   cda: 'cdas',
+  cdta: 'cdtas',
   manojo: 'manojos',
   sobre: 'sobres',
   pizca: 'pizcas',
+  diente: 'dientes',
+  lata: 'latas',
+  loncha: 'lonchas',
+  ramita: 'ramitas',
 };
+
+function pluralizeUnit(rawUnit: string, value: number): string {
+  if (value <= 1) return rawUnit;
+  return UNIT_PLURALS[rawUnit.toLowerCase()] ?? rawUnit;
+}
 
 const FRACTION_GLYPHS: Record<string, number> = {
   '⅛': 1 / 8,

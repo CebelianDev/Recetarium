@@ -269,15 +269,29 @@ export async function importCatalogIfNeeded(): Promise<void> {
   const row = await db.settings.get(CATALOG_VERSION_KEY);
   if (row?.value === CATALOG_VERSION) return;
   const tombstones = new Set(await getCatalogTombstones());
-  const fresh = catalogRecipes
-    .filter((r) => !r.externalId || !tombstones.has(r.externalId))
-    .map((r, i) => ({
-      ...r,
-      title: capitalizeTitle(r.title),
-      favorite: false,
-      createdAt: 2000 + ((i * 7919) % 80000),
-    }));
   await db.transaction('rw', db.recipes, db.settings, async () => {
+    const existing = await db.recipes.bulkGet(
+      catalogRecipes.map((r) => r.id).filter((id) => !tombstones.has(id)),
+    );
+    const existingById = new Map(
+      existing.filter((r): r is Recipe => Boolean(r)).map((r) => [r.id, r]),
+    );
+    const fresh = catalogRecipes
+      .filter((r) => !r.externalId || !tombstones.has(r.externalId))
+      .map((r, i) => {
+        const base: Recipe = {
+          ...r,
+          title: capitalizeTitle(r.title),
+          favorite: false,
+          createdAt: 2000 + ((i * 7919) % 80000),
+        };
+        const prev = existingById.get(r.id);
+        if (!prev) return base;
+        // Conserva favoritos, ediciones y fotos propias; solo migra la URL
+        // remota antigua a la imagen local optimizada.
+        const keepUserImage = Boolean(prev.image) && !prev.image!.startsWith('https://www.themealdb.com/');
+        return { ...base, ...prev, image: keepUserImage ? prev.image : base.image };
+      });
     if (fresh.length > 0) await db.recipes.bulkPut(fresh);
     await db.settings.put({ key: CATALOG_VERSION_KEY, value: CATALOG_VERSION });
   });

@@ -17,6 +17,7 @@ import {
 } from '../shared/domain/ingredients';
 import { buildShoppingItems, shortTitle } from '../shared/domain/shoppingList';
 import { scaleAmount, servingsFactor } from '../shared/domain/amounts';
+import { mergeIngredients } from '../shared/domain/ingredientMerge';
 import { capitalizeTitle } from '../shared/domain/text';
 import {
   addCatalogTombstones,
@@ -60,7 +61,19 @@ export function useRecetarium() {
     };
   }, []);
 
-  const recipes = useLiveQuery(() => db.recipes.orderBy('createdAt').toArray(), [ready]);
+  const recipes = useLiveQuery(
+    () =>
+      db.recipes
+        .orderBy('createdAt')
+        .toArray()
+        .then((rows) =>
+          rows.map((recipe) => {
+            const ingredients = mergeIngredients(recipe.ingredients);
+            return ingredients === recipe.ingredients ? recipe : { ...recipe, ingredients };
+          }),
+        ),
+    [ready],
+  );
   const shoppingRow = useLiveQuery(() => db.settings.get('shopping'), [ready]);
   const pantryRow = useLiveQuery(() => db.settings.get('pantry'), [ready]);
 

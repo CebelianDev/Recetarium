@@ -31,3 +31,6 @@ android/captures/
 .vscode/
 .DS_Store
 *.local
+
+# Configuración personal de OpenCode
+.opencode-port

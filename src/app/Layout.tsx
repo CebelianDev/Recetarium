@@ -12,7 +12,7 @@ const TABS: { id: TabId; label: string; icon: string }[] = [
 
 interface BottomNavProps {
   active: TabId | null;
-  /** Entradas de la lista de la compra: recetas activas y productos extra. */
+  /** Productos visibles de la lista de la compra (ingredientes + extras). */
   shoppingCount: number;
   onTab: (tab: TabId) => void;
 }
@@ -32,7 +32,7 @@ export function BottomNav({ active, shoppingCount, onTab }: BottomNavProps) {
               aria-current={isActive ? 'page' : undefined}
               aria-label={
                 badge !== null
-                  ? `${tab.label} (${badge} ${badge === 1 ? 'elemento' : 'elementos'} en la lista)`
+                  ? `${tab.label} (${badge} ${badge === 1 ? 'producto' : 'productos'} en la lista)`
                   : undefined
               }
               onClick={() => onTab(tab.id)}

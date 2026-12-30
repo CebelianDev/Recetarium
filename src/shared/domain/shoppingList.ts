@@ -19,16 +19,11 @@ export function shortTitle(title: string): string {
 }
 
 /**
- * Nº de entradas visibles en la compra: recetas activas + productos extra
- * (sin contar los extras ocultos por duplicar un ingrediente de una receta).
+ * Nº de productos visibles en la compra: una fila por ingrediente de las
+ * recetas seleccionadas (sin los quitados) más los productos extra visibles.
  */
-export function countShoppingEntries(recipes: Recipe[], shopping: ShoppingState): number {
-  const existingIds = new Set(recipes.map((recipe) => recipe.id));
-  const recipeCount = shopping.selectedRecipeIds.filter((id) => existingIds.has(id)).length;
-  const extraCount = buildShoppingItems(recipes, shopping).filter((item) =>
-    item.key.startsWith('extra:'),
-  ).length;
-  return recipeCount + extraCount;
+export function countShoppingItems(recipes: Recipe[], shopping: ShoppingState): number {
+  return buildShoppingItems(recipes, shopping).length;
 }
 
 /**
