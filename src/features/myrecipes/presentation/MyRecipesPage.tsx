@@ -25,8 +25,8 @@ export function MyRecipesPage({
   const mine = recipes.filter((r) => r.createdByUser);
   const favorites = recipes.filter((r) => r.favorite);
 
-  const [ownOpen, setOwnOpen] = useState(true);
-  const [favOpen, setFavOpen] = useState(true);
+  const [ownOpen, setOwnOpen] = useState(false);
+  const [favOpen, setFavOpen] = useState(false);
 
   return (
     <main className="page with-nav">
