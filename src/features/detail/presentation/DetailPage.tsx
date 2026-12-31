@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { parseStepDuration } from '../../../shared/domain/duration';
 import type { Recipe } from '../../../shared/domain/types';
 import { scaleAmount, servingsFactor } from '../../../shared/domain/amounts';
 import { Icon } from '../../../shared/ui/Icon';
@@ -36,12 +35,6 @@ export function DetailPage({
   const [tab, setTab] = useState<'ingredientes' | 'pasos'>('ingredientes');
   const [cookOpen, setCookOpen] = useState(false);
   const [cookStep, setCookStep] = useState(0);
-  const [cookDuration, setCookDuration] = useState<string>('');
-
-  useEffect(() => {
-    const d = parseStepDuration(recipe.steps[cookStep] || '');
-    setCookDuration(d ? d.label : '');
-  }, [recipe.steps[cookStep]]);
 
   if (!recipe) {
     return (
@@ -244,14 +237,14 @@ export function DetailPage({
       </div>
 
       {cookOpen && (
-        <div className="cook-overlay" role="dialog" aria-label="Modo cocina">
+        <div className="cook-overlay" role="dialog" aria-label="Modo Chef">
           <div className="cook-head">
-            <span className="t-label-lg">Modo cocina</span>
+            <span className="t-label-lg">Modo Chef</span>
             <button
               type="button"
               className="icon-btn"
               style={{ background: 'var(--soft)' }}
-              aria-label="Cerrar modo cocina"
+              aria-label="Cerrar Modo Chef"
               onClick={() => setCookOpen(false)}
             >
               <Icon name="close" size={22} />
@@ -264,13 +257,6 @@ export function DetailPage({
             <p className="cook-text">
               <FractionText text={recipe.steps[cookStep]} />
             </p>
-
-            {cookDuration && (
-              <div className="timer-pill">
-                <span className="material-symbols-outlined" style={{fontSize:12}}>timer</span>
-                <span>{cookDuration}</span>
-              </div>
-            )}
           </div>
           <div className="cook-actions">
             <button
