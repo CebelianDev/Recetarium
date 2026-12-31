@@ -287,10 +287,19 @@ export async function importCatalogIfNeeded(): Promise<void> {
         };
         const prev = existingById.get(r.id);
         if (!prev) return base;
-        // Conserva favoritos, ediciones y fotos propias; solo migra la URL
-        // remota antigua a la imagen local optimizada.
+        // Conserva favoritos, createdAt y fotos propias; solo migra la URL
+        // remota antigua a la imagen local optimizada. Si la receta tiene
+        // ediciones del usuario, se respeta entera; si no, se actualiza el
+        // contenido del catálogo (ingredientes, pasos, etc.).
         const keepUserImage = Boolean(prev.image) && !prev.image!.startsWith('https://www.themealdb.com/');
-        return { ...base, ...prev, image: keepUserImage ? prev.image : base.image };
+        const image = keepUserImage ? prev.image : base.image;
+        if (prev.createdByUser) return { ...prev, image };
+        return {
+          ...base,
+          favorite: prev.favorite ?? false,
+          createdAt: prev.createdAt ?? base.createdAt,
+          image,
+        };
       });
     if (fresh.length > 0) await db.recipes.bulkPut(fresh);
     await db.settings.put({ key: CATALOG_VERSION_KEY, value: CATALOG_VERSION });

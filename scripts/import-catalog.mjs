@@ -19,7 +19,7 @@ const CACHE_DIR = new URL('./.cache/', import.meta.url).pathname;
 const RAW_CACHE = `${CACHE_DIR}raw-meals.json`;
 const TRANS_CACHE = `${CACHE_DIR}translations.json`;
 const OUT_FILE = new URL('../src/shared/data/catalog.ts', import.meta.url).pathname;
-const CATALOG_VERSION = 17;
+const CATALOG_VERSION = 18;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -502,6 +502,67 @@ function parseQty(qty) {
   return Number.isFinite(n) ? n : null;
 }
 
+/**
+ * TheMealDB omite a veces la unidad en la medida («1», «2», «½»). En la
+ * mayoría de casos son piezas contables; se les añade ud/uds. Esta lista
+ * reúne los ingredientes en los que la cantidad sin unidad no es una pieza
+ * clara (especias, líquidos, masas, salsas…) y se dejan tal cual para revisar.
+ */
+const NON_COUNTABLE_INGREDIENTS = new Set([
+  'beef brisket',
+  'beef stock',
+  'beef stock concentrate',
+  'canned tomatoes',
+  'cardamom',
+  'cayenne pepper',
+  'cheese',
+  'chicken stock',
+  'chilli powder',
+  'cinnamon',
+  'coriander',
+  'cumin',
+  'dill',
+  'fennel',
+  'fresh thyme',
+  'fried ripe bananas',
+  'fruit mix',
+  'garlic powder',
+  'ginger',
+  'lamb stock',
+  'lemon juice',
+  'lemon zest',
+  'mint',
+  'noodles',
+  'nutmeg',
+  'orange zest',
+  'parsley',
+  'passion fruit pulp',
+  'pepper',
+  'pico de gallo sauce',
+  'pork',
+  'rapeseed oil',
+  'salt',
+  'shortcrust pastry',
+  'soy sauce',
+  'sugar',
+  'sweetcorn',
+  'thyme',
+  'vanilla',
+  'yellow masarepa',
+]);
+
+const BARE_QTY_RE = /^[¼½¾⅓⅔⅛⅜⅝⅞\d\s.,/-]+$/;
+
+/** «1» -> «1 ud», «3» -> «3 uds»; deja intactas las medidas con unidad o en revisión. */
+function addCountUnitIfBare(amount, rawName) {
+  const text = (amount ?? '').trim();
+  if (!text || !BARE_QTY_RE.test(text)) return amount;
+  if (NON_COUNTABLE_INGREDIENTS.has(rawName.trim().toLowerCase())) return amount;
+  const value = parseQty(text.replace(/\s*[-–—]\s*/g, '-'));
+  const unit = value !== null && value > 1 ? 'uds' : 'ud';
+  return `${text} ${unit}`;
+}
+
 const STRIP_PREFIXES = ['fresh ', 'chopped ', 'finely chopped ', 'dried ', 'large ', 'medium ', 'small ', 'whole ', 'ground '];
 
 function translateIngredientName(en) {
@@ -553,7 +614,10 @@ function normalizeMeal(m, translatedTitle, rawSteps) {
     const override = MEASURE_OVERRIDES[`${m.idMeal}:${i}`];
     ingredients.push({
       name: translateIngredientName(name),
-      amount: convertMeasure(override ?? m[`strMeasure${i}`] ?? ''),
+      amount: addCountUnitIfBare(
+        convertMeasure(override ?? m[`strMeasure${i}`] ?? ''),
+        name,
+      ),
       aisle: aisleFor(name.toLowerCase()),
     });
   }

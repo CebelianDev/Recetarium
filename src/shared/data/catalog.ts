@@ -3,7 +3,7 @@
 // No editar a mano: regenerar con el script (versión en CATALOG_VERSION).
 import type { Recipe } from '../domain/types';
 
-export const CATALOG_VERSION = 17;
+export const CATALOG_VERSION = 18;
 
 export const catalogRecipes: Recipe[] = [
  {
@@ -39,7 +39,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -111,12 +111,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tortillas de maíz",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pechugas de pollo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    }
   ],
@@ -187,7 +187,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo campero batido",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -261,7 +261,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos camperos batidos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -339,7 +339,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -387,7 +387,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -574,7 +574,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pechugas de pollo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -722,7 +722,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -767,17 +767,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Calabacín",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -792,7 +792,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Placas de lasaña",
-    "amount": "10",
+    "amount": "10 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -866,7 +866,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -1000,7 +1000,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -1020,7 +1020,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -1082,7 +1082,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -1107,12 +1107,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pechugas de pollo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Beicon",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -1174,17 +1174,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Nabos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apionabo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -1281,12 +1281,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de parra",
-    "amount": "50",
+    "amount": "50 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Bulbo de hinojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -1296,7 +1296,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -1341,7 +1341,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -1504,12 +1504,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Puerro",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -1564,7 +1564,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -1579,7 +1579,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Calabaza",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -1672,7 +1672,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -2085,7 +2085,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -2183,7 +2183,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Sustituto de huevo de linaza",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -2235,12 +2235,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomates",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -2280,7 +2280,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -2384,7 +2384,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -2488,7 +2488,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -2596,7 +2596,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Puerro",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -2697,7 +2697,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -2782,7 +2782,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Anacardos",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Despensa y pasta"
    },
    {
@@ -2797,7 +2797,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -2807,7 +2807,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -2847,7 +2847,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -2857,7 +2857,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clavo de olor",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -2932,7 +2932,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -2957,7 +2957,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3011,7 +3011,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjena",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3031,7 +3031,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -3140,7 +3140,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -3150,12 +3150,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clavo de olor",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3209,7 +3209,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Caballa",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3249,7 +3249,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clavo de olor",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -3376,7 +3376,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3454,12 +3454,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3509,7 +3509,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3557,7 +3557,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3577,7 +3577,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -3587,7 +3587,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3643,7 +3643,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -3653,7 +3653,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clara de huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -3856,7 +3856,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3866,7 +3866,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3881,7 +3881,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3941,7 +3941,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -3956,7 +3956,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -3981,7 +3981,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Berenjenas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -4036,7 +4036,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Berenjenas",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -4123,7 +4123,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pechuga de pollo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -4133,12 +4133,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -4208,12 +4208,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tortilla de harina",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Despensa y pasta"
    },
    {
     "name": "Aguacate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -4238,7 +4238,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -4288,7 +4288,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -4308,7 +4308,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -4318,7 +4318,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahoria",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -4348,7 +4348,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -4394,7 +4394,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -4404,7 +4404,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastilla de caldo de verduras",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Despensa y pasta"
    },
    {
@@ -4468,7 +4468,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Salchichas",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -4483,7 +4483,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -4538,7 +4538,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -4644,7 +4644,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -4696,7 +4696,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -4731,12 +4731,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Hojas de laurel",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -4842,7 +4842,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -4909,7 +4909,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rollitos de primavera",
-    "amount": "4-6",
+    "amount": "4-6 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -5118,7 +5118,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pechugas de pollo",
-    "amount": "4 - 6",
+    "amount": "4 - 6 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -5148,7 +5148,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hard Taco Shells",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -5310,7 +5310,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -5330,7 +5330,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Ajo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -5365,7 +5365,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -5518,7 +5518,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -5666,7 +5666,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Gambas",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -5686,7 +5686,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -5706,7 +5706,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chipirones",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -5716,7 +5716,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -5773,7 +5773,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -5783,7 +5783,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -5840,12 +5840,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Muslos de pato",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -5875,7 +5875,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastilla de caldo de pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -5885,7 +5885,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -5959,7 +5959,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -5969,7 +5969,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates cherry",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6046,7 +6046,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6056,7 +6056,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6076,7 +6076,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6121,7 +6121,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6141,7 +6141,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6171,7 +6171,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastilla de caldo de verduras",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Despensa y pasta"
    },
    {
@@ -6216,22 +6216,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apio",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Puerro",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Patatas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6290,12 +6290,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6340,12 +6340,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastilla de caldo de verduras",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Despensa y pasta"
    },
    {
     "name": "Calabaza violín",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -6395,12 +6395,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Beicon",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6410,7 +6410,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6499,7 +6499,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6524,7 +6524,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -6584,7 +6584,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6599,7 +6599,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastilla de caldo de pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -6624,7 +6624,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6673,17 +6673,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Ajo",
-    "amount": "10",
+    "amount": "10 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6772,7 +6772,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Salchichas",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -6870,7 +6870,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Mozzarella",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -6934,7 +6934,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -6954,7 +6954,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Orejones de albaricoque",
-    "amount": "10",
+    "amount": "10 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -7007,7 +7007,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -7017,7 +7017,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -7032,7 +7032,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pechugas de pollo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -7088,7 +7088,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -7108,7 +7108,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -7152,7 +7152,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Plátano",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -7162,7 +7162,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Aguacate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -7226,7 +7226,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -7285,12 +7285,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Plátano",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -7386,7 +7386,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -7470,7 +7470,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -7554,7 +7554,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -7625,12 +7625,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Lima",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -7699,7 +7699,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -7757,7 +7757,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de gelatina",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -7848,7 +7848,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Melocotones",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -7919,7 +7919,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -7944,7 +7944,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -7954,12 +7954,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento amarillo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -7974,7 +7974,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Calabacines",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8029,7 +8029,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8141,12 +8141,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Tomate",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8305,7 +8305,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8402,7 +8402,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8412,7 +8412,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento amarillo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8422,7 +8422,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Calabacines",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8488,7 +8488,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8498,7 +8498,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Aguacate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8523,7 +8523,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tortillas de maíz",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8575,22 +8575,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Repollo",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Setas shiitake",
-    "amount": "10",
+    "amount": "10 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8643,7 +8643,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8668,7 +8668,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -8678,12 +8678,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Baguette",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomates en rama",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8764,7 +8764,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Puerro",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8784,7 +8784,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8880,12 +8880,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -8974,7 +8974,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pechuga de pollo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -8984,7 +8984,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Puerro",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -9039,7 +9039,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo campero batido",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -9049,7 +9049,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo campero batido",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -9101,7 +9101,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -9136,7 +9136,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -9187,12 +9187,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -9262,7 +9262,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -9282,7 +9282,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -9302,7 +9302,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Ostras",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -9375,7 +9375,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -9385,12 +9385,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "7",
+    "amount": "7 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -9400,7 +9400,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -9430,7 +9430,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Aceitunas negras",
-    "amount": "16",
+    "amount": "16 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -9484,22 +9484,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile verde",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -9619,7 +9619,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -9709,7 +9709,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Puerro",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -9749,7 +9749,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -9795,7 +9795,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -9893,17 +9893,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Riñones de cordero",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -9923,7 +9923,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -9967,22 +9967,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Beicon",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Brussels Sprouts",
-    "amount": "20",
+    "amount": "20 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -10099,7 +10099,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -10109,7 +10109,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -10129,7 +10129,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -10233,7 +10233,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -10522,7 +10522,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -10666,7 +10666,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -10706,7 +10706,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -10771,22 +10771,22 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Salchichas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Beicon",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Mushrooms",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomates",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -10796,7 +10796,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -10839,32 +10839,32 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Salchichas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Beicon",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Mushrooms",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomates",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Morcilla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -10934,7 +10934,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -11027,7 +11027,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -11141,7 +11141,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -11220,7 +11220,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -11302,7 +11302,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -11354,7 +11354,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -11440,7 +11440,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -11460,7 +11460,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -11525,12 +11525,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Bouquet Garni",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -11565,7 +11565,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -11645,12 +11645,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Clara de huevo",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -11714,12 +11714,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Yemas de huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -11791,7 +11791,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -11806,7 +11806,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Muslos de pato",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -11846,22 +11846,22 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjena",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Calabacines",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento amarillo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomate",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -11876,12 +11876,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -11935,7 +11935,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Manzanas Braeburn",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -11996,7 +11996,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Manzanas Braeburn",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -12057,12 +12057,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Puerro",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Calabacines",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -12082,12 +12082,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -12142,7 +12142,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -12167,7 +12167,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -12237,7 +12237,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -12289,7 +12289,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -12341,7 +12341,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -12356,7 +12356,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de estragón",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -12404,7 +12404,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Peras",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -12419,7 +12419,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Anís estrellado",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -12489,7 +12489,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -12533,7 +12533,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Gambas",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -12558,7 +12558,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -12568,22 +12568,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Naranja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Anís estrellado",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -12726,7 +12726,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Muslos de pollo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -12736,7 +12736,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastilla de caldo de pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -12780,7 +12780,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevos",
-    "amount": "10",
+    "amount": "10 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -12790,17 +12790,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Calabacines",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -12810,7 +12810,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -12884,7 +12884,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -12894,7 +12894,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -12929,7 +12929,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Gambas",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    }
   ],
@@ -12968,7 +12968,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -13046,7 +13046,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -13134,22 +13134,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Apio",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -13192,7 +13192,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -13207,12 +13207,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -13410,7 +13410,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -13496,7 +13496,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -13572,7 +13572,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -13643,7 +13643,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -13705,7 +13705,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -13790,7 +13790,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -13866,12 +13866,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -13881,7 +13881,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates secos al sol",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -13906,7 +13906,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -13926,7 +13926,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limones",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -13981,7 +13981,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Solomillo de ternera",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -14001,7 +14001,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14093,7 +14093,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14118,12 +14118,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento amarillo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14199,12 +14199,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Muslos de pollo",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Lima",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14224,12 +14224,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -14415,7 +14415,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -14500,7 +14500,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14515,17 +14515,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Plátano",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14573,37 +14573,37 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Tomate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Lima",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14674,12 +14674,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14689,7 +14689,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14699,7 +14699,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14724,7 +14724,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14780,7 +14780,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjena baby",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14790,17 +14790,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Calabacines",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14835,7 +14835,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14891,12 +14891,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -14911,7 +14911,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -15004,27 +15004,27 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento amarillo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -15044,12 +15044,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Lima",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -15141,7 +15141,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -15226,7 +15226,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -15336,12 +15336,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolletas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -15405,7 +15405,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -15425,17 +15425,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apio",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -15493,7 +15493,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -15597,7 +15597,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clara de huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -15712,7 +15712,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pechuga de pollo",
-    "amount": "1 ½",
+    "amount": "1 ½ uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -15722,7 +15722,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -15802,7 +15802,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -15870,7 +15870,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -15982,7 +15982,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -16392,7 +16392,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojaldre",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -16454,7 +16454,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -16561,12 +16561,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Aguacate",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -16627,7 +16627,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -16687,7 +16687,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -16697,7 +16697,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Muffins ingleses",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -16766,12 +16766,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -16796,7 +16796,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -16835,7 +16835,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -16850,7 +16850,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -16875,7 +16875,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -16885,7 +16885,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -16922,7 +16922,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17002,7 +17002,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Mars Bar",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17059,7 +17059,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -17115,7 +17115,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17125,12 +17125,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -17176,7 +17176,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Tomates",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17186,17 +17186,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17226,7 +17226,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -17259,7 +17259,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Naranja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17284,7 +17284,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -17325,7 +17325,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17335,12 +17335,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollas",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17413,7 +17413,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17506,7 +17506,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17546,7 +17546,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Lima",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -17597,7 +17597,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17617,7 +17617,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -17657,7 +17657,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17667,7 +17667,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pasta filo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17677,7 +17677,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -17687,12 +17687,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pepino",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17751,7 +17751,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -17807,12 +17807,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17899,7 +17899,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -17914,12 +17914,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -18006,7 +18006,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -18055,7 +18055,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -18070,7 +18070,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Salchichas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -18146,32 +18146,32 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastilla de caldo de verduras",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Despensa y pasta"
    },
    {
     "name": "Apio",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Patatas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Puerro",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -18224,7 +18224,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -18377,7 +18377,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Manzanas Bramley",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -18412,7 +18412,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -18462,7 +18462,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Naranja",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -18552,7 +18552,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -18664,7 +18664,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -18705,7 +18705,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -18715,7 +18715,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolletas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -18740,7 +18740,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Ternera picada",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -18793,12 +18793,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Brócoli",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -18808,7 +18808,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pechuga de pollo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -18876,12 +18876,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Manzanas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -18891,7 +18891,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -18901,7 +18901,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Calabacín",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -18957,12 +18957,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -18972,12 +18972,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Lima",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pan",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -19058,7 +19058,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pechugas de pollo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -19068,12 +19068,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -19159,22 +19159,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Lima",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -19237,12 +19237,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas pequeñas",
-    "amount": "10",
+    "amount": "10 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -19290,7 +19290,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Salchichas italianas de hinojo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -19300,7 +19300,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -19607,7 +19607,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Berenjena",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -19617,7 +19617,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -19697,7 +19697,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -19751,7 +19751,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Tomates",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -19766,12 +19766,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -19940,7 +19940,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Panecillo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -19999,7 +19999,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -20024,7 +20024,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -20083,12 +20083,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -20160,7 +20160,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Panecillos de hamburguesa de sésamo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Despensa y pasta"
    },
    {
@@ -20170,7 +20170,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Lechuga iceberg",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -20180,7 +20180,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pepinillos en vinagre",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -20365,7 +20365,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -20437,7 +20437,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pechuga de pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -20447,7 +20447,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -20502,7 +20502,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Panecillos de hamburguesa de sésamo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Despensa y pasta"
    }
   ],
@@ -20556,7 +20556,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -20586,7 +20586,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -20648,7 +20648,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Beicon",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -20668,12 +20668,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Ajo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -20698,7 +20698,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -20808,7 +20808,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -20865,37 +20865,37 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Muslos de pollo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Puerro",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apio",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Repollo",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Clavo de olor",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -20905,7 +20905,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -20968,7 +20968,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Repollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -20978,7 +20978,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -21057,7 +21057,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -21121,12 +21121,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Arenque",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -21146,7 +21146,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -21186,7 +21186,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -21262,12 +21262,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limones",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -21321,12 +21321,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -21417,7 +21417,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -21509,7 +21509,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -21534,7 +21534,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan de pita",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -21580,7 +21580,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -21600,7 +21600,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -21715,22 +21715,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pastilla de caldo de pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Tomates",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -21760,7 +21760,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan de pita",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -21818,7 +21818,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Chuletas de cerdo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -21828,7 +21828,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -21951,7 +21951,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -21981,7 +21981,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -22036,17 +22036,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Repollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -22066,7 +22066,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -22105,7 +22105,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -22120,7 +22120,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clara de huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -22145,17 +22145,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates cherry",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Beicon",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Huevo",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -22199,37 +22199,37 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chuletas de cerdo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Beicon",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Patatas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Colinabo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Repollo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -22344,7 +22344,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -22384,17 +22384,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Remolacha",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -22464,7 +22464,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -22538,7 +22538,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Sardinas",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -22558,7 +22558,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limón",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -22568,7 +22568,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    }
   ],
@@ -22609,7 +22609,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Solomillo de ternera",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -22629,7 +22629,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan ciabatta",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -22649,7 +22649,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Jalapeño",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -22659,12 +22659,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Ajo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -22716,7 +22716,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -22751,7 +22751,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -22814,7 +22814,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limón",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -22883,12 +22883,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -22898,7 +22898,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -22918,7 +22918,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -22943,7 +22943,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Langostinos tigre",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -22958,7 +22958,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Baguette",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -23025,12 +23025,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Yemas de huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -23110,17 +23110,17 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Zanahorias",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23224,12 +23224,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23244,7 +23244,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tofu",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23259,7 +23259,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -23305,7 +23305,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -23369,12 +23369,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Muslos de pollo",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Chalotas",
-    "amount": "16",
+    "amount": "16 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23384,7 +23384,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23486,7 +23486,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23496,12 +23496,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23521,7 +23521,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23531,7 +23531,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23596,12 +23596,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -23611,7 +23611,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Baguette",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23673,17 +23673,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Clavo de olor",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Anís estrellado",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23708,7 +23708,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Lima",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23718,7 +23718,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -23781,7 +23781,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -23842,7 +23842,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -23877,7 +23877,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastilla de caldo de verduras",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Despensa y pasta"
    },
    {
@@ -23928,27 +23928,27 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Calabacines",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Berenjena",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -24039,12 +24039,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -24054,7 +24054,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -24145,7 +24145,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -24218,7 +24218,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -24392,7 +24392,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -24464,17 +24464,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Lechuga",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -24494,12 +24494,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -24624,7 +24624,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -24677,7 +24677,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pimiento verde",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -24687,7 +24687,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -24789,7 +24789,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -24819,7 +24819,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -24834,7 +24834,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -24885,7 +24885,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -24968,22 +24968,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Patatas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25003,7 +25003,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25087,12 +25087,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Limón",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25112,7 +25112,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25154,7 +25154,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjenas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -25169,7 +25169,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -25237,7 +25237,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25262,7 +25262,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -25300,7 +25300,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjenas",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -25360,12 +25360,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjenas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -25410,12 +25410,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pan",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -25459,27 +25459,27 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Repollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apio",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25489,12 +25489,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomates",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25541,7 +25541,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Remolacha",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25551,7 +25551,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastilla de caldo de pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -25561,7 +25561,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25608,12 +25608,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25628,22 +25628,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Hoja de laurel",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Bacalao",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Salmón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    }
   ],
@@ -25751,12 +25751,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25771,7 +25771,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -25791,7 +25791,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25910,7 +25910,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -25976,7 +25976,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pechugas de pollo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -25996,7 +25996,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Panecillos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -26006,7 +26006,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Repollo",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -26026,7 +26026,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -26064,7 +26064,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pan",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -26171,7 +26171,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Falafel",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -26201,32 +26201,32 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan de pita",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Lechuga",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pepino",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pepinillos en vinagre",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla roja",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -26382,7 +26382,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjenas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -26397,7 +26397,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -26545,7 +26545,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -26555,7 +26555,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -26615,7 +26615,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -26669,22 +26669,22 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Apio",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Hojas de laurel",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -26719,7 +26719,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastillas de caldo de ternera",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -26788,7 +26788,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan naan",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -26854,12 +26854,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clara de huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Limón sin cera",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -26912,7 +26912,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -26992,7 +26992,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pimiento rojo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -27007,12 +27007,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Diente de ajo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -27093,7 +27093,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -27152,7 +27152,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -27274,7 +27274,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Muslos de pollo",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -27299,7 +27299,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    }
   ],
@@ -27345,7 +27345,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -27355,7 +27355,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Beicon entreverado",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -27365,7 +27365,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas Jersey Royal",
-    "amount": "16",
+    "amount": "16 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -27415,7 +27415,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Aguacate",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -27561,7 +27561,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -27601,7 +27601,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -27646,7 +27646,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Contramuslos de pollo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -27783,7 +27783,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -27798,12 +27798,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomate",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -27833,7 +27833,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -27882,7 +27882,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -27970,7 +27970,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Cebolla roja",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -27995,7 +27995,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Especias y salsas"
    }
   ],
@@ -28066,7 +28066,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -28091,7 +28091,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -28163,7 +28163,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -28173,12 +28173,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Espárragos blancos",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Espárragos",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -28354,7 +28354,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -28364,7 +28364,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Vaina de vainilla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -28440,7 +28440,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -28601,17 +28601,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Puerro",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -28753,12 +28753,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Codillo de cerdo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Salchichas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -28788,7 +28788,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastillas de caldo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -28798,12 +28798,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Colinabo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -28867,7 +28867,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -28957,7 +28957,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -28967,17 +28967,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Colinabo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apio",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -28992,7 +28992,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Puerro",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -29041,7 +29041,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clara de huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29056,7 +29056,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clara de huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29103,7 +29103,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Yemas de huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29128,7 +29128,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Vaina de vainilla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -29143,7 +29143,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29163,7 +29163,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clara de huevo",
-    "amount": "7",
+    "amount": "7 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29237,7 +29237,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29321,7 +29321,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29341,7 +29341,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29423,7 +29423,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29453,7 +29453,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29468,7 +29468,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -29537,12 +29537,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29638,12 +29638,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chorizo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Morcilla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -29712,12 +29712,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29777,12 +29777,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Chuleta de ternera",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -29844,12 +29844,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Chorizo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pan rústico",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -29961,7 +29961,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -30141,22 +30141,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Patatas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Calabaza",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -30219,12 +30219,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -30249,7 +30249,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -30290,7 +30290,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -30300,12 +30300,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento amarillo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -30335,7 +30335,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Muslos de pollo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -30377,12 +30377,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Langostinos",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Diente de ajo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -30461,7 +30461,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -30541,12 +30541,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chorizo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -30599,7 +30599,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Langostinos",
-    "amount": "24",
+    "amount": "24 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -30609,12 +30609,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -30644,7 +30644,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Calamar",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Carne y pescado"
    }
   ],
@@ -30692,7 +30692,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -30707,7 +30707,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "7",
+    "amount": "7 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -30771,7 +30771,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -30873,7 +30873,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Langostinos tigre",
-    "amount": "10",
+    "amount": "10 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -30903,7 +30903,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -30913,12 +30913,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Calamar",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Tomate",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -30982,7 +30982,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -31007,7 +31007,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -31027,7 +31027,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Merluza",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -31089,7 +31089,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -31171,12 +31171,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -31263,7 +31263,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -31345,22 +31345,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomates pera",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -31438,7 +31438,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -31453,7 +31453,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -31511,7 +31511,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -31573,7 +31573,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -31588,7 +31588,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -31637,17 +31637,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimientos variados",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -31667,22 +31667,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Calabacines",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Berenjena",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomate",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -31731,17 +31731,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -31828,7 +31828,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -31848,22 +31848,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Muslos de pollo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apio",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -31878,7 +31878,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -31888,12 +31888,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -32009,12 +32009,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Muslos de pollo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Cebolla",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -32071,7 +32071,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -32157,17 +32157,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apio",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -32177,7 +32177,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -32253,7 +32253,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Puerro",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -32399,7 +32399,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -32540,7 +32540,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -32555,7 +32555,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -32608,7 +32608,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -32693,12 +32693,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -32745,32 +32745,32 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Tomate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Avellanas peladas",
-    "amount": "10",
+    "amount": "10 uds",
     "aisle": "Despensa y pasta"
    },
    {
     "name": "Almendras",
-    "amount": "10",
+    "amount": "10 uds",
     "aisle": "Despensa y pasta"
    },
    {
@@ -32780,7 +32780,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -32846,17 +32846,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cabeza de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -32939,7 +32939,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Tomate",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -33019,7 +33019,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -33139,7 +33139,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -33159,7 +33159,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Puerro",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -33292,7 +33292,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -33317,7 +33317,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Muslos de pollo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -33375,22 +33375,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento amarillo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -33460,7 +33460,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -33495,7 +33495,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -33570,17 +33570,17 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -33647,12 +33647,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Tomates grandes para ensalada",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Cebolla roja",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -33872,7 +33872,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -33882,7 +33882,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -33892,7 +33892,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -33927,7 +33927,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -33989,7 +33989,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -33999,7 +33999,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -34072,7 +34072,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -34166,7 +34166,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -34186,7 +34186,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Lima",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -34261,7 +34261,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de lima kaffir",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -34276,12 +34276,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Chiles rojos secos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -34379,7 +34379,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chiles ojo de pájaro",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -34474,7 +34474,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tallos de hierba limón",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -34484,7 +34484,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastilla de caldo de pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -34494,7 +34494,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de lima kaffir",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -34604,12 +34604,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Cebollino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -34649,7 +34649,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hierba limón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -34664,12 +34664,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de lima kaffir",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Langostinos",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -34679,7 +34679,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -34816,17 +34816,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -34861,7 +34861,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -34911,7 +34911,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -34959,7 +34959,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -35004,7 +35004,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35085,7 +35085,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -35141,7 +35141,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Trucha",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35151,12 +35151,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -35166,7 +35166,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pak choi baby",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35229,12 +35229,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Lechuga",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35269,12 +35269,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Entrecot",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    }
   ],
@@ -35315,7 +35315,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pechugas de pollo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -35330,12 +35330,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Calabacines",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35385,7 +35385,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35451,7 +35451,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pechuga de pollo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -35466,7 +35466,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35476,7 +35476,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -35551,12 +35551,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tallos de hierba limón",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Hojas de lima",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35571,7 +35571,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chiles ojo de pájaro",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -35663,12 +35663,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Col china",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35678,7 +35678,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates cherry",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35688,7 +35688,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35736,12 +35736,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -35822,7 +35822,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35832,7 +35832,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hierba limón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35901,12 +35901,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tallos de hierba limón",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -35916,7 +35916,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -36016,7 +36016,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Contramuslos de pollo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    }
   ],
@@ -36064,7 +36064,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de lima",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -36084,7 +36084,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pak choi",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -36136,7 +36136,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -36146,7 +36146,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -36166,7 +36166,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de lima",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -36243,12 +36243,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Diente de ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -36614,7 +36614,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -36629,12 +36629,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apio",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -36654,7 +36654,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -36720,17 +36720,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Mushrooms",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -36740,7 +36740,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -36879,12 +36879,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Cebolla roja",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -36914,7 +36914,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -36929,7 +36929,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Toast",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -36986,22 +36986,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Tomate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pasta filo",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -37103,7 +37103,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Galletas Oreo",
-    "amount": "25",
+    "amount": "25 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -37197,17 +37197,17 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevo",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -37333,12 +37333,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Repollo blanco",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -37373,12 +37373,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Obleas de papel de arroz",
-    "amount": "20",
+    "amount": "20 uds",
     "aisle": "Despensa y pasta"
    },
    {
@@ -37403,7 +37403,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -37451,7 +37451,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -37461,7 +37461,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Trucha arcoíris",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -37532,17 +37532,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Col china",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -37552,7 +37552,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -37572,7 +37572,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -37652,7 +37652,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chiles ojo de pájaro",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -37700,12 +37700,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Codillos de cordero",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -37715,17 +37715,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -37740,12 +37740,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Anís estrellado",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tallos de hierba limón",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -37760,7 +37760,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Boniatos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -37819,17 +37819,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pepino",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pechugas de pollo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -37839,7 +37839,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -37854,7 +37854,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -37949,17 +37949,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Pepino",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -38035,7 +38035,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Salmón",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -38100,7 +38100,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -38110,7 +38110,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -38130,7 +38130,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -38185,12 +38185,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Calabaza violín",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -38215,7 +38215,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -38269,7 +38269,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -38304,32 +38304,32 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Repollo blanco",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apio",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Tallos de hierba limón",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -38386,7 +38386,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -38396,12 +38396,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Anís estrellado",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -38441,12 +38441,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chiles ojo de pájaro",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -38461,7 +38461,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Lima",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -38518,12 +38518,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -38579,12 +38579,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -38659,22 +38659,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pechuga de pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -38709,7 +38709,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    }
   ],
@@ -38760,7 +38760,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Beicon",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -38790,7 +38790,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -38847,12 +38847,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chiles ojo de pájaro",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Obleas de papel de arroz",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Despensa y pasta"
    },
    {
@@ -38867,17 +38867,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Langostinos",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Calabacines",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -38925,17 +38925,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39035,7 +39035,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39117,17 +39117,17 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Zanahorias",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Lombarda",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla roja",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39157,7 +39157,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -39196,7 +39196,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Filetes de lubina",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39211,12 +39211,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -39273,7 +39273,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39332,7 +39332,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Baguette",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39342,7 +39342,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pepino",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39357,7 +39357,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -39367,7 +39367,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39437,7 +39437,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Baguette",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39512,17 +39512,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile verde",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39557,12 +39557,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limón",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -39664,7 +39664,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjena",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39674,7 +39674,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39689,7 +39689,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39699,7 +39699,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chuletillas de cordero",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -39709,7 +39709,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Limón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39719,7 +39719,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pepino",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39767,22 +39767,22 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Tomate",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento romano",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39869,12 +39869,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -39904,7 +39904,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Berenjena",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39914,7 +39914,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -39981,7 +39981,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40030,12 +40030,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cabeza de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40055,22 +40055,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan de pita",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomate",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Lombarda",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40110,7 +40110,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pierna de cordero",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -40135,12 +40135,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40150,7 +40150,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimientos peppadew dulces",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40160,7 +40160,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan de pita",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -40197,7 +40197,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjena",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40251,7 +40251,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pierna de cordero",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -40324,7 +40324,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Alitas de pollo",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -40383,7 +40383,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pimiento romano",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40449,7 +40449,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40474,7 +40474,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Orejones de albaricoque",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40514,7 +40514,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Muslos de pollo",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -40614,7 +40614,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chuletillas de cordero",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    }
   ],
@@ -40655,7 +40655,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40685,7 +40685,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -40720,7 +40720,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjena",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40788,7 +40788,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Muslos de pollo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -40808,7 +40808,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan de pita",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40823,7 +40823,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40891,7 +40891,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -40936,7 +40936,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pierna de cordero",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -40961,22 +40961,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan de pita",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Lechuga iceberg",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Limón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -41036,12 +41036,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Plátano",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41145,7 +41145,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjena",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41155,12 +41155,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates cherry",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pan de pita",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41175,17 +41175,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chalotas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -41232,7 +41232,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjena",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41320,12 +41320,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41400,12 +41400,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Nidos de merengue",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Albaricoque",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41457,7 +41457,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41497,7 +41497,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Orejones de albaricoque",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41544,7 +41544,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjena",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41554,7 +41554,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pan",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41732,7 +41732,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41772,7 +41772,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    }
   ],
@@ -41831,7 +41831,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates pera",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41922,7 +41922,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -41968,7 +41968,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -42054,12 +42054,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pimiento rojo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomate",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -42074,7 +42074,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Jalapeño",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -42171,7 +42171,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -42201,7 +42201,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -42301,12 +42301,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -42365,12 +42365,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apio",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -42420,7 +42420,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Muslos de pollo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -42440,12 +42440,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Boniatos",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -42489,7 +42489,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pimiento verde",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -42519,7 +42519,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates pera",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -42565,7 +42565,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -42605,7 +42605,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Apio",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -42620,12 +42620,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Calabacín",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -42635,12 +42635,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Patatas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -42676,7 +42676,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -42706,7 +42706,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pasta filo",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -42766,7 +42766,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -42791,7 +42791,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -42891,7 +42891,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -42972,7 +42972,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -43007,7 +43007,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Lima sin cera",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -43045,7 +43045,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Baguette",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -43060,7 +43060,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -43159,7 +43159,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -43169,7 +43169,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clara de huevo",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -43242,7 +43242,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -43257,7 +43257,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -43277,7 +43277,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -43374,17 +43374,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Pomegranate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -43442,7 +43442,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "7",
+    "amount": "7 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -43547,7 +43547,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Panecillos",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -43557,7 +43557,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -43572,12 +43572,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Diente de ajo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -43626,7 +43626,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Repollo blanco",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -43656,7 +43656,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -43671,27 +43671,27 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Clavo de olor",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Peppercorns",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Juniper Berries",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Bayas de pimienta de Jamaica",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -43743,7 +43743,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -43778,7 +43778,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -43898,7 +43898,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Hojas de gelatina",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -43970,7 +43970,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -44031,7 +44031,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Hojas de repollo",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44041,7 +44041,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44051,7 +44051,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Apio",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44124,7 +44124,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -44134,37 +44134,37 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Diente de ajo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Remolacha",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Patatas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44174,7 +44174,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Repollo blanco",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44237,7 +44237,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44349,7 +44349,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44359,7 +44359,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Bulbo de hinojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44427,7 +44427,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -44483,12 +44483,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44503,12 +44503,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44518,7 +44518,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44528,12 +44528,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Ciruelas pasas",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Repollo blanco",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44618,27 +44618,27 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Repollo blanco",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Lombarda",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apio",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -44703,7 +44703,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -44770,7 +44770,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44785,7 +44785,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -44805,7 +44805,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44870,7 +44870,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Lombarda",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44885,7 +44885,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44900,7 +44900,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -44910,12 +44910,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Manzanas Bramley",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Salchichas kabanos",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    }
   ],
@@ -44952,7 +44952,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Remolacha",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -44982,7 +44982,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -45060,7 +45060,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -45070,7 +45070,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -45115,7 +45115,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -45171,7 +45171,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -45259,7 +45259,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "9",
+    "amount": "9 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -45289,12 +45289,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Entrecot",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -45304,7 +45304,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Beicon",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -45319,12 +45319,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Lechuga",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -45383,7 +45383,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -45491,12 +45491,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Yemas de huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -45577,17 +45577,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Vaina de vainilla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Yemas de huevo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -45628,7 +45628,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevo",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -45653,7 +45653,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clara de huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -45753,7 +45753,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -45884,7 +45884,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -45904,7 +45904,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Puerro",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -45995,12 +45995,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pechugas de pollo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -46010,7 +46010,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de laurel",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -46040,7 +46040,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -46109,22 +46109,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomate",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -46213,12 +46213,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -46371,7 +46371,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -46416,7 +46416,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Fresas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -46562,7 +46562,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clara de huevo",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -46602,7 +46602,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Arepas de maíz con queso mozzarella",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -46627,7 +46627,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -46688,17 +46688,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Nabos",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Patatas",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -46754,7 +46754,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -46841,7 +46841,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -46881,7 +46881,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -46997,7 +46997,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -47210,7 +47210,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -47225,7 +47225,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clara de huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -47357,7 +47357,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -47402,7 +47402,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -47412,7 +47412,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patata russet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -47422,7 +47422,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -47577,17 +47577,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento verde",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -47597,7 +47597,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -47617,7 +47617,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patata russet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -47809,7 +47809,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -47906,7 +47906,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -47992,17 +47992,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Repollo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48017,7 +48017,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates pera",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48071,7 +48071,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Plátano",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48145,7 +48145,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48155,7 +48155,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48319,7 +48319,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48344,12 +48344,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Patata russet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48558,7 +48558,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48568,7 +48568,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -48602,7 +48602,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -48617,7 +48617,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48627,7 +48627,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -48672,7 +48672,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -48721,7 +48721,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48731,12 +48731,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Tomate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48852,7 +48852,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Beicon",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -48862,12 +48862,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48877,12 +48877,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomates pera",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -48949,22 +48949,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -49102,22 +49102,22 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Repollo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomates pera",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -49127,7 +49127,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -49137,7 +49137,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -49241,7 +49241,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -49276,7 +49276,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -49459,7 +49459,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -49479,7 +49479,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -49494,7 +49494,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolletas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -49576,7 +49576,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -49591,17 +49591,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Jalapeño",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -49616,17 +49616,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Col china",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolletas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -49704,7 +49704,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolletas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -49790,7 +49790,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -49805,7 +49805,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -49815,7 +49815,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Gambas",
-    "amount": "20",
+    "amount": "20 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -49879,7 +49879,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chiles secos",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -49947,7 +49947,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -49977,7 +49977,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -50041,12 +50041,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolletas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -50066,7 +50066,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Obleas para rollitos de primavera",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -50182,7 +50182,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolletas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -50288,7 +50288,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolletas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -50339,7 +50339,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Clara de huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -50384,12 +50384,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento amarillo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -50461,7 +50461,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolletas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -50541,7 +50541,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pepino",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -50561,7 +50561,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de albahaca",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -50612,7 +50612,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -50678,7 +50678,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -50708,7 +50708,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Manzanas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -50791,7 +50791,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -50860,7 +50860,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -50934,7 +50934,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -51023,7 +51023,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -51068,7 +51068,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -51098,7 +51098,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Manzanas",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -51220,7 +51220,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -51300,7 +51300,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -51315,7 +51315,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Beicon",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -51330,7 +51330,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -51422,12 +51422,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Anís estrellado",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Rama de canela",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -51601,7 +51601,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -51754,7 +51754,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -51897,12 +51897,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Calabaza",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -52048,7 +52048,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -52058,7 +52058,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Naranja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -52216,7 +52216,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -52395,7 +52395,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -52464,7 +52464,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -52560,12 +52560,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Higos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Nueces",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Despensa y pasta"
    },
    {
@@ -52621,12 +52621,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Calabaza",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -52760,7 +52760,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -52854,7 +52854,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -52933,7 +52933,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -53035,7 +53035,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Repollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -53050,12 +53050,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -53232,7 +53232,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -53257,7 +53257,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -53301,12 +53301,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Naranja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Limón",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -53321,7 +53321,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -53331,7 +53331,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Baguette",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -53341,7 +53341,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -53381,17 +53381,17 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Repollo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Patata russet",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Beicon",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -53453,7 +53453,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pan",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -53463,7 +53463,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -53616,7 +53616,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -53673,7 +53673,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -53768,7 +53768,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -53824,12 +53824,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de pandano",
-    "amount": "7",
+    "amount": "7 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Remolacha",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -53930,7 +53930,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -54018,7 +54018,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Plátano macho",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -54133,12 +54133,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Repollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "10",
+    "amount": "10 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -54189,7 +54189,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Coco",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -54204,7 +54204,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pickled Garlics",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -54224,17 +54224,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chalotas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -54426,7 +54426,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Berenjenas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -54446,7 +54446,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -54505,7 +54505,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Mazorca de maíz",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -54520,7 +54520,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -54617,12 +54617,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Chile verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -54698,17 +54698,17 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Mango",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -54762,7 +54762,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -54797,7 +54797,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -54861,7 +54861,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -54952,7 +54952,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -54984,7 +54984,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pierna de cordero",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -55072,7 +55072,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -55156,27 +55156,27 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Bacalo salado",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Patatas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento verde",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -55206,7 +55206,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -55249,7 +55249,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Plátano",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -55313,7 +55313,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -55368,7 +55368,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -55477,12 +55477,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Chalotas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -55570,7 +55570,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -55585,7 +55585,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -55600,7 +55600,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -55655,7 +55655,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -55733,12 +55733,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Apionabo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Parsnips",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -55748,22 +55748,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Puerro",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Peppercorns",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -55882,7 +55882,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Repollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56058,7 +56058,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56083,7 +56083,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -56093,7 +56093,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Lima",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -56217,7 +56217,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56227,7 +56227,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56257,12 +56257,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pechuga de pollo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Patatas rojas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56298,12 +56298,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Fruta del pan",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56318,7 +56318,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56432,7 +56432,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56554,7 +56554,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pigs Trotters",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56574,22 +56574,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Rama de canela",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Clavo de olor",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -56654,12 +56654,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Fruta del pan",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56674,7 +56674,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56772,7 +56772,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pechuga de pollo",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -56807,7 +56807,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56817,7 +56817,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -56906,7 +56906,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -56970,7 +56970,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -57065,7 +57065,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -57127,7 +57127,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -57137,7 +57137,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -57172,7 +57172,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -57207,7 +57207,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -57284,12 +57284,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Salchichas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -57299,7 +57299,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -57436,12 +57436,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Muslos de pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
     "name": "Pechuga de pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -57451,17 +57451,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Puerro",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Apio",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -57486,7 +57486,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -57496,7 +57496,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -57553,7 +57553,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -57627,7 +57627,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Salchichas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -57652,7 +57652,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -57818,12 +57818,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Hoja de laurel",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -57994,12 +57994,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58218,7 +58218,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -58265,7 +58265,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "10",
+    "amount": "10 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -58324,7 +58324,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Mazorca de maíz",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58349,7 +58349,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Lima",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -58384,7 +58384,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58399,7 +58399,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58457,12 +58457,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Jalapeño",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollino",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58541,17 +58541,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58566,7 +58566,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates pera",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58633,7 +58633,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chorizo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58643,7 +58643,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58663,7 +58663,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -58711,12 +58711,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58746,7 +58746,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58761,7 +58761,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    },
    {
@@ -58776,7 +58776,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomates pera",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58836,7 +58836,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollino",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58903,12 +58903,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -58968,7 +58968,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58978,7 +58978,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -58988,7 +58988,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -59148,17 +59148,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Zanahorias",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -59193,7 +59193,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Repollo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -59337,7 +59337,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -59392,7 +59392,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pimiento rojo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -59459,7 +59459,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -59469,12 +59469,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -59528,22 +59528,22 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Lechuga",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Rábanos",
-    "amount": "7",
+    "amount": "7 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolletas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -59602,7 +59602,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -59689,7 +59689,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -59787,12 +59787,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Hojas de lima kaffir",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -59900,7 +59900,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pepino",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -59996,12 +59996,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Lima",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    }
   ],
@@ -60052,7 +60052,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -60097,7 +60097,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -60173,12 +60173,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -60259,7 +60259,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de plátano",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -60305,7 +60305,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Baguette",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -60442,7 +60442,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -60544,12 +60544,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hojas de lima kaffir",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Especias y salsas"
    }
   ],
@@ -60616,7 +60616,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -60674,22 +60674,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento verde",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -60724,7 +60724,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -60778,12 +60778,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -60825,22 +60825,22 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas",
-    "amount": "10",
+    "amount": "10 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento verde",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "¼",
+    "amount": "¼ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -60875,7 +60875,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -60967,12 +60967,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -61022,7 +61022,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Bogavante",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -61052,7 +61052,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -61122,12 +61122,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chile scotch bonnet",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolletas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -61152,12 +61152,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimienta de Jamaica",
-    "amount": "6",
+    "amount": "6 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -61199,22 +61199,22 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento verde",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolletas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -61234,7 +61234,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Coco",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -61362,7 +61362,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -61407,7 +61407,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -61432,7 +61432,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -61587,7 +61587,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -61597,7 +61597,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -61607,7 +61607,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -61703,7 +61703,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -61752,12 +61752,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -61796,12 +61796,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -61831,7 +61831,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pollo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -61915,7 +61915,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -61950,7 +61950,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento banana",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -61986,7 +61986,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -62081,7 +62081,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -62161,7 +62161,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Rama de canela",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Especias y salsas"
    },
    {
@@ -62226,17 +62226,17 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Aguacate",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Chile habanero",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -62256,12 +62256,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolletas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -62301,7 +62301,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Patatas",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -62361,7 +62361,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -62461,7 +62461,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Chuletas de cerdo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -62486,12 +62486,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Tomate",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebollas",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -62571,7 +62571,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -62610,7 +62610,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Muslos de pollo",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -62700,7 +62700,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Muslos de pollo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -62720,7 +62720,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -62789,7 +62789,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Mazorca de maíz",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -62799,7 +62799,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pastilla de caldo de pollo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -62893,7 +62893,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -62947,12 +62947,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Patatas rojas",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pastilla de caldo de pollo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Carne y pescado"
    },
    {
@@ -62977,7 +62977,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolletas",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -63071,7 +63071,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -63114,17 +63114,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento verde",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -63204,7 +63204,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -63416,7 +63416,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Muslos de pollo",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Carne y pescado"
    },
    {
@@ -63451,17 +63451,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Tomate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento rojo",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -63592,7 +63592,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -63673,7 +63673,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -63748,7 +63748,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "5",
+    "amount": "5 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -63815,17 +63815,17 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pimiento rojo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Pimiento amarillo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -63865,7 +63865,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -63933,12 +63933,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Jalapeño",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -63983,7 +63983,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Hoja de laurel",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -64110,7 +64110,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Pepinillos en vinagre",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    }
   ],
@@ -64154,7 +64154,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Yuca",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -64179,7 +64179,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Aguacate",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -64243,7 +64243,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Chalotas",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -64340,7 +64340,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -64360,7 +64360,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Yemas de huevo",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -64520,7 +64520,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -64585,7 +64585,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Cebolla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -64615,7 +64615,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -64688,7 +64688,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -64758,12 +64758,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Cebolla roja",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Rábanos",
-    "amount": "8",
+    "amount": "8 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -64984,7 +64984,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Plátano macho",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -65051,7 +65051,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Vaina de vainilla",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -65066,7 +65066,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -65165,7 +65165,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    }
   ],
@@ -65207,7 +65207,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Huevos",
-    "amount": "12",
+    "amount": "12 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -65285,7 +65285,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Fruta del pan",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -65550,7 +65550,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Plátano macho",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -65743,7 +65743,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -65799,7 +65799,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Mango",
-    "amount": "3",
+    "amount": "3 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -66047,12 +66047,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Plátano cocoy",
-    "amount": "7",
+    "amount": "7 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -66102,7 +66102,7 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Papaya verde",
-    "amount": "½",
+    "amount": "½ ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -66117,7 +66117,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Zanahorias",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Frescos y verdura"
    },
    {
@@ -66188,7 +66188,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -66271,12 +66271,12 @@ export const catalogRecipes: Recipe[] = [
   "ingredients": [
    {
     "name": "Manzanas",
-    "amount": "4",
+    "amount": "4 uds",
     "aisle": "Frescos y verdura"
    },
    {
     "name": "Huevos",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Lácteos y huevos"
    },
    {
@@ -66428,12 +66428,12 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
     "name": "Pan de centeno",
-    "amount": "2",
+    "amount": "2 uds",
     "aisle": "Frescos y verdura"
    },
    {
@@ -66494,7 +66494,7 @@ export const catalogRecipes: Recipe[] = [
    },
    {
     "name": "Huevo",
-    "amount": "1",
+    "amount": "1 ud",
     "aisle": "Lácteos y huevos"
    },
    {
