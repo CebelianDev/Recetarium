@@ -1,10 +1,17 @@
-import { useState } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import {
   formatCountdown,
   formatDurationLabel,
 } from '../../../shared/domain/duration';
 import { Icon } from '../../../shared/ui/Icon';
 import type { CookTimerState } from './useCookTimers';
+import {
+  ALARM_SOUNDS,
+  getAlarmSound,
+  playAlarmPreview,
+  setAlarmSound,
+  subscribeAlarmSound,
+} from '../infrastructure/alarmSound';
 
 const PRESET_MINUTES = [1, 3, 5, 10, 15];
 const MIN_SECONDS = 15;
@@ -34,6 +41,7 @@ interface CookTimerPillProps {
 export function CookTimerPill({ stepLabel, timer, onStart }: CookTimerPillProps) {
   const [sheetOpen, setSheetOpen] = useState(false);
   const [draft, setDraft] = useState(timer.total);
+  const alarmSound = useSyncExternalStore(subscribeAlarmSound, getAlarmSound, getAlarmSound);
 
   const openSheet = () => {
     setDraft(timer.total);
@@ -124,6 +132,30 @@ export function CookTimerPill({ stepLabel, timer, onStart }: CookTimerPillProps)
                       onClick={() => setDraft(seconds)}
                     >
                       {min} min
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div className="cook-sheet-presets">
+              <span className="cook-sheet-label">Sonido de la alarma</span>
+              <div className="cook-sheet-chips" role="group" aria-label="Sonido de la alarma">
+                {ALARM_SOUNDS.map((sound) => {
+                  const active = alarmSound === sound.id;
+                  return (
+                    <button
+                      key={sound.id}
+                      type="button"
+                      className={`chip sm${active ? ' selected' : ''}`}
+                      aria-pressed={active}
+                      onClick={() => {
+                        setAlarmSound(sound.id);
+                        playAlarmPreview(sound.id);
+                      }}
+                    >
+                      <Icon name={active ? 'volume_up' : 'notifications'} size={16} />
+                      {sound.label}
                     </button>
                   );
                 })}

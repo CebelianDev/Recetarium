@@ -1,12 +1,13 @@
 import { useCallback, useEffect, useReducer, useRef, useState } from 'react';
 import { App as CapacitorApp } from '@capacitor/app';
+import { LocalNotifications } from '@capacitor/local-notifications';
 import type { PluginListenerHandle } from '@capacitor/core';
 import type { Recipe } from '../shared/domain/types';
 import { HomePage } from '../features/home/presentation/HomePage';
 import { CollectionPage } from '../features/home/presentation/CollectionPage';
 import { SearchPage } from '../features/search/presentation/SearchPage';
 import type { SearchPrefill } from '../features/search/domain/searchTypes';
-import { DetailPage } from '../features/detail/presentation/DetailPage';
+import { DetailPage, type CookOpenRequest } from '../features/detail/presentation/DetailPage';
 import { CreatePage } from '../features/create/presentation/CreatePage';
 import { MyRecipesPage } from '../features/myrecipes/presentation/MyRecipesPage';
 import { ShoppingPage } from '../features/shopping/presentation/ShoppingPage';
@@ -35,6 +36,8 @@ export default function App() {
   const deleteModalOpenRef = useRef(false);
   deleteModalOpenRef.current = recipeToDelete !== null;
 
+  const [cookRequest, setCookRequest] = useState<CookOpenRequest | null>(null);
+
   const goTab = useCallback((tab: TabId) => {
     dispatch({ type: 'openTab', tab });
   }, []);
@@ -45,6 +48,42 @@ export default function App() {
 
   const back = useCallback(() => {
     dispatch({ type: 'back' });
+  }, []);
+
+  // Al pulsar el banner de la alarma (o su botón «Detener»), abrir la receta y su paso.
+  useEffect(() => {
+    let cancelled = false;
+    let listener: PluginListenerHandle | undefined;
+    LocalNotifications.addListener('localNotificationActionPerformed', (action) => {
+      const extra = action.notification?.extra as
+        | { recipeId?: unknown; stepIndex?: unknown }
+        | undefined;
+      if (!extra || typeof extra.recipeId !== 'string' || typeof extra.stepIndex !== 'number') {
+        return;
+      }
+      setCookRequest({
+        recipeId: extra.recipeId,
+        stepIndex: extra.stepIndex,
+        actionId: action.actionId,
+        requestId: Date.now(),
+      });
+      dispatch({
+        type: 'resetTo',
+        history: [{ name: 'home' }],
+        route: { name: 'detail', id: extra.recipeId },
+      });
+    })
+      .then((handle) => {
+        if (cancelled) handle.remove();
+        else listener = handle;
+      })
+      .catch(() => {
+        // Sin plugin nativo (web): no hay notificaciones que abrir.
+      });
+    return () => {
+      cancelled = true;
+      listener?.remove();
+    };
   }, []);
 
   // El botón Atrás de Android sigue exactamente la misma pila que el «Volver» de la app.
@@ -188,6 +227,8 @@ export default function App() {
           onBack={back}
           onDelete={handleDeleteRecipe}
           onToggleFavorite={store.toggleFavorite}
+          cookRequest={cookRequest}
+          onCookRequestHandled={() => setCookRequest(null)}
         />
       )}
 

@@ -1,10 +1,14 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { Capacitor } from '@capacitor/core';
+import { App as CapacitorApp } from '@capacitor/app';
+import type { PluginListenerHandle } from '@capacitor/core';
 import {
   cancelAllCookAlarms,
   cancelCookAlarm,
   prepareCookAlarm,
   scheduleCookAlarm,
 } from '../infrastructure/cookAlarm';
+import { getAlarmSound, playAlarmPattern } from '../infrastructure/alarmSound';
 
 export type CookTimerStatus = 'ready' | 'running' | 'paused' | 'done';
 
@@ -29,31 +33,6 @@ function clampSeconds(value: number): number {
   return Math.min(MAX_SECONDS, Math.max(MIN_SECONDS, Math.round(value)));
 }
 
-function playAlarm(ctx: AudioContext | null) {
-  if (!ctx) return;
-  try {
-    void ctx.resume();
-    const start = ctx.currentTime + 0.02;
-    const pattern = [880, 880, 880, 1046.5];
-    pattern.forEach((freq, i) => {
-      const t0 = start + i * 0.45;
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'sine';
-      osc.frequency.value = freq;
-      gain.gain.setValueAtTime(0.0001, t0);
-      gain.gain.exponentialRampToValueAtTime(0.25, t0 + 0.02);
-      gain.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.32);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(t0);
-      osc.stop(t0 + 0.34);
-    });
-  } catch {
-    // Si el navegador/WebView bloquea el audio, queda el aviso visual y la vibración.
-  }
-}
-
 /**
  * Temporizadores por paso de Modo Chef. Cada paso (índice) puede tener el suyo;
  * el estado se guarda aquí para que siga corriendo al cambiar de paso o cerrar el overlay
@@ -62,15 +41,69 @@ function playAlarm(ctx: AudioContext | null) {
 export function useCookTimers(recipeId: string, recipeTitle = '', steps: string[] = []) {
   const [timers, setTimers] = useState<TimerMap>({});
   const timersRef = useRef<TimerMap>({});
-  const recipeRef = useRef({ title: recipeTitle, steps });
+  const recipeRef = useRef({ id: recipeId, title: recipeTitle, steps });
+  const appActiveRef = useRef(true);
   const audioRef = useRef<AudioContext | null>(null);
   const notifiedRef = useRef<Set<number>>(new Set());
 
-  recipeRef.current = { title: recipeTitle, steps };
+  recipeRef.current = { id: recipeId, title: recipeTitle, steps };
 
   useEffect(() => {
     timersRef.current = timers;
   }, [timers]);
+
+  // Notificación nativa solo con la app en segundo plano o cerrada; en primer plano
+  // manda la alarma propia de la app (sonido + vibración + barra «¡Tiempo!»).
+  useEffect(() => {
+    if (!Capacitor.isNativePlatform()) return;
+    let cancelled = false;
+    let handle: PluginListenerHandle | undefined;
+
+    const syncNativeAlarms = (isActive: boolean) => {
+      appActiveRef.current = isActive;
+      if (isActive) {
+        // Al volver a primer plano, los temporizadores siguen en la app: quitar nativas.
+        for (const [key, timer] of Object.entries(timersRef.current)) {
+          if (timer.status === 'running' && timer.endAt !== null && timer.endAt <= Date.now()) {
+            // Ya venció mientras estaba en segundo plano: la notificación nativa ya avisó,
+            // así que no repetimos el pitido dentro de la app.
+            notifiedRef.current.add(Number(key));
+          }
+        }
+        void cancelAllCookAlarms();
+        return;
+      }
+      for (const [key, timer] of Object.entries(timersRef.current)) {
+        if (timer.status === 'running' && timer.endAt !== null) {
+          const stepIndex = Number(key);
+          void scheduleCookAlarm({
+            recipeId: recipeRef.current.id,
+            stepIndex,
+            stepNumber: stepIndex + 1,
+            recipeTitle: recipeRef.current.title,
+            endAt: timer.endAt,
+          });
+        }
+      }
+    };
+
+    CapacitorApp.getState()
+      .then((state) => {
+        if (!cancelled) appActiveRef.current = state.isActive;
+      })
+      .catch(() => {});
+    CapacitorApp.addListener('appStateChange', ({ isActive }) => {
+      syncNativeAlarms(isActive);
+    }).then((h) => {
+      if (cancelled) h.remove();
+      else handle = h;
+    });
+
+    return () => {
+      cancelled = true;
+      handle?.remove();
+    };
+  }, []);
 
   const ensureAudio = useCallback(() => {
     try {
@@ -153,7 +186,7 @@ export function useCookTimers(recipeId: string, recipeTitle = '', steps: string[
       const index = Number(key);
       if (timer.status === 'done' && !notifiedRef.current.has(index)) {
         notifiedRef.current.add(index);
-        playAlarm(audioRef.current);
+        playAlarmPattern(audioRef.current, getAlarmSound());
         try {
           navigator.vibrate?.([300, 150, 300, 150, 600]);
         } catch {
@@ -169,14 +202,7 @@ export function useCookTimers(recipeId: string, recipeTitle = '', steps: string[
       const endAt = Date.now() + total * 1000;
       ensureAudio();
       notifiedRef.current.delete(stepIndex);
-      void prepareCookAlarm().then(() =>
-        scheduleCookAlarm({
-          stepIndex,
-          stepNumber: stepIndex + 1,
-          recipeTitle: recipeRef.current.title,
-          endAt,
-        }),
-      );
+      void prepareCookAlarm();
       setTimers((prev) => ({
         ...prev,
         [stepIndex]: {
@@ -212,14 +238,7 @@ export function useCookTimers(recipeId: string, recipeTitle = '', steps: string[
       if (!timer || timer.status !== 'paused') return;
       const endAt = Date.now() + Math.max(1, timer.remaining) * 1000;
       ensureAudio();
-      void prepareCookAlarm().then(() =>
-        scheduleCookAlarm({
-          stepIndex,
-          stepNumber: stepIndex + 1,
-          recipeTitle: recipeRef.current.title,
-          endAt,
-        }),
-      );
+      void prepareCookAlarm();
       setTimers((prev) => {
         const current = prev[stepIndex];
         if (!current || current.status !== 'paused') return prev;

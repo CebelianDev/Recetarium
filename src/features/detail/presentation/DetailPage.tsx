@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { Recipe } from '../../../shared/domain/types';
 import { scaleAmount, servingsFactor } from '../../../shared/domain/amounts';
 import { parseStepDuration } from '../../../shared/domain/duration';
@@ -10,6 +10,14 @@ import { ChefHatIcon } from '../../../shared/ui/ChefHatIcon';
 import { FractionText } from '../../../shared/ui/FractionText';
 import { EmptyState, RecipeImage } from '../../../shared/ui/RecipeCards';
 
+export interface CookOpenRequest {
+  recipeId: string;
+  stepIndex: number;
+  /** Acción pulsada en la notificación nativa: abrir el banner o «Detener». */
+  actionId: string;
+  requestId: number;
+}
+
 interface DetailPageProps {
   recipe: Recipe | undefined;
   servings: number;
@@ -20,6 +28,9 @@ interface DetailPageProps {
   /** Solo para recetas del catálogo importado: eliminarlas de la app. */
   onDelete?: (id: string) => void;
   onToggleFavorite?: (id: string) => void;
+  /** Petición de abrir Modo Chef en un paso concreto desde la notificación. */
+  cookRequest?: CookOpenRequest | null;
+  onCookRequestHandled?: () => void;
 }
 
 const MIN_SERVINGS = 1;
@@ -34,11 +45,25 @@ export function DetailPage({
   onBack,
   onDelete,
   onToggleFavorite,
+  cookRequest,
+  onCookRequestHandled,
 }: DetailPageProps) {
   const [tab, setTab] = useState<'ingredientes' | 'pasos'>('ingredientes');
   const [cookOpen, setCookOpen] = useState(false);
   const [cookStep, setCookStep] = useState(0);
   const timers = useCookTimers(recipe?.id ?? '', recipe?.title ?? '', recipe?.steps ?? []);
+
+  // Abrir Modo Chef en el paso indicado al pulsar la notificación nativa.
+  useEffect(() => {
+    if (!cookRequest || !recipe || cookRequest.recipeId !== recipe.id) return;
+    const step = Math.max(0, Math.min(recipe.steps.length - 1, cookRequest.stepIndex));
+    setCookOpen(true);
+    setCookStep(step);
+    // El aviso ya se atendió (banner o botón «Detener»): limpiar temporizador y notificación.
+    timers.dismiss(step);
+    onCookRequestHandled?.();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [cookRequest, recipe?.id, recipe?.steps.length]);
 
   if (!recipe) {
     return (
