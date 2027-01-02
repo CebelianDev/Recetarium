@@ -12,7 +12,6 @@ const config: CapacitorConfig = {
     LocalNotifications: {
       smallIcon: 'ic_stat_timer',
       iconColor: '#D9FF00',
-      sound: 'cook_alarm.wav',
       presentationOptions: ['badge', 'sound', 'banner', 'list']
     },
     SystemBars: {

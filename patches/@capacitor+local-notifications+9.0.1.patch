@@ -1,0 +1,30 @@
+diff --git a/node_modules/@capacitor/local-notifications/android/src/main/kotlin/com/capacitorjs/plugins/localnotifications/LocalNotificationManager.kt b/node_modules/@capacitor/local-notifications/android/src/main/kotlin/com/capacitorjs/plugins/localnotifications/LocalNotificationManager.kt
+index a8fc0f7..b7f0030 100644
+--- a/node_modules/@capacitor/local-notifications/android/src/main/kotlin/com/capacitorjs/plugins/localnotifications/LocalNotificationManager.kt
++++ b/node_modules/@capacitor/local-notifications/android/src/main/kotlin/com/capacitorjs/plugins/localnotifications/LocalNotificationManager.kt
+@@ -175,13 +175,18 @@ class LocalNotificationManager(
+             mBuilder.setStyle(inboxStyle)
+         }
+ 
+-        val soundUri = SoundResolver.resolveUri(context, localNotification.sound) ?: getDefaultSoundUrl(context)
+-        if (soundUri != null) {
+-            context.grantUriPermission("com.android.systemui", soundUri, Intent.FLAG_GRANT_READ_URI_PERMISSION)
+-            mBuilder.setSound(soundUri)
+-            mBuilder.setDefaults(Notification.DEFAULT_VIBRATE or Notification.DEFAULT_LIGHTS)
+-        } else {
+-            mBuilder.setDefaults(Notification.DEFAULT_ALL)
++        // Recetarium patch: when posting to an explicit notification channel, let the
++        // channel control sound/vibration/lights. Setting a notification-level sound
++        // overrides the sound the user picks for the channel in Android Settings.
++        if (localNotification.channelId == null) {
++            val soundUri = SoundResolver.resolveUri(context, localNotification.sound) ?: getDefaultSoundUrl(context)
++            if (soundUri != null) {
++                context.grantUriPermission("com.android.systemui", soundUri, Intent.FLAG_GRANT_READ_URI_PERMISSION)
++                mBuilder.setSound(soundUri)
++                mBuilder.setDefaults(Notification.DEFAULT_VIBRATE or Notification.DEFAULT_LIGHTS)
++            } else {
++                mBuilder.setDefaults(Notification.DEFAULT_ALL)
++            }
+         }
+ 
+         val group = localNotification.group
