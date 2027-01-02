@@ -38,7 +38,7 @@ export function DetailPage({
   const [tab, setTab] = useState<'ingredientes' | 'pasos'>('ingredientes');
   const [cookOpen, setCookOpen] = useState(false);
   const [cookStep, setCookStep] = useState(0);
-  const timers = useCookTimers(recipe?.id ?? '');
+  const timers = useCookTimers(recipe?.id ?? '', recipe?.title ?? '', recipe?.steps ?? []);
 
   if (!recipe) {
     return (

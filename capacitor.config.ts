@@ -9,6 +9,12 @@ const config: CapacitorConfig = {
     androidScheme: 'https'
   },
   plugins: {
+    LocalNotifications: {
+      smallIcon: 'ic_stat_timer',
+      iconColor: '#D9FF00',
+      sound: 'cook_timer.wav',
+      presentationOptions: ['badge', 'sound', 'banner', 'list']
+    },
     SystemBars: {
       // App is light: keep dark status/nav icons on the cream background.
       style: 'LIGHT',

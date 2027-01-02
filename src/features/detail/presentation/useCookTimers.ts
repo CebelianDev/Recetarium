@@ -1,4 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import {
+  cancelAllCookAlarms,
+  cancelCookAlarm,
+  prepareCookAlarm,
+  scheduleCookAlarm,
+} from '../infrastructure/cookAlarm';
 
 export type CookTimerStatus = 'ready' | 'running' | 'paused' | 'done';
 
@@ -53,10 +59,18 @@ function playAlarm(ctx: AudioContext | null) {
  * el estado se guarda aquí para que siga corriendo al cambiar de paso o cerrar el overlay
  * mientras la página de detalle siga montada.
  */
-export function useCookTimers(recipeId: string) {
+export function useCookTimers(recipeId: string, recipeTitle = '', steps: string[] = []) {
   const [timers, setTimers] = useState<TimerMap>({});
+  const timersRef = useRef<TimerMap>({});
+  const recipeRef = useRef({ title: recipeTitle, steps });
   const audioRef = useRef<AudioContext | null>(null);
   const notifiedRef = useRef<Set<number>>(new Set());
+
+  recipeRef.current = { title: recipeTitle, steps };
+
+  useEffect(() => {
+    timersRef.current = timers;
+  }, [timers]);
 
   const ensureAudio = useCallback(() => {
     try {
@@ -77,10 +91,13 @@ export function useCookTimers(recipeId: string) {
     return audioRef.current;
   }, []);
 
-  // Al cambiar de receta se descartan los temporizadores anteriores.
+  // Al cambiar de receta o cerrar la ficha se descartan temporizadores y alarmas nativas.
   useEffect(() => {
     setTimers({});
     notifiedRef.current.clear();
+    return () => {
+      void cancelAllCookAlarms({ removeDelivered: true });
+    };
   }, [recipeId]);
 
   useEffect(
@@ -149,15 +166,24 @@ export function useCookTimers(recipeId: string) {
   const start = useCallback(
     (stepIndex: number, seconds: number) => {
       const total = clampSeconds(seconds);
+      const endAt = Date.now() + total * 1000;
       ensureAudio();
       notifiedRef.current.delete(stepIndex);
+      void prepareCookAlarm().then(() =>
+        scheduleCookAlarm({
+          stepIndex,
+          stepNumber: stepIndex + 1,
+          recipeTitle: recipeRef.current.title,
+          endAt,
+        }),
+      );
       setTimers((prev) => ({
         ...prev,
         [stepIndex]: {
           total,
           remaining: total,
           status: 'running',
-          endAt: Date.now() + total * 1000,
+          endAt,
         },
       }));
     },
@@ -165,6 +191,7 @@ export function useCookTimers(recipeId: string) {
   );
 
   const pause = useCallback((stepIndex: number) => {
+    void cancelCookAlarm(stepIndex);
     setTimers((prev) => {
       const timer = prev[stepIndex];
       if (!timer || timer.status !== 'running') return prev;
@@ -181,17 +208,24 @@ export function useCookTimers(recipeId: string) {
 
   const resume = useCallback(
     (stepIndex: number) => {
+      const timer = timersRef.current[stepIndex];
+      if (!timer || timer.status !== 'paused') return;
+      const endAt = Date.now() + Math.max(1, timer.remaining) * 1000;
       ensureAudio();
+      void prepareCookAlarm().then(() =>
+        scheduleCookAlarm({
+          stepIndex,
+          stepNumber: stepIndex + 1,
+          recipeTitle: recipeRef.current.title,
+          endAt,
+        }),
+      );
       setTimers((prev) => {
-        const timer = prev[stepIndex];
-        if (!timer || timer.status !== 'paused') return prev;
+        const current = prev[stepIndex];
+        if (!current || current.status !== 'paused') return prev;
         return {
           ...prev,
-          [stepIndex]: {
-            ...timer,
-            status: 'running',
-            endAt: Date.now() + Math.max(1, timer.remaining) * 1000,
-          },
+          [stepIndex]: { ...current, status: 'running', endAt },
         };
       });
     },
@@ -200,6 +234,7 @@ export function useCookTimers(recipeId: string) {
 
   const reset = useCallback((stepIndex: number) => {
     notifiedRef.current.delete(stepIndex);
+    void cancelCookAlarm(stepIndex, { removeDelivered: true });
     setTimers((prev) => {
       const timer = prev[stepIndex];
       if (!timer) return prev;
@@ -212,6 +247,7 @@ export function useCookTimers(recipeId: string) {
 
   const dismiss = useCallback((stepIndex: number) => {
     notifiedRef.current.delete(stepIndex);
+    void cancelCookAlarm(stepIndex, { removeDelivered: true });
     setTimers((prev) => {
       if (!(stepIndex in prev)) return prev;
       const next = { ...prev };
