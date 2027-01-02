@@ -12,13 +12,13 @@ export interface StepDuration {
   label: string;
 }
 
-const HOUR = /\b(\d+(?:[.,]\d+)?)\s*(?:h|hr|hrs|hora|horas)\b/gi;
-const MIN = /\b(\d+(?:[.,]\d+)?)\s*(?:min(?:uto)?s?)\b/gi;
-const SEC = /\b(\d+(?:[.,]\d+)?)\s*(?:s|seg(?:undo)?s?)\b/gi;
+const HOUR = /\b(\d+(?:[.,]\d+)?)\s*(?:horas?|hrs?|h)(?![\p{L}\p{N}])/giu;
+const MIN = /\b(\d+(?:[.,]\d+)?)\s*(?:min(?:uto)?s?)(?![\p{L}\p{N}])/giu;
+const SEC = /\b(\d+(?:[.,]\d+)?)\s*(?:seg(?:undo)?s?|s)(?![\p{L}\p{N}])/giu;
 
 // Rango "2-3 minutos" / "2 a 3 minutos" / "2–3 min": capturamos el superior.
-const RANGE_MIN = /\b(\d+(?:[.,]\d+)?)\s*(?:a|[-–—])\s*(\d+(?:[.,]\d+)?)\s*(min(?:uto)?s?)\b/i;
-const RANGE_HOUR = /\b(\d+(?:[.,]\d+)?)\s*(?:a|[-–—])\s*(\d+(?:[.,]\d+)?)\s*(h|hr|hrs|hora|horas)\b/i;
+const RANGE_MIN = /\b(\d+(?:[.,]\d+)?)\s*(?:a|[-–—])\s*(\d+(?:[.,]\d+)?)\s*(min(?:uto)?s?)(?![\p{L}\p{N}])/iu;
+const RANGE_HOUR = /\b(\d+(?:[.,]\d+)?)\s*(?:a|[-–—])\s*(\d+(?:[.,]\d+)?)\s*(horas?|hrs?|h)(?![\p{L}\p{N}])/iu;
 
 function toNum(s: string): number {
   return Number.parseFloat(s.replace(',', '.'));

@@ -1,6 +1,9 @@
 import { useState } from 'react';
 import type { Recipe } from '../../../shared/domain/types';
 import { scaleAmount, servingsFactor } from '../../../shared/domain/amounts';
+import { parseStepDuration } from '../../../shared/domain/duration';
+import { CookTimerBar, CookTimerPill } from './CookTimer';
+import { useCookTimers } from './useCookTimers';
 import { Icon } from '../../../shared/ui/Icon';
 import { AppHeader } from '../../../shared/ui/AppHeader';
 import { ChefHatIcon } from '../../../shared/ui/ChefHatIcon';
@@ -35,6 +38,7 @@ export function DetailPage({
   const [tab, setTab] = useState<'ingredientes' | 'pasos'>('ingredientes');
   const [cookOpen, setCookOpen] = useState(false);
   const [cookStep, setCookStep] = useState(0);
+  const timers = useCookTimers(recipe?.id ?? '');
 
   if (!recipe) {
     return (
@@ -59,6 +63,9 @@ export function DetailPage({
   const lastStep = cookStep >= recipe.steps.length - 1;
   const factor = servingsFactor(servings, recipe.portions);
   const adjusted = servings !== recipe.portions;
+  const currentStepText = recipe.steps[cookStep] ?? '';
+  const stepDuration = parseStepDuration(currentStepText);
+  const currentTimer = stepDuration ? timers.getTimer(cookStep, stepDuration.seconds) : null;
 
   return (
     <main className="page subpage">
@@ -250,33 +257,54 @@ export function DetailPage({
               <Icon name="close" size={22} />
             </button>
           </div>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-            <span className="cook-counter num">
-              Paso {cookStep + 1} / {recipe.steps.length}
-            </span>
+          <div className="cook-body">
+            <div className="cook-counter-row">
+              <span className="cook-counter num">
+                Paso {cookStep + 1} / {recipe.steps.length}
+              </span>
+              {stepDuration && currentTimer && (
+                <CookTimerPill
+                  key={cookStep}
+                  stepLabel={`Paso ${cookStep + 1}`}
+                  timer={currentTimer}
+                  onStart={(seconds) => timers.start(cookStep, seconds)}
+                />
+              )}
+            </div>
             <p className="cook-text">
-              <FractionText text={recipe.steps[cookStep]} />
+              <FractionText text={currentStepText} />
             </p>
           </div>
-          <div className="cook-actions">
-            <button
-              type="button"
-              className="btn-secondary"
-              disabled={cookStep === 0}
-              onClick={() => setCookStep((s) => Math.max(0, s - 1))}
-            >
-              Anterior
-            </button>
-            <button
-              type="button"
-              className="btn-primary"
-              onClick={() => {
-                if (lastStep) setCookOpen(false);
-                else setCookStep((s) => s + 1);
-              }}
-            >
-              {lastStep ? 'Terminar' : 'Siguiente paso'}
-            </button>
+          <div className="cook-foot">
+            {stepDuration && currentTimer && currentTimer.status !== 'ready' && (
+              <CookTimerBar
+                timer={currentTimer}
+                onPause={() => timers.pause(cookStep)}
+                onResume={() => timers.resume(cookStep)}
+                onRestart={() => timers.start(cookStep, currentTimer.total)}
+                onDismiss={() => timers.dismiss(cookStep)}
+              />
+            )}
+            <div className="cook-actions">
+              <button
+                type="button"
+                className="btn-secondary"
+                disabled={cookStep === 0}
+                onClick={() => setCookStep((s) => Math.max(0, s - 1))}
+              >
+                Anterior
+              </button>
+              <button
+                type="button"
+                className="btn-primary"
+                onClick={() => {
+                  if (lastStep) setCookOpen(false);
+                  else setCookStep((s) => s + 1);
+                }}
+              >
+                {lastStep ? 'Terminar' : 'Siguiente paso'}
+              </button>
+            </div>
           </div>
         </div>
       )}
