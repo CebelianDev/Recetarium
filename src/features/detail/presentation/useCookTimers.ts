@@ -8,7 +8,7 @@ import {
   prepareCookAlarm,
   scheduleCookAlarm,
 } from '../infrastructure/cookAlarm';
-import { getAlarmSound, playAlarmPattern } from '../infrastructure/alarmSound';
+import { ALARM_LOOP_MS, playAlarmCycle } from '../infrastructure/alarmSound';
 
 export type CookTimerStatus = 'ready' | 'running' | 'paused' | 'done';
 
@@ -44,6 +44,7 @@ export function useCookTimers(recipeId: string, recipeTitle = '', steps: string[
   const recipeRef = useRef({ id: recipeId, title: recipeTitle, steps });
   const appActiveRef = useRef(true);
   const audioRef = useRef<AudioContext | null>(null);
+  const alarmLoopRef = useRef<number | null>(null);
   const notifiedRef = useRef<Set<number>>(new Set());
 
   recipeRef.current = { id: recipeId, title: recipeTitle, steps };
@@ -124,21 +125,51 @@ export function useCookTimers(recipeId: string, recipeTitle = '', steps: string[
     return audioRef.current;
   }, []);
 
+  const stopAlarmLoop = useCallback(() => {
+    if (alarmLoopRef.current !== null) {
+      window.clearInterval(alarmLoopRef.current);
+      alarmLoopRef.current = null;
+    }
+  }, []);
+
+  const startAlarmLoop = useCallback(() => {
+    const ctx = ensureAudio();
+    playAlarmCycle(ctx);
+    try {
+      navigator.vibrate?.([400, 150, 400, 150, 600]);
+    } catch {
+      // Vibración no disponible.
+    }
+    if (alarmLoopRef.current === null) {
+      alarmLoopRef.current = window.setInterval(() => {
+        playAlarmCycle(audioRef.current);
+        try {
+          navigator.vibrate?.([400, 150, 400, 150, 600]);
+        } catch {
+          // Vibración no disponible.
+        }
+      }, ALARM_LOOP_MS);
+    }
+  }, [ensureAudio]);
+
   // Al cambiar de receta o cerrar la ficha se descartan temporizadores y alarmas nativas.
   useEffect(() => {
     setTimers({});
     notifiedRef.current.clear();
+    stopAlarmLoop();
     return () => {
+      stopAlarmLoop();
       void cancelAllCookAlarms({ removeDelivered: true });
     };
-  }, [recipeId]);
+  }, [recipeId, stopAlarmLoop]);
 
   useEffect(
     () => () => {
+      stopAlarmLoop();
       void audioRef.current?.close();
       audioRef.current = null;
     },
-    [],
+    [stopAlarmLoop],
   );
 
   const anyRunning = Object.values(timers).some((t) => t.status === 'running');
@@ -176,25 +207,25 @@ export function useCookTimers(recipeId: string, recipeTitle = '', steps: string[
     return () => window.clearInterval(id);
   }, [anyRunning]);
 
-  // Dispara la alarma una sola vez por cada temporizador que pasa a estado "done".
+  // Inicia la alarma larga (en bucle) para cada temporizador que pasa a "done".
   useEffect(() => {
     for (const key of Array.from(notifiedRef.current)) {
       const t = timers[key];
       if (!t || t.status !== 'done') notifiedRef.current.delete(key);
     }
+    let anyDone = false;
     for (const [key, timer] of Object.entries(timers)) {
       const index = Number(key);
-      if (timer.status === 'done' && !notifiedRef.current.has(index)) {
-        notifiedRef.current.add(index);
-        playAlarmPattern(audioRef.current, getAlarmSound());
-        try {
-          navigator.vibrate?.([300, 150, 300, 150, 600]);
-        } catch {
-          // Vibración no disponible.
+      if (timer.status === 'done') {
+        anyDone = true;
+        if (!notifiedRef.current.has(index)) {
+          notifiedRef.current.add(index);
+          startAlarmLoop();
         }
       }
     }
-  }, [timers]);
+    if (!anyDone) stopAlarmLoop();
+  }, [timers, startAlarmLoop, stopAlarmLoop]);
 
   const start = useCallback(
     (stepIndex: number, seconds: number) => {
