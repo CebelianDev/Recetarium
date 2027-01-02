@@ -1,45 +1,43 @@
-/** Patrón de la alarma del temporizador de Modo Chef (web y notificación nativa). */
+/** Alarma del temporizador de Modo Chef (web y notificación nativa). */
 
-export interface AlarmTone {
-  /** Frecuencia en Hz. */
-  freq: number;
-  /** Inicio en segundos desde el comienzo del ciclo. */
-  at: number;
-  /** Duración en segundos. */
-  dur: number;
-}
+/** Ciclo de la alarma (se repite mientras no se detenga). */
+export const ALARM_LOOP_MS = 2200;
 
-/** Ciclo de alarma tipo despertador (se repite mientras no se detenga). */
-export const ALARM_LOOP_MS = 1500;
+/** Campanilla metálica de temporizador de cocina clásico. */
+const BELL_FREQ = 1568;
+const PARTIAL_RATIOS = [1, 2.01, 2.76];
+const PARTIAL_GAINS = [0.17, 0.08, 0.045];
+const STRIKE_DUR = 0.09;
+const STRIKE_GAP = 0.07;
+const STRIKES_PER_BURST = 11;
+const BURST_STARTS = [0, 1.15];
 
-export const ALARM_TONES: AlarmTone[] = [
-  { freq: 1000, at: 0, dur: 0.14 },
-  { freq: 1000, at: 0.2, dur: 0.14 },
-  { freq: 1000, at: 0.4, dur: 0.14 },
-  { freq: 1000, at: 0.6, dur: 0.14 },
-  { freq: 1000, at: 0.8, dur: 0.14 },
-];
-
-/** Programa un ciclo del patrón con Web Audio. */
+/** Programa un ciclo del patrón con Web Audio: dos ráfagas de campanilla. */
 export function playAlarmCycle(ctx: AudioContext | null): void {
   if (!ctx) return;
   try {
     void ctx.resume();
     const start = ctx.currentTime + 0.02;
-    for (const tone of ALARM_TONES) {
-      const t0 = start + tone.at;
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'square';
-      osc.frequency.value = tone.freq;
-      gain.gain.setValueAtTime(0.0001, t0);
-      gain.gain.exponentialRampToValueAtTime(0.18, t0 + 0.012);
-      gain.gain.setValueAtTime(0.18, t0 + tone.dur - 0.02);
-      gain.gain.exponentialRampToValueAtTime(0.0001, t0 + tone.dur);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(t0);
-      osc.stop(t0 + tone.dur + 0.02);
+    for (const burstStart of BURST_STARTS) {
+      for (let i = 0; i < STRIKES_PER_BURST; i += 1) {
+        const t0 = start + burstStart + i * STRIKE_GAP;
+        // Ligero vaivén de afinación entre golpes para imitar el mecanismo.
+        const detune = i % 2 === 0 ? 0.996 : 1.004;
+        const level = i === 0 ? 1 : 0.86;
+        for (let p = 0; p < PARTIAL_RATIOS.length; p += 1) {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.value = BELL_FREQ * detune * PARTIAL_RATIOS[p];
+          gain.gain.setValueAtTime(0.0001, t0);
+          gain.gain.exponentialRampToValueAtTime(level * PARTIAL_GAINS[p], t0 + 0.004);
+          gain.gain.exponentialRampToValueAtTime(0.0001, t0 + STRIKE_DUR);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(t0);
+          osc.stop(t0 + STRIKE_DUR + 0.01);
+        }
+      }
     }
   } catch {
     // Audio bloqueado: la alarma visual y la vibración siguen funcionando.
